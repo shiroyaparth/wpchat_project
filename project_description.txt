@@ -1,0 +1,46 @@
+# WhatsApp Chat Analyzer
+
+This project is a web-based conversational data analysis tool built using Python and Streamlit. It allows users to upload exported WhatsApp chat files (.txt) and generates various insights, statistics, and visualizations about the chat history.
+
+## Project Structure and Files
+
+The project consists of three main Python scripts and a few supporting files:
+
+### 1. `app.py`
+This is the main entry point for the Streamlit web application. It handles the user interface, file uploading, and renders the visualizations and statistics. 
+Key functionalities include:
+- A sidebar file uploader for the WhatsApp chat text file.
+- A dropdown to select overall group statistics or filter by a specific user.
+- Displaying top-level statistics (total messages, words, media, and links).
+- Rendering monthly and daily timeline line charts.
+- Showing activity maps (busiest day, busiest month, and weekly activity heatmaps).
+- For group chats, it identifies and visualizes the most active users.
+- Generating a word cloud and a bar chart of the most common words.
+- Displaying an emoji analysis showing the most frequently used emojis in a pie chart.
+
+### 2. `preprocessor.py`
+This script is responsible for data cleaning and transformation.
+- It takes the raw text data from the uploaded WhatsApp chat file.
+- Uses regular expressions (`re`) to parse the date, time, username, and message content from standard WhatsApp export formats.
+- Converts the raw data into a structured Pandas DataFrame.
+- Extracts and creates additional time-based features such as year, month, day, day name, hour, minute, and time periods (e.g., "10-11") which are essential for time-series analysis and activity mapping.
+
+### 3. `helper.py`
+This file contains all the core data processing and analytical functions that power the visualizations in `app.py`.
+- **`fetch_stats`**: Calculates total messages, words, media messages, and URLs (using `urlextract`).
+- **`most_busy_users`**: Finds the users with the highest message counts.
+- **`create_wordcloud` & `most_common_words`**: Processes text to remove common stop words (using the provided `stop_hinglish.txt` file) and calculates word frequencies, returning data for a WordCloud and bar charts.
+- **`emoji_helper`**: Extracts and counts emojis used in the chat using the `emoji` library.
+- **Timeline and Activity Map functions**: Aggregate data by month, date, day of week, and time periods to return dataframes ready for plotting.
+
+### 4. Supporting Files
+- **`stop_hinglish.txt`**: A text file containing a list of common stop words (in English and Hinglish) used to filter out noise from the word cloud and common word analysis.
+- **`setup.sh` & `Procfile.txt`**: Files typically used for deploying the Streamlit application to cloud platforms (like Heroku or others using buildpacks).
+
+## Technologies Used
+- **Streamlit**: For the interactive web interface.
+- **Pandas**: For data manipulation and analysis.
+- **Matplotlib & Seaborn**: For generating charts and heatmaps.
+- **Wordcloud**: For visual text analysis.
+- **URLExtract**: For identifying links in messages.
+- **Emoji**: For parsing and analyzing emoji usage.

@@ -1,0 +1,4321 @@
+22/12/25, 12:15 - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+22/12/25, 12:15 - Messages and calls are end-to-end encrypted. Only people in this chat can read, listen to, or share them. *Learn more*.
+22/12/25, 12:15 - You were added
+22/12/25, 12:12 - dhruv Clg created group "6th sem: project I and seminar"
+22/12/25, 12:12 - dhruv Clg added you
+22/12/25, 12:12 - dhruv Clg: https://www.youtube.com/watch?v=youV0JGuomA
+22/12/25, 12:12 - dhruv Clg: <Media omitted>
+22/12/25, 12:12 - dhruv Clg: <Media omitted>
+22/12/25, 12:12 - dhruv Clg: *Project I*
+* The project includes one internal presentation
+* The project must be: *User defined* (not industry)
+* Minimum 50% implementation is mandatory
+* *Evaluation:* Total marks: 150
+22/12/25, 12:12 - dhruv Clg: *Seminar*
+* The seminar includes two presentations: Internal Presentation and External Presentation
+* The seminar topic must be *different* from Project I
+* *Deliverables:* Spiral-bound report and PowerPoint (PPT) presentation
+* *Evaluation:* Total marks: 50
+22/12/25, 12:13 - dhruv Clg: so the seminar evaluation includes Practical Implementation (if possible): 30% of marks
+This means implementation is optional, not mandatory
+If a topic cannot be practically implemented, it is still acceptable provided the theory, research depth, and presentation quality are strong
+22/12/25, 12:13 - dhruv Clg: therefore, for the seminar, we should choose an advanced or conceptual topic where implementation is not possible, so we don't have to do implementation for seminar and only for project
+22/12/25, 20:31 - dhruv Clg: kal samko/raat ko karna hai discord session for topics for both?
+22/12/25, 20:32 - Neel Clg: Haan
+22/12/25, 20:33 - SHIROYA PARTH: Haa bhai kalse sab shuru karte hai
+22/12/25, 20:33 - Manav Clg: Yess kal discussion karte hai baith ke <This message was edited>
+22/12/25, 20:33 - dhruv Clg: okay then
+22/12/25, 20:33 - SHIROYA PARTH: Discord link bhej dena bro grp me jiske bhi server me join hone ka ho
+22/12/25, 20:34 - dhruv Clg: try to bring 2 topics for both project and seminar 
+toh in total 4 topic each person, so it will be easier to choose from big pool of choices
+22/12/25, 20:34 - dhruv Clg: tumara bhej do 
+I'll join in
+22/12/25, 20:36 - SHIROYA PARTH: Haaa ham dono kal return aa rhe bhai to fhir 2 3 ghanta sochke fhir discuss karte but bhai usse pehle ye thoda project or seminar ka thoda explain kar dena kyaa scene hai to us hisaab se soche..
+22/12/25, 20:37 - dhruv Clg: aree mujhe bhii utna idea nahi hai as mai bhii college nahi gaya toh faculty se kuch info mila nahi
+22/12/25, 20:37 - SHIROYA PARTH: Neel gayaa thaa kya status hai ???
+22/12/25, 20:37 - dhruv Clg: I've mentioned all needed info above 
+from email and official docs
+22/12/25, 20:38 - Neel Clg: Kisiko koi idea nhi h sb YHI bol rhe h
+22/12/25, 20:39 - dhruv Clg: hmm toh email and docs ko hii baseline leke decide upon karte hai topics
+22/12/25, 20:39 - dhruv Clg: and one note 
+take topics which are not feasible to implement for seminar 
+warna uska bhii implementation karna padega
+22/12/25, 20:42 - SHIROYA PARTH: Matlab esa sochna hai ki vo practically possible hi naa ho ?? Ya implement hi naa kar sake ?
+22/12/25, 20:42 - SHIROYA PARTH: For seminar
+22/12/25, 20:43 - dhruv Clg: haa matlab practically for a 6th sem student, as per money, data, resources
+22/12/25, 20:45 - SHIROYA PARTH: Inshort aukaat ke bahar ka wala find karna hai seminar me like ideathon jesa..
+22/12/25, 20:45 - dhruv Clg: hao
+23/12/25, 14:20 - SHIROYA PARTH: We have to find topic ideas and research related to machine learning or data science only which we should do in a single project in 6 7 8 for these three semesters. so better and advanced topics have to be done well we have to take time and find the topic accordingly let's search everything tonight and finalize it
+23/12/25, 14:23 - Manav Clg: Yess
+23/12/25, 19:24 - dhruv Clg: guys 8:30 9 baje?
+23/12/25, 20:37 - SHIROYA PARTH: link
+23/12/25, 20:42 - dhruv Clg: tumare server ka bhejo
+mara toh dead pada hai kabse
+23/12/25, 20:42 - dhruv Clg: I can that if you want
+23/12/25, 20:43 - SHIROYA PARTH: neel bhai bhejo
+23/12/25, 20:47 - Neel Clg: https://discord.gg/HdfcAahb
+23/12/25, 20:58 - dhruv Clg: Below is a **small, pointer-wise, presentation-ready brief** that you can directly use to explain the idea to your group. The points are intentionally crisp and non-repetitive.
+
+---
+
+## IoT Security – Zero-Hack Smart Environments (Idea Brief)
+
+### 1. Background
+
+* IoT connects **homes, industries, and critical infrastructure**
+* Billions of devices are **resource-constrained and poorly secured**
+* High real-world impact: data leaks, ransomware, system shutdowns
+
+### 2. Problem Statement
+
+* Large attack surface due to:
+
+  * Weak authentication
+  * Infrequent firmware updates
+  * Always-online devices
+* Many devices get compromised **soon after internet exposure**
+
+### 3. Common IoT Attacks
+
+* DDoS attacks (e.g., Mirai botnet)
+* Device spoofing and identity hijacking
+* Firmware and supply-chain exploits
+* Insider threats in industrial systems (SCADA)
+
+### 4. Limitations of Current Defenses
+
+* Encryption and firewalls are **not sufficient**
+* AI anomaly detection struggles with:
+
+  * Zero-day attacks
+  * Low-power devices
+* Security added **after deployment**, not by design
+
+### 5. Proposed Vision: Zero-Hack Smart Environment
+
+* Security-by-default ecosystem
+* Key features:
+
+  * Self-healing and auto-isolating networks
+  * Blockchain-based device identity
+  * Zero-trust architecture
+  * AI-driven predictive threat response
+
+### 6. Major Implementation Challenges
+
+* Legacy IoT devices already deployed
+* Quantum threats to current cryptography
+* High computation and latency requirements
+* Lack of global standards and regulations
+
+### 7. Research Importance
+
+* Shows gap between **current security vs ideal future**
+* Strong relevance to:
+
+  * Cybersecurity
+  * Distributed systems
+  * AI-driven defense
+
+### 8. Conclusion
+
+* Zero-hack IoT is **not achievable today**
+* But it defines a **clear research direction**
+* Critical for securing future smart environments
+
+---
+
+If you want, I can:
+
+* Compress this into a **1-minute oral pitch**
+* Turn it into **slide headings + speaker notes**
+* Add **real attack statistics or diagrams** for stronger impact
+23/12/25, 20:58 - dhruv Clg: Below is a **concise, pointer-wise briefing** suitable for a **group discussion or initial presentation pitch**. The structure is optimized for clarity, logical flow, and quick comprehension.
+
+---
+
+## Digital Twin of a Smart City – Idea Brief
+
+### 1. Core Concept
+
+* Digital Twin = **virtual, real-time replica of a physical city**
+* Integrates **IoT sensors, GIS, AI/ML, and simulation models**
+* Enables monitoring, prediction, and decision support
+
+### 2. Why It Matters
+
+* Rapid urbanization creates issues:
+
+  * Traffic congestion
+  * Pollution
+  * Disaster management
+  * Inefficient resource utilization
+* Traditional planning is **reactive**, not predictive
+
+### 3. Current State (Partial Digital Twins)
+
+* Domain-specific implementations:
+
+  * Traffic management – Singapore
+  * Energy optimization – Helsinki
+  * Flood prediction – New York
+* Benefits:
+
+  * Scenario testing
+  * Operational efficiency
+* Limitation: **Fragmented and not fully integrated**
+
+### 4. Proposed Vision (Future Full Live Replica)
+
+* One unified platform simulating:
+
+  * Buildings, roads, vehicles
+  * Utilities (water, power, waste)
+  * Real-time city dynamics
+* AI-driven policy simulation:
+
+  * Infrastructure impact analysis
+  * Environmental and economic forecasting
+
+### 5. Key Challenges
+
+* Massive real-time data integration
+* Petabyte-scale computation and storage
+* Privacy and ethical concerns
+* High infrastructure and maintenance cost
+* Interoperability across city agencies
+
+### 6. Research Value
+
+* Highlights **technological limits vs future potential**
+* Strong scope for:
+
+  * Systems architecture research
+  * AI scalability
+  * Secure data governance
+
+### 7. Conclusion
+
+* Full smart city digital twin is **not feasible today**
+* But it represents a **critical future direction**
+* Demonstrates IT’s role in sustainable urban planning
+
+---
+
+If you want, I can also:
+
+* Convert this into **5–6 PowerPoint slides**
+* Add **simple diagrams or flow explanations**
+* Simplify it further for **non-technical teammates**
+23/12/25, 20:59 - dhruv Clg: @⁨SHIROYA PARTH⁩ you here?
+23/12/25, 21:11 - dhruv Clg: “Persistent Cross‑Reality Identity: One Digital Persona Across Physical, AR, and VR Worlds” (secure unified identity across all layers).
+
+“Emotionally Aware Multimodal AI Companions for Lifelong Mentorship” (future extension of multimodal AI assistants beyond today’s capabilities).
+
+“Planet‑Scale Digital Twin of Earth for Autonomous Policy Simulation” (simulate environment, economy, and society in real time).
+“Digital Twin of a Smart City: Future of Urban Planning” – digital twin is a real topic, but full live replica of a city is still not possible.
+
+“Global Personal Data Wallet: User‑Owned AI‑Negotiated Data Economy” (users leasing their data through smart contracts and agents).
+
+“Algorithmic World Government: A Computational Constitution Enforced by Smart Contracts and AI Courts” (fully automated governance idea).
+
+“Cybersecurity in IoT Devices for Smart Homes and Industries” – IoT security is standard topic; you propose a ‘zero‑hack’ smart environment, which is unrealistic today.
+23/12/25, 21:14 - dhruv Clg: “Emotionally Aware Multimodal AI Companions for Lifelong Mentorship” imagines an AI that can see, hear, read, and talk like a human mentor, while also sensing and responding to your emotions continuously from school to old age.[2][5]
+
+## Break the phrase into simple parts
+
+- **Multimodal AI**  
+  Current multimodal models can handle text, images, audio and sometimes video together (e.g., reading a document, looking at a picture, and listening to your voice).[1][7]
+- **Emotionally aware**  
+  The system detects emotional states from your voice tone, facial expressions, text style, and behavior patterns (tired, stressed, confused, excited) and adapts its responses accordingly.[5][9]
+- **Companion for lifelong mentorship**  
+  Instead of a one‑time chatbot, it stays with you for years, tracking your learning, goals, failures, health signals, and career progress, and giving advice and emotional support over your whole life.[8][10]
+
+So overall, the idea is: *a long‑term AI “mentor‑friend” that understands your multimodal signals and emotions, and guides you throughout life*.
+
+***
+
+## What today’s technology can do
+
+You can first show what is already possible in 2025, then extend it.
+
+- Multimodal assistants can already:  
+  - Read images/screenshots, answer questions on them, and chat by voice and text in the same session.[7][5]
+  - Analyze tone of voice or facial expressions roughly to guess emotions (sentiment analysis, basic emotion recognition).[3][9]
+  - Act as tutors or support agents that combine text, diagrams, audio explanations, and video.[2][7]
+
+This gives you a solid base: **multimodal + basic emotion detection + tutoring** already exist at prototype/product level.[10][2]
+
+***
+
+## What the “futuristic / not-feasible-now” part adds
+
+You can then explain how your idea goes beyond current capabilities.
+
+- **Deep, accurate emotional understanding**  
+  Not just “happy/sad/angry”, but nuanced, long‑term emotional patterns across years, without constant mistakes, and respecting culture and context.  
+- **Continuous lifelong personalization**  
+  One AI that grows with you from school to job to family life, maintaining a detailed memory of your experiences, skills, weaknesses, and goals across decades.  
+- **Mentorship quality**  
+  Combining roles of teacher, career counselor, therapist‑like listener, and life coach, with truly reliable emotional intelligence and ethical boundaries.  
+- **Strong safety and ethics**  
+  Handling huge sensitive personal data (emotions, mental health, private life) while staying secure, non‑manipulative, and aligned with your well‑being is still an unsolved problem.  
+
+These points make it clear why **full implementation is not realistic now**, which matches your seminar requirement.
+
+***
+
+## How to use this as your seminar topic
+
+A good seminar title for 6th sem IT:
+
+**“Emotionally Aware Multimodal AI Companions: A Future Vision for Lifelong Digital Mentorship”**
+
+You can structure it like this:
+
+### 1. Introduction: From chatbots to multimodal mentors
+
+- Briefly explain rule‑based chatbots → LLMs → multimodal AI (text + image + audio).[1][5]
+- Motivate: students and professionals often need continuous guidance, but human mentoring is limited; AI mentors are an attractive idea.  
+
+### 2. Basics of multimodal AI
+
+- Define multimodal AI and show examples: assistants that can read diagrams, screenshots, listen to queries, and respond with speech and text.[7][1]
+- Mention real use cases: education tutors, healthcare assistants, customer support copilots.[10][2]
+
+### 3. Emotion recognition in AI
+
+- Explain simple emotion detection from:  
+  - Text (sentiment analysis, emoji/words pattern).  
+  - Voice (pitch, speed, tone).  
+  - Face/video (facial expression recognition).[9][3]
+- Clarify limitations: cultural differences, misclassification, privacy issues.  
+
+### 4. Concept: Lifelong AI mentor
+
+- Describe how an ideal system would work:  
+  - Continuously tracks your learning progress, projects, exams, career choices.  
+  - Senses when you are stressed or demotivated and adjusts explanations or encouragement.  
+  - Keeps a personal knowledge graph of your skills, interests, and long‑term goals.[8][10]
+- Show scenarios:  
+  - As a school student, it helps with basics.  
+  - As a college student, it helps with coding, projects, internships.  
+  - As a professional, it suggests upskilling paths, manages burnout, etc.  
+
+### 5. Technical and ethical challenges (why not feasible now)
+
+Focus here to highlight the “implementation not feasible” angle:
+
+- **Data and privacy**  
+  Lifelong tracking needs huge personal datasets (emotions, mistakes, health, private conversations); storing and securing this safely is extremely hard.  
+- **Emotion and context accuracy**  
+  Misreading emotions or situations could give harmful advice; reliable deep emotional understanding is still beyond current AI.[3][9]
+- **Bias and manipulation**  
+  An AI that knows your emotions deeply could manipulate you (for ads, political opinions, etc.) unless strong regulations and design safeguards exist.[8][10]
+- **Dependence and mental health**  
+  People might over‑depend on the AI and reduce real human interactions, with unknown psychological effects.  
+
+### 6. Future research directions (your proposal part)
+
+- Better multimodal models that fuse text, audio, video, and sensor data with stronger emotion and context understanding.[1][8]
+- Privacy‑preserving personalization (on‑device processing, encrypted personal models).[5][9]
+- Ethical frameworks and regulations for AI companions so they stay supportive, not manipulative.[10][8]
+
+***
+
+## Why this topic is good for your level
+
+- Uses concepts you already know or can easily learn: AI basics, machine learning, multimodal inputs, user modelling, privacy, ethics.[2][1]
+- No heavy maths required: you can focus on block diagrams, architectures, example scenarios, pros/cons, and future vision.[3][5]
+- Very attractive in viva and interviews: connects AI, UX, psychology, and ethics in a simple but futuristic story.[8][10]
+
+If you want, next step can be:  
+- A short abstract (200–250 words) for this topic, or  
+- A 12–15 slide outline with headings and bullet points ready to convert into PPT.
+
+[1](https://www.shaip.com/blog/multimodal-ai-the-complete-guide-to-training-data/)
+[2](https://www.crescendo.ai/blog/multimodal-ai-examples-and-applications)
+[3](https://www.superannotate.com/blog/multimodal-ai)
+[4](https://thirdeyedata.ai/top-18-tools-and-platforms-for-multimodal-ai-solutions-development-in-2025-26/)
+[5](https://www.aicerts.ai/news/multimodal-ai-how-2025-models-transform-vision-text-audio/)
+[6](https://www.crescendo.ai/blog/crescendo-multimodal-2025)
+[7](https://wowlabz.com/top-12-multimodal-ai-models/)
+[8](https://futureagi.com/blogs/multimodal-ai-2025)
+[9](https://www.tcsion.com/blog/How-Multimodal-AI-Text--Image--Voice-Is-Redefining-Smart-Apps-in-2025)
+[10](https://www.mckinsey.com/featured-insights/mckinsey-explainers/what-is-multimodal-ai)
+23/12/25, 21:21 - dhruv Clg: <Media omitted>
+23/12/25, 21:26 - dhruv Clg: All of your topics have *related* research, but some are much better supported by existing survey/overview papers than others. For a 6th‑sem IT seminar, these are the strongest (lots of papers + easier to understand):
+
+## Topics with plenty of existing research papers
+
+### 1) Digital Twin of a Smart City (best choice)
+
+There are many surveys and case studies on smart‑city digital twins (traffic, mobility, energy, citizen feedback etc.).[1][2][3]
+You will easily find IEEE/Elsevier/Nature-style surveys like:
+- “Trends in Digital Twin Framework Architectures for Smart Cities” (smart mobility and architectures).[2][4]
+- Survey/review papers on “Digital Twin technology in Smart Cities” and “Comparative Analysis of Digital Twins in Smart Cities”.[5][1]
+
+These are almost exactly your topic; you can then add your “future full live replica smart city” angle as the not‑yet‑feasible extension.
+
+***
+
+### 2) Planet‑Scale Digital Twin of Earth
+
+There is active research on **Digital Twin Earth** from ESA, NASA, and others (Earth system modelling, climate, natural environment).[6][7]
+Examples:
+- “Digital Twin Earth: the next‑generation Earth Information System”.[6]
+- “Digital twins of the Earth with and for humans”.[7]
+- Communication/survey papers on digital twins for natural environments and Earth systems.[8][9]
+
+These focus mainly on environment/climate, but you can extend conceptually to “environment + economy + society + autonomous policy simulation” for the futuristic part.
+
+***
+
+### 3) Cybersecurity in IoT Devices for Smart Homes and Industries
+
+There are many **survey/review** papers on IoT security, cyber risk, and AI‑based IoT defence.[10][11][12]
+Examples:
+- “Cybersecurity in the Internet of Things (IoT) – Review”.[12]
+- Surveys on IoT cyber risk management and IoT-based smart grids security.[11][10]
+- Surveys on AI‑driven cybersecurity for IoT ecosystems.[13][14]
+
+You can use these as your main literature, then push the idea to a “zero‑hack smart environment”, which is clearly not feasible today.
+
+***
+
+## Topics where research exists, but more scattered/advanced
+
+These are interesting but harder to collect simple survey papers for an undergrad‑level seminar:
+
+- **Planet‑Scale Digital Twin (with full economy & society)**
+  - Environment/climate part has good literature (above), but “full Earth including economy & society + autonomous policy AI” is more conceptual than well‑documented.[7][6]
+
+- **Formal Verification of Moral Reasoning in Autonomous Agents**
+  - There *are* specialized papers on verifying ethical choices in autonomous systems and moral values in multi‑agent systems, but they are quite theoretical.[15][16][17]
+  - Good if your group is okay with logic/formal methods.
+
+- **Global Personal Data Wallet & AI‑Negotiated Data Economy**
+  - You will mostly find papers on blockchain identity, self‑sovereign identity, digital identity wallets, and data marketplaces—close but not exactly “AI‑negotiated”.[18][19][20]
+
+- **Persistent Cross‑Reality Identity**
+  - Literature appears under metaverse identity, digital identity, decentralized identity, etc.—more conceptual and scattered, less standard survey style.[19][20][21]
+
+- **Emotionally Aware Multimodal AI Companions**
+  - You will find papers on multimodal AI and affective computing (emotion recognition), but not many on full “lifelong mentor companions” as a single concept.[22][23][24]
+
+- **Algorithmic World Government / AI Courts**
+  - There is literature on algorithmic governance, government by algorithm, and global algorithmic governance, but mostly political/ethical, not classic CS surveys.[25][26][27]
+
+***
+
+## Practical recommendation for your seminar
+
+For easiest literature + strong, futuristic angle:
+
+- **Tier 1 (strongly recommended):**
+  - “Digital Twin of a Smart City: Future of Urban Planning”  
+  - “Cybersecurity in IoT Devices for Smart Homes and Industries (towards zero‑hack environments)”  
+  - Optionally: “Planet‑Scale Digital Twin of Earth …” if your group likes environment/climate.
+
+- **Tier 2 (interesting but heavier / scattered literature):**
+  - Formal verification of moral reasoning  
+  - Global personal data wallet  
+  - Cross‑reality identity  
+  - Algorithmic world government  
+  - Emotionally aware multimodal mentors  
+
+If you tell which 1–2 topics from **Tier 1** you prefer, a list of 5–7 concrete research/survey papers (with years + venues) plus a rough seminar outline for that topic can be prepared next.
+
+[1](https://www.sciencedirect.com/science/article/pii/S2352484725007127)
+[2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10934255/)
+[3](https://smartcity.efri.uniri.hr/article.php?id=15290)
+[4](https://ouci.dntb.gov.ua/en/works/9jKeQbg7/)
+[5](https://ceur-ws.org/Vol-3737/paper11.pdf)
+[6](https://www.frontiersin.org/journals/science/articles/10.3389/fsci.2024.1383659/full)
+[7](https://www.nature.com/articles/s43247-024-01626-x)
+[8](https://www.sciencedirect.com/science/article/pii/S254266052400012X)
+[9](https://ieeexplore.ieee.org/iel8/6245518/8976286/11215672.pdf)
+[10](https://www.manospanaousis.com/files/pdf/papers/parsons2023survey.pdf)
+[11](https://computerfraudsecurity.com/index.php/journal/article/download/51/47/98)
+[12](https://dsjournals.com/uploads/CYS/volume-3/issue-3/CYS-V3I3P102.pdf)
+[13](https://rjpn.org/ijcspub/papers/IJCSP23C1254.pdf)
+[14](https://www.sciencedirect.com/science/article/pii/S2542660524002476)
+[15](https://livrepository.liverpool.ac.uk/3001376/)
+[16](https://www.sciencedirect.com/science/article/pii/S0921889015003000)
+[17](https://www.iieta.org/journals/ria/paper/10.3166/RIA.31.449-470)
+[18](https://www.dock.io/post/blockchain-identity-management)
+[19](https://www.verifyed.io/blog/id-wallet)
+[20](https://consensys.io/blockchain-use-cases/digital-identity)
+[21](https://www3.weforum.org/docs/WEF_Metaverse_Identity_Defining_the_Self_in_a_Blended_Reality_2024.pdf)
+[22](https://www.shaip.com/blog/multimodal-ai-the-complete-guide-to-training-data/)
+[23](https://www.superannotate.com/blog/multimodal-ai)
+[24](https://www.aicerts.ai/news/multimodal-ai-how-2025-models-transform-vision-text-audio/)
+[25](https://en.wikipedia.org/wiki/Government_by_algorithm)
+[26](https://policyreview.info/concepts/algorithmic-governance)
+[27](https://lifestyle.sustainability-directory.com/term/algorithmic-global-governance/)
+[28](https://www.sciencedirect.com/science/article/pii/S1226798824003738)
+[29](https://dl.ifip.org/db/conf/cnsm/cnsm2024/1571071812.pdf)
+[30](https://www.utupub.fi/bitstream/handle/10024/178341/FFRC_eBook_2-2024.pdf?sequence=1&isAllowed=y)
+[31](https://academic.oup.com/gji/article/242/2/ggaf199/8154496)
+[32](https://arbor.bfh.ch/server/api/core/bitstreams/ba585350-90d4-4f54-b541-806791c562c5/content)
+[33](https://www.snap4city.org/download/video/disit/SmartCityDigitalTwin-2024-v1.pdf)
+23/12/25, 21:33 - dhruv Clg: ########################################################################################
+23/12/25, 21:35 - dhruv Clg: 8. City Traffic Congestion Prediction & Optimization
+
+Problem Statement
+Traffic congestion wastes time and fuel.
+
+What You Build
+
+Traffic dataset analysis
+
+ML prediction of congestion hotspots
+
+Interactive maps and dashboards
+
+Why It’s Impressive
+
+Visually appealing
+
+Data-heavy
+
+Good for internal demos
+
+Skills Demonstrated
+
+Data visualization
+
+Predictive modeling
+
+Research and analysis
+
+9. Fake News Detection System
+
+Problem Statement
+Misinformation spreads rapidly online.
+
+What You Build
+
+NLP classification model
+
+News credibility scoring
+
+Explainable predictions
+
+Why It’s Impressive
+
+Social relevance
+
+Clear ML use-case
+
+Good research component
+
+Skills Demonstrated
+
+NLP
+
+Text classification
+
+Evaluation metrics
+23/12/25, 21:38 - Manav Clg: Deepfake / manipulated media detection
+Topic: Deepfake detection from images or video frames.
+
+Deepfake detection is widely studied with CNNs and attention‑based models, and is regularly recommended as an advanced ML/computer‑vision research topic.
+​
+
+You can implement a lighter CNN or use pre‑trained models on an open dataset, and review recent deepfake‑detection architectures.
+23/12/25, 21:38 - dhruv Clg: 1. Predictive Maintenance for Industrial Machines Using IoT and Machine Learning
+
+Overview: Use sensor data from industrial machines (like temperature, pressure, vibration) to predict failures and optimize maintenance schedules. This project can utilize time series analysis, anomaly detection, and predictive modeling.
+
+Skills Gained: Data preprocessing, time series analysis, anomaly detection, predictive modeling, data pipeline construction.
+
+Why Impressive: Demonstrates ability to integrate ML with real-world IoT data and practical applications in industries.
+
+Tools/Tech: Python, TensorFlow/Keras, Scikit-learn, IoT sensors (Raspberry Pi, Arduino), SQL, time series models (ARIMA, LSTM), cloud computing.
+23/12/25, 21:38 - dhruv Clg: 3. Emotion Recognition System Using Deep Learning for Social Media Analysis
+
+Overview: Build a model that detects emotions (like joy, sadness, anger, etc.) in text or voice (speech recognition) from social media posts. The system can be extended to predict public sentiment on various topics.
+
+Skills Gained: Natural Language Processing (NLP), speech recognition, deep learning (CNNs, RNNs, LSTMs), sentiment analysis, data scraping.
+
+Why Impressive: NLP and sentiment analysis are highly relevant to modern applications, especially in marketing, customer service, and social media.
+
+Tools/Tech: Python, TensorFlow, PyTorch, NLTK, SpaCy, Kaggle datasets, APIs for social media data, speech recognition libraries.
+23/12/25, 21:42 - dhruv Clg: 8. AI-Driven News Article Categorization and Fake News Detection
+
+Overview: Build an AI model that classifies news articles into categories (e.g., politics, sports, etc.) and detects fake news using a combination of text classification models and fact-checking algorithms.
+
+Skills Gained: Text classification, NLP, feature extraction, unsupervised learning, data cleaning, working with large datasets.
+
+Why Impressive: Fake news detection is highly relevant and valuable to companies and governments, showing your ability to tackle complex societal problems using data.
+
+Tools/Tech: Python, TensorFlow, Keras, Scikit-learn, pandas, NLTK, web scraping for data.
+23/12/25, 21:52 - Manav Clg: Low-Resource Language Machine Translation: Building a high-quality translator for dialects that have very little digital text available.
+23/12/25, 21:54 - dhruv Clg: IoT Attendance Tracker (without hardware, using phone GPS + facial recognition).
+23/12/25, 21:59 - Manav Clg: *Automatic Video Summarizer & Quiz Generator*
+​The Goal: A user pastes a YouTube link; the AI transcribes the video, summarizes it, and creates a 5-question MCQ quiz to test their knowledge.
+​Simple Implementation: Use a YouTube transcript library + OpenAI/Gemini API for summarization.
+​Skill Gain: NLP, API integration, and prompt engineering.
+23/12/25, 22:01 - dhruv Clg: Football Player Performance Rating or Potential Prediction
+Predict a player's overall rating, potential growth, or next-season stats (e.g., goals/assists) using FIFA/SoFIFA datasets (player attributes like pace, dribbling, age, position). Add regression for continuous targets or classification for "breakout player."
+Skills: Feature engineering (position-specific weights), regression (XGBoost), handling skewed data.
+Why impressive/CV: Mirrors real scouting (e.g., identifying undervalued talent); visualize player radars/comparisons.
+Timeline: 3-5 months data/EDA + modeling; extend with time-series on historical FIFA versions.
+
+Football Match Outcome Prediction
+Predict win/draw/loss (or probabilities) for matches using historical results, team form, player stats (e.g., Kaggle Football Match Probability dataset or European leagues data). Incorporate home advantage, injuries (simulated), or odds.
+Skills: Classification (Logistic Regression, Random Forest, Neural Nets), time-series (recent form as rolling averages).
+Why: Highly engaging—backtest on Premier League seasons; dashboard for upcoming fixtures. Real applications in betting/analytics firms.
+Timeline: Core model quick; add ensemble/time-series for depth.
+23/12/25, 22:10 - SHIROYA PARTH: Guys you continue and keep sending topics ideas on WhatsApp. I will join you in 10-15 minutes My WiFi is working fine .. testing in progress
+23/12/25, 22:33 - dhruv Clg: guys kiya karna hai 
+itna hii topics hai baki sab reparative and L hai
+23/12/25, 22:34 - Manav Clg: To ye hi topics me se select kar lete hai koi 5
+23/12/25, 22:35 - SHIROYA PARTH: Seminar or project konse me 5 ??
+23/12/25, 22:35 - dhruv Clg: my ranking top to bottom
+
+Football Player Performance Rating or Potential Prediction
+Emotion Recognition System Using Deep Learning for Social Media Analysis
+IoT Attendance Tracker (without hardware, using phone GPS + facial recognition).
+
+Fake News Detection System
+AI-Driven News Article Categorization and Fake News Detection
+
+City Traffic Congestion Prediction & Optimization
+23/12/25, 22:35 - SHIROYA PARTH: For project??
+23/12/25, 22:36 - dhruv Clg: lets keep 2 2 for both 
+jayda option degay toh woh confus hoo jayega
+23/12/25, 22:36 - dhruv Clg: yes
+23/12/25, 22:36 - Manav Clg: Haan wahi
+23/12/25, 22:37 - Manav Clg: Seminar ke liye 1 urban wala and IOT wala rakhte hai
+23/12/25, 22:37 - SHIROYA PARTH: Project ka detail preview ho sake to bhejo to kal ham dikhaa de points wise implementation
+23/12/25, 22:38 - dhruv Clg: hum log toh phlele 2 2 topics par aggree upon kare
+23/12/25, 22:39 - SHIROYA PARTH: Select hone ke baad details walaa ek overview dekhna padega na ??
+23/12/25, 22:40 - SHIROYA PARTH: Timeline type kindaa ..
+23/12/25, 22:40 - dhruv Clg: woh toh gpt kar degay 
+phele topic konsa?
+23/12/25, 22:41 - SHIROYA PARTH: Unko detail me explain karne k liye kuch to chahiye hoga na like apan 2 2 topic choose kare ya mainly topics find out kiye uska preview usko batana padegaa na ..
+23/12/25, 22:42 - dhruv Clg: hoo gaya tara wifi
+23/12/25, 22:42 - dhruv Clg: discord aa confuing hoo raha
+23/12/25, 22:45 - dhruv Clg: !
+23/12/25, 22:47 - dhruv Clg: *Seminar*
+- Digital Twin of a Smart City
+- Cybersecurity in IoT Devices for Smart Homes and Industries
+23/12/25, 23:53 - dhruv Clg: *Project*
+- Football
+- IoT Attendance Tracker
+24/12/25, 01:39 - dhruv Clg: <Media omitted>
+24/12/25, 12:01 - SHIROYA PARTH: Crowd surveillance
+24/12/25, 12:02 - SHIROYA PARTH: This is the topic given by akash sir do some research and prepare something in written before 3 pm ..
+24/12/25, 12:29 - dhruv Clg: project and seminar ka kiya hua
+24/12/25, 12:31 - SHIROYA PARTH: Vo sab akash sir karke de denge..
+24/12/25, 12:32 - dhruv Clg: sir ko bol 3 baje se phele se kaha hoga?
+24/12/25, 12:32 - dhruv Clg: tum log ko karna padega
+24/12/25, 12:32 - dhruv Clg: mai toh ghar par hii nahi hu
+24/12/25, 12:32 - SHIROYA PARTH: Matlab unhone final ka nahi bolaa bas kahaa hai ki is topic par thoda research karo or google karke thodi info collect karke laao technical terms me..
+24/12/25, 12:33 - SHIROYA PARTH: Inke full hai kal hi to dekha tha hamne infact srikant sir ne khud kahaa hai akash ko ki ye students ko apne under lelo ye badhiya students hai kal dono se milne gaye the..
+24/12/25, 12:37 - dhruv Clg: ttyl abhii thoda kaam mai hu
+24/12/25, 12:38 - dhruv Clg: test kar raha kiya hamko
+24/12/25, 12:39 - dhruv Clg: and if final nahi hai matlab? topic yeh mentorship lega ki nahi woh
+24/12/25, 12:39 - SHIROYA PARTH: Final matlab ham 4 uske under to final hai but football topic final mat karo esa kahaa..
+24/12/25, 12:39 - SHIROYA PARTH: Good question 👍
+Now you’re thinking like an IT student, not just memorizing a definition.
+I’ll explain this step-by-step, very clearly, and from your point of view as an IT student.
+
+
+---
+
+How Crowd Surveillance is Beneficial for You as an IT Student
+
+Think of crowd surveillance not as a camera topic, but as a complete IT ecosystem.
+
+
+---
+
+1. How YOU Should See Crowd Surveillance (IT Perspective)
+
+As an IT student, you should see crowd surveillance as:
+
+> A real-world problem that can be solved using software, data, and intelligence.
+
+
+
+It combines:
+
+Programming
+
+Data processing
+
+AI / ML
+
+Networking
+
+Databases
+
+Cloud computing
+
+
+This makes it a perfect IT domain topic.
+
+
+---
+
+2. Skills You Learn from Crowd Surveillance
+
+1️⃣ Programming Skills
+
+You can work with:
+
+Python (most common)
+
+Java
+
+C++ (for performance)
+
+JavaScript (for dashboards)
+
+
+📌 Example:
+
+# Simple people counter logic
+if people_count > limit:
+    alert("Overcrowding detected")
+
+👉 This improves your logic building & problem-solving.
+
+
+---
+
+2️⃣ Artificial Intelligence & Machine Learning
+
+Crowd surveillance heavily uses:
+
+Face detection
+
+Object detection
+
+Motion tracking
+
+Behavior analysis
+
+
+Tools you can learn:
+
+OpenCV
+
+TensorFlow
+
+PyTorch
+
+YOLO
+
+
+📌 Example:
+
+Detect people in video frames
+
+Count crowd density
+
+Predict panic situations
+
+
+👉 This makes you industry-ready in AI.
+
+
+---
+
+3️⃣ Data Science & Analytics
+
+Crowd systems generate huge data:
+
+Number of people
+
+Time spent
+
+Movement patterns
+
+
+You learn:
+
+Data collection
+
+Data cleaning
+
+Visualization
+
+Pattern analysis
+
+
+📌 Example:
+
+Peak crowd time at a railway station
+
+Heat maps of movement
+
+
+👉 This strengthens your data analysis skills.
+
+
+---
+
+4️⃣ Database & Backend Knowledge
+
+You’ll store:
+
+Video metadata
+
+Crowd count logs
+
+Alerts
+
+User roles
+
+
+Technologies:
+
+MySQL / PostgreSQL
+
+MongoDB
+
+Firebase
+
+
+👉 You learn real backend design, not just theory.
+
+
+---
+
+5️⃣ Cloud Computing & DevOps
+
+Crowd surveillance is often cloud-based:
+
+Live video streaming
+
+Storage
+
+Real-time alerts
+
+
+Cloud platforms:
+
+AWS
+
+Google Cloud
+
+Azure
+
+
+👉 This helps you enter cloud & DevOps roles.
+
+
+---
+
+3. Academic Benefits (College & Exams)
+
+📘 Seminar Topic
+
+Crowd surveillance is: ✔ Modern
+✔ Trending
+✔ Easy to justify
+✔ Highly technical
+
+Teachers LOVE such topics because:
+
+Social relevance
+
+Practical application
+
+Industry value
+
+
+
+---
+
+📘 Mini Project / Final Year Project
+
+You can build:
+
+Crowd counting system
+
+Overcrowding alert system
+
+Smart surveillance dashboard
+
+
+👉 Easy to explain in viva and score well.
+
+
+---
+
+📘 Research Paper Opportunity
+
+You can write papers on:
+
+AI-based crowd density estimation
+
+Privacy-preserving surveillance
+
+Smart city crowd monitoring
+
+
+👉 Good for:
+
+Publications
+
+Higher studies
+
+Resume strength
+
+
+
+---
+
+4. Career Benefits (VERY IMPORTANT)
+
+Job Roles You Can Target
+
+After learning crowd surveillance concepts:
+
+Role	How Crowd Surveillance Helps
+
+Software Developer	Backend + logic
+AI/ML Engineer	Vision + ML
+Data Analyst	Crowd data insights
+Cloud Engineer	Video streaming & storage
+Cyber Security	Surveillance data protection
+
+
+👉 One topic → Multiple career paths.
+
+
+---
+
+5. Real-World Impact (Why It Matters)
+
+As an IT professional, you’re not just coding — you’re:
+
+Preventing stampedes
+
+Saving lives
+
+Improving public safety
+
+Helping smart cities
+
+
+This gives you: ✔ Technical value
+✔ Social impact
+✔ Ethical awareness
+
+
+---
+
+6. How Deep YOU Should Study This Topic
+
+Level 1 – Basics (Must)
+
+What is crowd surveillance
+
+Why it is needed
+
+Applications
+
+
+Level 2 – Technical (Recommended)
+
+CCTV + AI architecture
+
+Crowd detection algorithms
+
+Data flow
+
+
+Level 3 – Practical (Best)
+
+Small Python project
+
+Use OpenCV
+
+Real-time crowd counter
+
+
+
+---
+
+7. One-Line IT Student View (Use in Seminar/Viva)
+
+> “Crowd surveillance is an interdisciplinary IT domain that integrates programming, AI, data analytics, and cloud computing to solve real-world public safety problems.”
+
+
+
+
+---
+
+8. Next Step (VERY IMPORTANT)
+
+If you want, I can: 1️⃣ Give complete seminar structure
+2️⃣ Design a mini project roadmap (6 months plan)
+3️⃣ Provide simple Python + OpenCV project
+4️⃣ Help you convert this into a research paper topic
+
+Just tell me what you want next 🚀
+24/12/25, 12:41 - dhruv Clg: okay toh project ka topic woh bata raha inshort
+24/12/25, 12:43 - SHIROYA PARTH: He said that this is a trending and high-value project that will be extended. So, we need to do some research on this crowd surveillance topic and gather detailed information on related topics and projects. He will finalize everything else and give it to us by 3 PM today and everything will be done on today onwards..
+24/12/25, 12:47 - Neel Clg: 🔥 AI-Based Crowd Surveillance System
+
+(Large-Scale, Expandable Project)
+
+1️⃣ What is Crowd Surveillance?
+
+Crowd Surveillance is a computer-vision-based system that automatically monitors public places using video feeds to:
+
+Count people
+
+Measure crowd density
+
+Detect abnormal or risky behavior
+
+Generate alerts in real time
+
+
+It reduces manual monitoring and helps in public safety management.
+
+
+---
+
+2️⃣ Real-World Use Cases (VERY IMPORTANT for Viva)
+
+Railway stations
+
+Airports
+
+Malls
+
+Stadiums
+
+Religious gatherings
+
+Protests & public events
+
+
+
+---
+
+3️⃣ Core Problem Statement
+
+> Manual monitoring of CCTV footage is inefficient, error-prone, and slow.
+There is a need for an automated system that can analyze crowd behavior in real time and alert authorities when unsafe situations occur.
+
+
+
+
+---
+
+4️⃣ Project Objective
+
+Automatically detect and count people from video
+
+Identify high-density zones
+
+Detect abnormal crowd movement
+
+Display analytics on a web dashboard
+
+Generate alerts for dangerous situations
+
+
+
+---
+
+5️⃣ System Overview (High-Level)
+
+Camera / Video Feed
+        ↓
+Frame Extraction
+        ↓
+Person Detection (AI Model)
+        ↓
+Crowd Analysis
+        ↓
+Alert Engine
+        ↓
+Web Dashboard
+
+
+---
+
+6️⃣ Semester-Wise Breakdown (This makes it PERFECT)
+
+
+---
+
+🔹 6th Semester – Basic Crowd Surveillance (MVP)
+
+🎯 Goal:
+
+Prove the concept clearly
+
+Features:
+
+Upload video / use webcam
+
+Detect people using AI model
+
+Count total number of people
+
+Display count on screen
+
+Store results in database
+
+
+Technologies:
+
+Python
+
+OpenCV
+
+YOLOv8 (pretrained)
+
+Flask backend
+
+Simple HTML dashboard
+
+
+📌 This is enough for 6th semester submission.
+
+
+---
+
+🔹 7th Semester – Smart Monitoring
+
+🎯 Goal:
+
+Make the system intelligent
+
+Add:
+
+Crowd density calculation
+
+Heatmap visualization
+
+Threshold-based alerts
+
+Time-based analytics
+
+Email alerts
+
+
+New Concepts:
+
+Object tracking
+
+Region of interest (ROI)
+
+Density metrics
+
+
+📌 Now it looks like a real surveillance system.
+
+
+---
+
+🔹 8th Semester – Advanced & Real-Time
+
+🎯 Goal:
+
+Industry-level system
+
+Add:
+
+Multi-camera input
+
+Real-time streaming
+
+Abnormal behavior detection
+
+Predict crowd surge
+
+Scalable architecture
+
+
+Advanced Topics:
+
+Deep learning
+
+Behavior analysis
+
+Optimization
+
+Performance tuning
+
+
+📌 This is final-year worthy.
+
+
+---
+
+7️⃣ Key Modules Explained (Very Important)
+
+
+---
+
+🔸 1. Video Processing Module
+
+Extracts frames from live or recorded video
+
+Controls FPS to reduce load
+
+
+
+---
+
+🔸 2. Person Detection Module
+
+Uses YOLO to detect humans
+
+Outputs bounding boxes
+
+Filters only “person” class
+
+
+
+---
+
+🔸 3. Crowd Counting Module
+
+Counts detected persons
+
+Maintains count per frame / area
+
+
+
+---
+
+🔸 4. Density Analysis Module
+
+Calculates people per unit area
+
+Identifies overcrowded zones 
+
+
+---
+
+🔸 5. Alert Generation Module
+
+Triggers alerts when threshold crossed
+
+Stores alert logs
+
+
+
+---
+
+🔸 6. Dashboard Module
+
+Shows live count
+
+Graphs & history
+
+Heatmaps
+
+
+
+---
+
+8️⃣ Technologies Used (Student-Friendly)
+
+Layer	Technology
+
+Programming	Python
+AI	YOLOv8
+CV	OpenCV
+Backend	Flask / FastAPI
+Frontend	HTML, CSS, JS
+Database	SQLite / MongoDB
+
+
+
+---
+
+9️⃣ Dataset & Testing (Easy Part)
+
+Use recorded crowd videos
+
+Public datasets:
+
+UCSD Crowd Dataset
+
+PETS Dataset
+
+
+You can also record your own videos
+
+
+📌 No CCTV access needed.
+
+
+---
+
+🔟 Advantages
+
+Automated monitoring
+
+Real-time insights
+
+Scalable
+
+Reduces human error
+
+Useful for smart cities
+
+
+
+---
+
+⚠️ Limitations (Examiners LOVE this)
+
+Performance drops in heavy occlusion
+
+Lighting affects detection
+
+Privacy concerns
+
+Requires good camera angles
+
+
+
+---
+
+🔮 Future Enhancements (Must Mention)
+
+Face recognition (optional)
+
+Emotion detection
+
+Cross-camera tracking
+
+Cloud-based scaling
+
+Mobile alert app
+
+
+
+---
+
+🔥 Why This Project is PERFECT for You
+
+Large but modular
+
+Highly practical
+
+Strong AI exposure
+
+Easy to demo
+
+Faculty-impressive
+
+Placement-oriented
+
+
+
+---
+
+If you want next, I can:
+
+Write full project abstract
+
+Create architecture diagram
+
+Design database schema
+
+Provide step-by-step implementation plan
+
+Help with viva questions & answers
+
+
+Just tell me 👉
+Do you want 6th semester MVP implementation plan next?
+24/12/25, 12:50 - SHIROYA PARTH: Perfect 👍
+Now I’ll treat this seriously as a 1-year, high-value IT project for 4 students, not a normal college project.
+I’ll give you clear ideas + architecture + semester-wise extension plan, explained step-by-step in simple language.
+
+
+---
+
+High-Value Crowd Surveillance Project (1-Year Plan)
+
+Project Vision (Very Important)
+
+> Build an AI-based Smart Crowd Surveillance System that can monitor, analyze, and predict crowd behavior in real time and help authorities prevent overcrowding, panic, and accidents.
+
+
+
+This is industry-level, research-friendly, and extendable across 6th, 7th, and 8th semesters.
+
+
+---
+
+Core Project Title (You can modify)
+
+“AI-Driven Smart Crowd Surveillance and Behavior Analysis System”
+
+
+---
+
+Why This Project Is HIGH VALUE
+
+✔ Uses AI & Computer Vision
+✔ Real-time processing
+✔ Socially relevant (safety, smart cities)
+✔ Extendable every semester
+✔ Suitable for research paper
+✔ Clear role division for 4 students
+
+
+---
+
+PROJECT IDEA OPTIONS (Choose 1 MAIN, Others as Extensions)
+
+
+---
+
+IDEA 1 (MAIN): Real-Time Crowd Density Monitoring & Alert System
+
+What It Does
+
+Takes video input (CCTV / recorded video)
+
+Detects people in each frame
+
+Counts people
+
+Calculates crowd density
+
+Sends alert if overcrowding is detected
+
+
+Key Features
+
+Live crowd count
+
+Density level (Low / Medium / High)
+
+Alert system
+
+Dashboard for visualization
+
+
+Why This Is Perfect
+
+Simple start
+
+Strong base
+
+Easy to extend later
+
+
+
+---
+
+IDEA 2 (EXTENSION): Abnormal Crowd Behavior Detection
+
+What It Adds
+
+Detects panic situations
+
+Sudden running
+
+Unusual motion patterns
+
+
+Example
+
+If people suddenly move fast → system flags possible emergency
+
+
+---
+
+IDEA 3 (EXTENSION): Crowd Flow & Heatmap Analysis
+
+What It Adds
+
+Tracks movement direction
+
+Creates heatmaps
+
+Shows congested zones
+
+
+Real-World Use
+
+Railway stations
+
+Malls
+
+Stadium exits
+
+
+
+---
+
+IDEA 4 (ADVANCED): Predictive Crowd Analytics (Final Semester)
+
+What It Adds
+
+Predicts future overcrowding
+
+Uses historical data
+
+Helps authorities plan in advance
+
+
+
+---
+
+SYSTEM ARCHITECTURE (Simple View)
+
+Camera / Video Input
+        ↓
+Preprocessing (Frames)
+        ↓
+AI Model (People Detection)
+        ↓
+Crowd Count & Density Calculation
+        ↓
+Behavior Analysis
+        ↓
+Database Storage
+        ↓
+Dashboard & Alerts
+
+
+---
+
+TECHNOLOGIES YOU WILL USE
+
+Layer	Technology
+
+Programming	Python
+AI / CV	OpenCV, YOLO
+Backend	Flask / FastAPI
+Database	MySQL / MongoDB
+Frontend	HTML, CSS, JS
+Visualization	Charts, Heatmaps
+Cloud (Optional)	AWS / Firebase
+
+
+
+---
+
+ROLE DISTRIBUTION (VERY IMPORTANT FOR 4 STUDENTS)
+
+Student 1 – AI & Computer Vision
+
+Person detection
+
+Crowd counting
+
+Model optimization
+
+
+Student 2 – Backend & Database
+
+APIs
+
+Data storage
+
+Alert system
+
+
+Student 3 – Frontend & Dashboard
+
+UI
+
+Charts
+
+Live statistics
+
+
+Student 4 – Research, Testing & Documentation
+
+Research papers
+
+System evaluation
+
+Reports & presentations
+
+
+👉 This makes viva very strong because everyone has a clear role.
+
+
+---
+
+SEMESTER-WISE DEVELOPMENT PLAN
+
+
+---
+
+6th Semester – Foundation (3–4 Months)
+
+Deliverables
+
+✔ Literature survey
+✔ Problem definition
+✔ Basic crowd detection
+✔ Static video testing
+
+Output
+
+People counting from video
+
+Simple alert logic
+
+
+
+---
+
+7th Semester – Intelligence & Expansion (4 Months)
+
+Add Features
+
+✔ Real-time processing
+✔ Density classification
+✔ Behavior analysis
+✔ Web dashboard
+
+Output
+
+Live system
+
+Admin dashboard
+
+Graphs & alerts
+
+
+
+---
+
+8th Semester – Advanced & Research Level (4 Months)
+
+Add Advanced Modules
+
+✔ Predictive analytics
+✔ Heatmaps
+✔ Privacy features
+✔ Performance optimization
+
+Output
+
+Research paper
+
+Final product demo
+
+Industry-level presentation
+
+
+
+---
+
+RESEARCH PAPER IDEAS (You Can Publish)
+
+1. AI-Based Crowd Density Estimation for Smart Public Spaces
+
+
+2. Real-Time Crowd Surveillance Using Deep Learning
+
+
+3. Behavioral Analysis of Crowds Using Computer Vision
+
+
+4. Privacy-Preserving Crowd Surveillance Systems
+
+
+
+
+---
+
+WHY TEACHERS & EXAMINERS WILL LOVE THIS
+
+✔ Trending topic
+✔ Clear problem → solution
+✔ Real-world impact
+✔ Research scope
+✔ Teamwork visible
+✔ Extension over semesters
+
+
+---
+
+FINAL ONE-LINE PROJECT STATEMENT (VERY IMPORTANT)
+
+> This project focuses on designing an AI-driven crowd surveillance system capable of real-time monitoring, behavior analysis, and predictive crowd management for smart public environments.
+
+
+
+
+---
+
+NEXT STEP (Tell Me This)
+
+I can now: 1️⃣ Create exact project proposal format
+2️⃣ Design module-wise system diagram
+3️⃣ Give step-by-step coding roadmap
+4️⃣ Create seminar + viva Q&A
+5️⃣ Convert this into a research paper outline
+
+👉 Tell me what you want next, and I’ll build it with you like a mentor 🚀
+24/12/25, 12:54 - dhruv Clg: Below is a short, simple, and mentor-friendly guide you can directly use to understand, build, and propose a Crowd Surveillance Project for a 6th-semester college project.
+The focus is on “how it works” and “how we will build it” in simple technical terms.
+
+
+---
+
+1. Project Title (Simple)
+
+AI-Based Crowd Surveillance System using Computer Vision
+
+
+---
+
+2. Problem Statement (Why this project?)
+
+In crowded places (college, events, stations), it is hard to:
+
+Count people manually
+
+Detect overcrowding
+
+Identify unusual behavior
+
+
+Manual monitoring via CCTV is time-consuming and error-prone
+
+
+Solution:
+Use AI + CCTV cameras to automatically monitor, count, and analyze crowds.
+
+
+---
+
+3. Project Objective (What we want to achieve)
+
+Detect people in video footage
+
+Count number of people in real time
+
+Identify overcrowded areas
+
+Generate alerts if crowd limit is exceeded
+
+Help authorities monitor safely and efficiently
+
+
+
+---
+
+4. System Overview (High-Level Idea)
+
+Input → Processing → Output
+
+1. Camera captures video
+
+
+2. AI model detects people
+
+
+3. System counts & analyzes
+
+
+4. Alerts / reports generated
+
+
+
+
+---
+
+5. Workflow (Step-by-Step)
+
+Step 1: Video Input
+
+CCTV camera or recorded video
+
+Can also use laptop webcam for demo
+
+
+Step 2: Frame Extraction
+
+Video is broken into frames (images)
+
+Example: 30 images per second
+
+
+Step 3: Person Detection
+
+AI model identifies humans in each frame
+
+Draws bounding boxes around people
+
+
+Step 4: Crowd Counting
+
+Count number of detected people
+
+Store count for each frame
+
+
+Step 5: Analysis
+
+Compare count with predefined limit
+
+Detect:
+
+Normal crowd
+
+Overcrowding
+
+
+
+Step 6: Alert System
+
+If crowd > limit:
+
+Show warning message
+
+Sound alert (optional)
+
+
+
+Step 7: Output Display
+
+Live video with boxes
+
+Crowd count shown on screen
+
+Status: SAFE / OVERCROWDED
+
+
+
+---
+
+6. Technologies Required (Simple Explanation)
+
+Programming Language
+
+Python
+
+Easy to use
+
+Strong AI & image libraries
+
+
+
+Computer Vision
+
+OpenCV
+
+Reads video
+
+Handles image processing
+
+
+
+AI / Machine Learning
+
+YOLO (You Only Look Once)
+
+Fast and accurate object detection
+
+Pre-trained to detect people
+
+
+
+Optional (For Advanced Version)
+
+Flask – Web dashboard
+
+SQLite / CSV – Store crowd data
+
+
+
+---
+
+7. Hardware Requirements
+
+Laptop / PC
+
+Webcam or CCTV footage
+
+No special hardware required (CPU is enough)
+
+
+
+---
+
+8. Software Requirements
+
+Python 3.x
+
+OpenCV
+
+NumPy
+
+YOLO model files
+
+VS Code / PyCharm
+
+
+
+---
+
+9. Dataset / Training (Simple)
+
+We mostly use pre-trained YOLO model
+
+No need to train from scratch
+
+If required:
+
+Public datasets like crowd images
+
+Images labeled with people
+
+
+
+
+---
+
+10. Algorithm (In Simple Words)
+
+1. Read video
+
+
+2. Convert video to frames
+
+
+3. Apply YOLO model
+
+
+4. Detect people
+
+
+5. Count people
+
+
+6. Compare with threshold
+
+
+7. Show alert if needed
+
+
+
+
+---
+
+11. Pseudo Code (Very Simple)
+
+Start Camera
+While video is running:
+    Capture frame
+    Detect people using AI model
+    Count people
+    If count > limit:
+        Show alert
+    Display video
+End
+
+
+---
+
+12. Expected Output
+
+Live video with bounding boxes
+
+Number of people displayed
+
+Warning message when crowd exceeds limit
+
+
+
+---
+
+13. Applications
+
+College campuses
+
+Malls
+
+Railway stations
+
+Events & concerts
+
+Smart cities
+
+
+
+---
+
+14. Advantages
+
+Real-time monitoring
+
+Reduces manual work
+
+High accuracy
+
+Scalable system
+
+
+
+---
+
+15. Limitations
+
+Performance depends on camera quality
+
+Poor lighting can affect detection
+
+Very dense crowds may reduce accuracy
+
+
+
+---
+
+16. Future Enhancements
+
+Face recognition (optional)
+
+Heatmap visualization
+
+Behavior analysis
+
+Cloud-based monitoring
+
+Mobile app alerts
+
+
+
+---
+
+17. Why This Project Is Good for 6th Semester
+
+Uses AI + Python
+
+Practical & real-world problem
+
+Easy to demonstrate
+
+Strong resume value
+
+Matches current industry trends
+
+
+
+---
+
+18. How to Explain to Mentor (One-Line Pitch)
+
+> “Sir, we are proposing an AI-based crowd surveillance system that uses computer vision to automatically detect, count, and monitor people in real time using CCTV footage, helping improve safety and crowd management.”
+
+
+
+
+---
+
+If you want, I can:
+
+Prepare a project proposal PDF
+
+Create PPT slides
+
+Provide block diagram
+
+Share sample Python code
+
+Help with mentor Q&A preparation
+
+
+Just tell me what you need next.
+24/12/25, 12:55 - dhruv Clg: *prompt*
+make me workflow, thinking, all needed information or knowledge for Crowd surveillance project for 6th semester student, all things in short and simple way
+mainly all the how to's and technical stuff but in simple terms
+
+we aim to make it for our college project but we need to propose this idea with all knowing to our class mentor for his approval
+24/12/25, 13:06 - dhruv Clg: mara kuch input chahiye hoga toh let me know
+24/12/25, 13:08 - dhruv Clg: Below are super-short, clear pitch points you can speak in 1–2 minutes to your mentor.
+
+
+---
+
+Crowd Surveillance Project – Pitch Points
+
+Project Title: AI-Based Crowd Surveillance System
+
+Problem: Manual CCTV monitoring is inefficient in crowded areas
+
+Solution: Use AI to automatically detect and count people from video
+
+How it Works:
+
+Camera captures video
+
+AI detects people in each frame
+
+System counts crowd size in real time
+
+Alert shown if crowd limit exceeds
+
+
+Technology Used:
+
+Python
+
+OpenCV
+
+YOLO (pre-trained AI model)
+
+
+Output:
+
+Live video with bounding boxes
+
+Crowd count displayed
+
+Overcrowding warning
+
+
+Applications:
+
+College campus
+
+Events and public places
+
+
+Why This Project:
+
+Real-world use case
+
+Uses AI & computer vision
+
+Suitable for 6th-semester level
+
+
+Future Scope:
+
+Heatmaps
+
+Behavior analysis
+
+Web dashboard
+
+
+
+
+---
+
+One-Line Closing
+
+> “This project demonstrates practical use of AI to improve safety through real-time crowd monitoring.”
+
+
+
+If you want, I can also make:
+
+30-second ultra-short pitch
+
+Mentor Q&A answers
+
+1-slide pitch PPT
+24/12/25, 13:09 - dhruv Clg: mentioned YOLO(pretrained model) and OpenCV
+24/12/25, 13:10 - dhruv Clg: OpenCV for video handling and image processing
+24/12/25, 13:13 - SHIROYA PARTH: Ok bro abhi baat karke aate hai break ke baad then me batata hu..
+24/12/25, 13:27 - dhruv Clg: Yes — there are real-world implementations and research papers that support crowd surveillance systems and make strong references for your project pitch.
+
+
+---
+
+1. Real-World Implementations (Practical Use Cases)
+
+India & Other Public Deployments
+
+Nagpur Police AI Crowd Management System — AI-powered crowd monitoring installed with CCTV and drones to track crowd density and anomalies at large gatherings. 
+
+Magh Mela (Prayagraj) — AI-based crowd control and surveillance systems are being used for pilgrim safety during massive gatherings with integrated cameras and analytics. 
+
+Pune Police AI Analytics for Ganeshotsav — Over 400 AI-enabled cameras used to monitor crowd and alert for overcrowding or threats in real time. 
+
+
+Key Insight for Pitch:
+These illustrate how government and smart policing units are deploying AI surveillance systems in real environments to monitor crowds and improve safety.
+
+
+---
+
+2. Research Papers You Can Cite (For Proposal Credibility)
+
+Here are research papers and academic sources relevant to your project concept — useful for the literature review or technical justification section of your proposal:
+
+1. Abnormal Crowd Behaviour Recognition Review
+
+Survey on using computer vision to detect not just crowd count but unusual behaviours, which shows academic interest in real-time surveillance. 
+
+
+
+2. YOLO-Based Real-Time Crowd Detection (ResearchGate)
+
+Describes real-time crowd detection using YOLO and region measurement, similar to your project idea. 
+
+
+
+3. Crowd Management Model using YOLO (2025)
+
+Proposal of a real-time crowd management model that uses YOLO for object detection and crowd density estimation in surveillance feeds. 
+
+
+
+4. Real-Time Crowd Monitoring and Management (ResearchGate / IR papers)
+
+Presents real-time crowd monitoring systems that detect and analyze people from video streams, aligning closely with your technical goals. 
+
+
+
+5. Human Detection & Crowd Counting Using YOLO
+
+Research paper comparing deep learning–based human detection and counting approaches — excellent to reference for methodology justification. 
+
+
+
+
+
+---
+
+3. Simple “Paper References” Text for Your Pitch
+
+You can include these in your proposal document or pitch deck:
+
+R. Zhao et al., “Abnormal Crowd Behaviour Recognition” — shows computer vision research on real-time detection of crowd anomalies and behaviors. 
+
+MŞ Gündüz, “A new YOLO-based method for real-time crowd detection” — demonstrates real-time people detection in video using YOLO models. 
+
+“Crowd Management Model using YOLO” — proposes a practical crowd detection and density estimation system using deep learning. 
+
+“Real-Time Crowd Monitoring and Analysis System” — details a real-time crowd monitoring solution with object tracking and counting, similar to your project. 
+
+
+
+---
+
+4. How These Help Your Proposal
+
+Use this section in your pitch or document:
+
+Why This Topic Has Academic & Real Use Case Support:
+
+Real-world implementations in India (Nagpur, Pune, Magh Mela) demonstrate practical adoption of AI crowd surveillance in public safety. 
+
+Multiple research papers show academic validation of the methods you plan to use (YOLO, real-time counting, monitoring). 
+
+These sources strengthen your project’s credibility for approval.
+
+
+
+---
+
+5. Optional: Where to Find These Papers
+
+You can get the full papers from:
+
+ResearchGate — search by title or keywords from the citations
+
+Google Scholar — for free PDF links
+
+University library access (if available)
+
+
+
+---
+
+If you want, I can prepare a reference list formatted in IEEE/APA style ready to paste into your project document.
+24/12/25, 13:34 - SHIROYA PARTH: Crowd counting
+
+Behavior detection
+
+Movement analysis
+
+Event management
+
+Privacy-aware AI
+
+Prediction & analytics
+24/12/25, 13:35 - SHIROYA PARTH: 1️⃣ AI-Based Real-Time Crowd Density Monitoring System
+What This Project Is
+A system that counts people in real-time and detects overcrowding using cameras and AI.
+What You Build
+People detection model
+Crowd counter
+Density classification (Low / Medium / High)
+Alert system
+Technologies
+Python, OpenCV
+YOLO / CNN
+Flask (backend)
+Extensions (Across Semesters)
+Add live dashboard
+Add mobile alerts
+Cloud deployment
+Why This Is Important
+Prevents:
+Stampedes
+Overcrowding accidents
+📌 Best for beginners → strong base project
+24/12/25, 13:35 - SHIROYA PARTH: 2️⃣ Abnormal Crowd Behavior Detection System
+What This Project Is
+Detects unusual or dangerous crowd behavior automatically.
+Example Behaviors
+Sudden running
+Aggressive movement
+Panic situation
+What You Build
+Motion tracking
+Speed analysis
+Behavior classification
+Skills You Learn
+Machine learning
+Pattern recognition
+Time-series analysis
+Extensions
+Panic prediction
+Emergency alerts
+Integration with police systems
+📌 Looks very impressive in viva
+24/12/25, 13:35 - SHIROYA PARTH: 3️⃣ Crowd Flow & Movement Pattern Analysis System
+What This Project Is
+Analyzes how people move inside a space.
+What You Build
+Direction tracking
+Entry/exit flow analysis
+Heatmaps
+Real-World Use
+Mall design
+Railway stations
+Event management
+Technologies
+Optical flow
+OpenCV
+Data visualization
+Extensions
+Bottleneck detection
+Exit optimization
+📌 Strong data + visualization project
+24/12/25, 13:36 - SHIROYA PARTH: 4️⃣ Smart Event Crowd Management System
+What This Project Is
+A complete crowd control system for events (concerts, festivals, rallies).
+What You Build
+Crowd limit enforcement
+Zone-based monitoring
+Emergency alerts
+Additional Modules
+QR-based entry counting
+Mobile app alerts
+Real-time admin panel
+Extensions
+AI-based crowd prediction
+Disaster response planning
+📌 Very useful for smart city & government projects
+24/12/25, 13:36 - SHIROYA PARTH: 5️⃣ Privacy-Preserving Crowd Surveillance System
+What This Project Is
+A system that monitors crowds without identifying individuals.
+Key Idea
+No face recognition
+Only silhouettes / counts
+Anonymized data
+What You Build
+Face blurring
+Anonymous tracking
+Secure data handling
+Why This Matters
+Ethical AI
+Data privacy laws
+Public acceptance
+Extensions
+Differential privacy
+Secure cloud storage
+📌 Research-oriented & modern topic
+24/12/25, 13:36 - SHIROYA PARTH: 6️⃣ Predictive Crowd Analytics & Risk Forecasting System
+What This Project Is
+Uses past crowd data to predict future crowd behavior.
+Example
+Predict peak time at station
+Predict overcrowding risk
+What You Build
+Data collection system
+ML prediction models
+Visualization dashboard
+Technologies
+Python
+Pandas, Scikit-learn
+ML algorithms
+Extensions
+Real-time recommendations
+Smart scheduling
+📌 Advanced project – best for final semester
+24/12/25, 13:37 - dhruv Clg: itna sara would you be able to convey?
+24/12/25, 13:37 - dhruv Clg: keep it short and simple
+24/12/25, 13:37 - SHIROYA PARTH: We have to choose any one of these 6 topics on which research has been done very little so far and we have to research it in the context of a research paper
+24/12/25, 13:38 - dhruv Clg: ohh
+24/12/25, 13:39 - dhruv Clg: 3 looks solid
+24/12/25, 13:40 - dhruv Clg: can also go with 2 but thoda simple sound kar raha
+24/12/25, 13:41 - SHIROYA PARTH: Sir said ki that project it will be done easily he has already done it so don't do the project he will provide all stuff related to it.. and we want to do research paper wise, then out of any 6 topics, pick one topic on which there is less research as compared to the other 5, so keep doing your research on the topic which is less researched
+24/12/25, 13:43 - dhruv Clg: research mai karneka kiya 
+woh problem hai
+24/12/25, 13:43 - SHIROYA PARTH: And in the seminar he said the name of the topic was split learning  he said you should do the seminar on this you will get good scoring and learning
+24/12/25, 13:44 - dhruv Clg: did he listen to our ideas?
+24/12/25, 13:44 - SHIROYA PARTH: Haaa usme padhaa sab
+24/12/25, 13:44 - dhruv Clg: yeh fir he directly said his own stuff
+24/12/25, 13:44 - dhruv Clg: hmm
+24/12/25, 13:44 - SHIROYA PARTH: Usne kahaa seminar me aap jo karna chaho aapka bhi sahi hai but usne suggest kiya split learning
+24/12/25, 13:45 - dhruv Clg: ?
+24/12/25, 13:46 - SHIROYA PARTH: Study a problem and find new knowledge bss
+24/12/25, 13:48 - SHIROYA PARTH: 1️⃣ AI-Based Real-Time Crowd Density Monitoring System
+(Beginner-friendly + strong research base)
+Research Focus
+How accurately can AI models estimate crowd density in different real-world conditions?
+Research Problems You Can Study
+Which model works better for crowd counting?
+YOLO vs CNN vs traditional methods
+Effect of:
+Lighting (day vs night)
+Camera angle
+Crowd size
+Accuracy vs speed trade-off (real-time performance)
+Research Questions
+Which algorithm gives best accuracy for dense crowds?
+How does camera placement affect counting accuracy?
+What density threshold best predicts overcrowding risk?
+Research Methodology
+Collect video data (low / medium / high crowd)
+Apply different models
+Measure:
+Counting error
+Processing time
+Compare results using graphs
+Research Output
+Performance comparison table
+Accuracy vs crowd density graph
+Conclusion on best model for real-time systems
+📄 Research Paper Topic Example
+“Comparative Study of AI Models for Real-Time Crowd Density Estimation”
+📌 Why this research is good
+Easy to explain
+Strong fundamentals
+Perfect for 6th semester
+24/12/25, 13:48 - SHIROYA PARTH: 2️⃣ Abnormal Crowd Behavior Detection System
+(Highly impressive in viva + research-heavy)
+Research Focus
+How to detect panic or abnormal behavior using movement patterns instead of identities?
+Research Problems
+What defines “abnormal” behavior in crowds?
+How to mathematically represent panic?
+Speed increase
+Direction randomness
+Sudden dispersion
+Research Questions
+Which motion features best indicate panic?
+Can abnormal behavior be detected before disaster?
+How early can panic be predicted?
+Research Methodology
+Track crowd movement
+Extract features:
+Speed
+Direction change
+Acceleration
+Train ML models
+Test normal vs abnormal cases
+Research Metrics
+Detection accuracy
+False alarm rate
+Detection time
+📄 Research Paper Topic Example
+“Early Detection of Abnormal Crowd Behavior Using Motion Pattern Analysis”
+📌 Why this research stands out
+Less coding, more intelligence
+Shows deep understanding
+Ideal for seminars & publications
+24/12/25, 13:49 - SHIROYA PARTH: 3️⃣ Crowd Flow & Movement Pattern Analysis System
+(Data + visualization + research)
+Research Focus
+Understanding how crowd flow patterns cause congestion and bottlenecks
+Research Problems
+Where do bottlenecks form?
+Which movement patterns cause congestion?
+How crowd flow changes with time
+Research Questions
+What flow direction causes maximum congestion?
+How do entry/exit placements affect movement?
+Can heatmaps predict congestion zones?
+Research Methodology
+Capture crowd movement
+Generate:
+Flow vectors
+Heatmaps
+Analyze congestion zones
+Compare layouts (simulation-based)
+Research Contribution
+Identifying inefficient layouts
+Suggesting optimized paths
+📄 Research Paper Topic Example
+“Crowd Flow Pattern Analysis for Bottleneck Detection in Public Spaces”
+📌 Why this research is valuable
+Very visual
+Strong real-world relevance
+Useful for urban planning
+24/12/25, 13:49 - SHIROYA PARTH: 4️⃣ Smart Event Crowd Management System
+(Applied research + smart city domain)
+Research Focus
+How technology can reduce risk during large public events
+Research Problems
+How accurate are real-time crowd limits?
+Can alerts reduce response time?
+Which zones are most risk-prone?
+Research Questions
+What crowd density is safe per zone?
+How effective are real-time alerts?
+Can AI predict peak crowd time?
+Research Methodology
+Simulate event crowd data
+Apply zone-wise monitoring
+Measure response time
+Analyze alert effectiveness
+Research Output
+Risk analysis per zone
+Prediction accuracy
+Emergency response improvement
+📄 Research Paper Topic Example
+“AI-Driven Crowd Management Framework for Large-Scale Events”
+📌 Why this research is strong
+Government & smart city relevance
+High practical impact
+Excellent for final-year demo
+24/12/25, 13:49 - SHIROYA PARTH: 5️⃣ Privacy-Preserving Crowd Surveillance System
+(Highly research-oriented + ethical AI)
+Research Focus
+Balancing surveillance effectiveness with privacy protection
+Research Problems
+Can crowd monitoring work without face recognition?
+How much accuracy is lost after anonymization?
+Public trust vs surveillance efficiency
+Research Questions
+How effective is silhouette-based counting?
+What privacy techniques preserve utility?
+Can anonymization meet legal standards?
+Research Methodology
+Implement face blurring / silhouette tracking
+Compare:
+Normal system vs privacy-preserving system
+Measure accuracy loss
+Research Contribution
+Ethical AI framework
+Privacy-safe surveillance model
+📄 Research Paper Topic Example
+“Privacy-Preserving Techniques for Ethical Crowd Surveillance Systems”
+📌 Why this research is important
+Modern & future-proof
+Aligns with data protection laws
+Ideal for research journals
+24/12/25, 13:50 - SHIROYA PARTH: 6️⃣ Predictive Crowd Analytics & Risk Forecasting System
+(Advanced + final semester research)
+Research Focus
+Predicting future crowd behavior using historical data
+Research Problems
+Can overcrowding be predicted before it happens?
+Which ML model predicts best?
+How early prediction improves safety?
+Research Questions
+Which algorithm gives best prediction accuracy?
+How much historical data is enough?
+Can prediction reduce emergency incidents?
+Research Methodology
+Collect historical crowd data
+Train ML models
+Predict future density
+Compare predictions with actual data
+Research Output
+Prediction graphs
+Risk score analysis
+Preventive recommendations
+📄 Research Paper Topic Example
+“Predictive Crowd Analytics Using Machine Learning for Risk Forecasting”
+📌 Why this is advanced
+Strong ML + analytics
+Ideal for 8th semester
+High publication potential
+24/12/25, 13:51 - SHIROYA PARTH: Whatever I have sent above I have sent it in the context of research so that we can get an idea as to what we have to do in it and we will proceed accordingly
+24/12/25, 13:52 - dhruv Clg: karo bhai tumko thik lagay aisa, I'm not fully focused abhii
+and mujhe nahi lagta jayda credit milega and we would call it ours in resume
+24/12/25, 13:52 - dhruv Clg: let me know kiya decide hota hai end mai
+24/12/25, 13:59 - SHIROYA PARTH: So what should be done bro should nothing be done on this issue of crowd surveillance?
+24/12/25, 14:01 - SHIROYA PARTH: Choose karne k liye hamare pass 26th tkk ka time hai so abhi instantly choose nai karnaa hai .
+24/12/25, 14:04 - dhruv Clg: im down, but yeh research ka thoda I'm unsure 
+tum log baat karo sir se ki research mai kiya specifically karna hota hai, at this level 
+online mai toh sab clear nahi hoo raha
+24/12/25, 14:05 - dhruv Clg: bhoto broad information hai available
+24/12/25, 14:06 - SHIROYA PARTH: Research ek systematic aur analytical process hota hai jisme hum kisi problem ko gehrai se samajhne, naya gyaan dhoondhne, ya existing methods ko improve karne ka kaam karte hain. Research ka main goal koi product banana nahi hota, balki data ya experiments ke through study, analysis, comparison aur conclusion nikaalna hota hai. Isme critical thinking, innovation aur ideas ki validation par zyada focus hota hai. Research ka final output aksar findings, conclusions ya ek research paper ke form me hota hai.
+24/12/25, 14:07 - SHIROYA PARTH: Or easily in short vo bole ki aapko jo topic me mazaa aaye ye 6 mese or thoda undiscovered ho vesa bss choose karo baaki sab me karvaa dungaa aapko
+24/12/25, 14:07 - dhruv Clg: thik hai 
+let me know kiya baat hote hai sir se end mai
+24/12/25, 14:09 - SHIROYA PARTH: Baat to ho gyi
+24/12/25, 14:09 - SHIROYA PARTH: Call
+24/12/25, 14:10 - dhruv Clg: abhii can't I'm around lot of ppls 
+samko? yeh fir raat ko if I get thoda space and time
+24/12/25, 14:10 - SHIROYA PARTH: Done
+24/12/25, 14:11 - dhruv Clg: and mai kiya bolta hu
+24/12/25, 14:12 - dhruv Clg: we already done this thoda research type and kuch kaam nahi aya toh IDEATHON mai present kare?
+24/12/25, 14:15 - dhruv Clg: mail aya hai dekhna
+24/12/25, 14:17 - SHIROYA PARTH: Or bhai ye crowd surveillance wala usne kahaa ki SSIP me bhi jaayega achha wala hai ..
+24/12/25, 14:18 - SHIROYA PARTH: 2025 ka winn kiyaa thaa mene
+2026 ka bhi karne ka try karte hai but ye chaman 1500 se jyada paisa nahi deta jitne pe bhi 🙂
+24/12/25, 14:19 - dhruv Clg: paisa chodna, resume mai likhne ko mil jayega plus expression
+24/12/25, 14:22 - SHIROYA PARTH: Haa haa bhai participate to karna hi hai usme koi doubt nai hai ye to just ese hi usme likha tha ki rewards for outstanding ideas and innovation usme ye itna hi dete hai us way me just kahaa baaki participate to kar hi dene ka achhe idea se.. usme 3 bande max le sakte hai or ideas multiple kitne bhi chalenge
+24/12/25, 14:22 - SHIROYA PARTH: 3 bande me se 2 bande explain karte hai or 1 bande ko slide change karneka ..
+24/12/25, 14:25 - dhruv Clg: hmm
+24/12/25, 14:25 - SHIROYA PARTH: Yahi 2 same ideas seminar wale hi daaldene hai yaa kuch or sochna hai ??
+24/12/25, 14:27 - dhruv Clg: karte hai abhii time hai and mujhe itna focus nahi hoo raha
+24/12/25, 14:28 - dhruv Clg: yeh toh mail dekha toh tujhe bola
+24/12/25, 14:29 - SHIROYA PARTH: Ha tera function khtm ho jaye uske baad ideathon ka karte hai abhi 26th pehle vo uska submit karte hai ..
+24/12/25, 21:07 - SHIROYA PARTH: Bhailog free ho tab bata dena aaj kal me vo fill up karna hai ...
+24/12/25, 21:07 - dhruv Clg: aree kal raat ko I'll be at home
+24/12/25, 21:08 - dhruv Clg: otherwise bahar hii hu
+24/12/25, 21:15 - SHIROYA PARTH: Okayyy so tomorrow done karte hai ??
+24/12/25, 21:15 - dhruv Clg: haa and maybe thoda late night hoo sakta hai
+24/12/25, 21:16 - SHIROYA PARTH: Chalega bhai np ..
+24/12/25, 21:44 - SHIROYA PARTH: POLL:
+Vote on any two topics which are most unexplored and you enjoy doing project or research on them and u actually feel that's good tick those two options the one with majority will finalize so explore the topic as per your understanding came with conclusion
+OPTION: 1 (0 votes)
+OPTION: 2 (1 vote)
+OPTION: 3 (0 votes)
+OPTION: 4 (0 votes)
+OPTION: 5 (1 vote)
+OPTION: 6 (0 votes)
+
+24/12/25, 21:46 - SHIROYA PARTH: Don't be too hasty. Do some research on the option you are ticking and then send a conclusion or pov on both the options and at last we all decide..
+25/12/25, 20:12 - SHIROYA PARTH: Kitne baje dc ??
+25/12/25, 20:13 - dhruv Clg: I don't think I will be able to make it
+25/12/25, 20:14 - dhruv Clg: 
+25/12/25, 20:15 - dhruv Clg: thik hai?
+25/12/25, 20:15 - SHIROYA PARTH: Group banau ?? Konsa
+25/12/25, 20:15 - dhruv Clg: official website par
+25/12/25, 20:16 - SHIROYA PARTH: Achha to usme topic choose karke apan 4 ka kardu na ??
+25/12/25, 20:16 - dhruv Clg: usme select kar dena hamko, mujhe email aajayega
+25/12/25, 20:16 - dhruv Clg: I'll accept
+26/12/25, 08:11 - dhruv Clg: kuch update?
+26/12/25, 08:12 - SHIROYA PARTH: .
+26/12/25, 08:13 - dhruv Clg: registration kiya?
+26/12/25, 08:13 - SHIROYA PARTH: 2 3 5 ko select karna tha kal kaafi raat ko dekha vagera comparison and all so at the end 5 walaa better milaa..
+26/12/25, 08:13 - SHIROYA PARTH: Haa kar diyaa
+26/12/25, 08:14 - dhruv Clg: okay mujhe kuch select/accept karna hai?
+26/12/25, 08:14 - dhruv Clg: phone se hoga?
+26/12/25, 08:14 - SHIROYA PARTH: Pataa nai bhai mene mere mese tuje select to kar diya hai portal kholke dekhle ek baar kya interface a rha
+26/12/25, 08:15 - dhruv Clg: haa
+26/12/25, 08:15 - dhruv Clg: wohi kar raha
+26/12/25, 08:15 - SHIROYA PARTH: Me aaj sab finalize kar deta sir se baat karke but merko bahar jana hai isliye manav or neel puchke aa jaayege to fhir kabse st karna hai and all vo sir bataa denge
+26/12/25, 08:17 - dhruv Clg: seminar bhii sir wala rakha!?
+26/12/25, 08:19 - SHIROYA PARTH: Ha bhai uska bhi padhke sab ready kar diya ye easy topic hai bilkul
+26/12/25, 09:44 - Manav Clg: https://chatgpt.com/share/694e0b90-3270-800b-8e82-7b4853e32d88
+26/12/25, 10:34 - Manav Clg: Akash sir has accepted our request on portal and said that to research more on the topic and meet him tomorrow or on Monday to proceed further !!
+26/12/25, 17:32 - dhruv Clg: monday I can come physically
+26/12/25, 17:32 - dhruv Clg: fir wednesday se regular
+26/12/25, 18:00 - Manav Clg: Okay then
+02/01/26, 11:30 - SHIROYA PARTH: https://nif.org.in/news/317
+02/01/26, 11:35 - SHIROYA PARTH: http://nif.org.in/ignite-award-function/23
+02/01/26, 11:54 - dhruv Clg: 4. Disaster Relief Resource Mismatch Resolver
+One-Line Pitch
+“A system that prevents mismatch between donated resources and actual disaster needs.”
+
+Real Incident
+During floods and earthquakes:
+Excess clothes, no medicines
+Food without distribution plans
+Relief arrives late or wrong
+This happens repeatedly.
+
+The Real Problem
+Donations are emotional
+Needs are logistical
+No feedback loop exists
+
+Proposed Solution
+A needs-driven relief coordination platform:
+Field teams update real-time needs
+Donors see what is actually required
+Logistics prioritized automatically
+
+Example Use Case
+During floods, system flags medicine shortage instead of excess clothing.
+
+My Honest Assessment (Very Important)
+If your goal is:
+Maximum Uniqueness + Real Incident Alignment
+Emergency Information Collapse Manager
+Infrastructure Failure Prediction
+Maximum Faculty Approval + Seriousness
+Credential Verification System
+Disaster Relief Mismatch Resolver
+These are not flashy.
+They are responsible, grounded, and defensible.
+02/01/26, 11:54 - dhruv Clg: 2. Credential Forgery & Verification Lag System
+One-Line Pitch
+“A fast, tamper-resistant verification system to prevent fake degrees, certificates, and experience claims.”
+
+Real Incident
+Fake degree rackets uncovered repeatedly
+Teachers, engineers, and even doctors hired with forged certificates
+Employers verify credentials after hiring, not before
+This is not hypothetical. It is documented repeatedly.
+
+The Actual Problem
+Verification is:
+Manual
+Slow
+Fragmented
+Small employers skip verification entirely
+Colleges issue certificates, but tracking ends there
+
+Proposed Solution
+A verification-first credential system where:
+Institutions issue digitally signed credentials
+Employers verify instantly
+Any modification breaks verification
+Not “blockchain hype”—just integrity assurance.
+
+Example Use Case
+A company verifies a candidate’s degree in seconds instead of weeks.
+
+Why Faculty Respect This
+Protects institutional credibility
+Reduces fraud
+Aligns with real governance issues
+02/01/26, 19:13 - dhruv Clg: hello
+02/01/26, 19:13 - dhruv Clg: index hai last sem mai se koi bhii subject ka
+03/01/26, 10:43 - dhruv Clg: guys share your all emails 
+for notion collab
+03/01/26, 10:53 - SHIROYA PARTH: Parthshiroya2811@gmail.com
+03/01/26, 10:54 - Neel Clg: pp508572@gmail.com
+03/01/26, 11:01 - Manav Clg: manavchauhan9003@gmail.com
+03/01/26, 11:07 - dhruv Clg: @⁨Neel Clg⁩ @⁨Manav Clg⁩ 
+tumara notion account hai?
+03/01/26, 11:08 - dhruv Clg: its not showing up when I'm try to add you guys
+03/01/26, 11:08 - Manav Clg: Mera nahi hai me create kar deta hu
+03/01/26, 11:08 - dhruv Clg: haa dono bana dena please
+03/01/26, 11:10 - Manav Clg: Ban gaya !!
+03/01/26, 11:10 - SHIROYA PARTH: Done broo 👍
+03/01/26, 11:11 - SHIROYA PARTH: Continue with google karde notion pe.
+03/01/26, 11:12 - dhruv Clg: abhii I'm on grocery run
+half an hour mai sabko notion page ka overview deta hu
+03/01/26, 11:12 - Manav Clg: Okay done 👍
+03/01/26, 11:15 - SHIROYA PARTH: That sounds perfect! I’m really looking forward to this. I’ve been exploring how we can optimize our workflow, and I’m genuinely excited to see how this Notion setup will streamline everything for the team.
+​Take your time with the groceries , I’ll be ready in 30 minutes with my notes. can't wait to dive into the overview and see the structure you've built !! 
+
+(LinkedIn language 🤣💀)
+03/01/26, 11:49 - dhruv Clg: @⁨Neel Clg⁩ ???????
+03/01/26, 11:51 - Neel Clg: Dekh to ab aa rha h
+03/01/26, 11:51 - dhruv Clg: yep done
+03/01/26, 11:52 - dhruv Clg: so what I suggest ki 2 members work on 1 paper at a time 
+toh we can get 2 povs for each paper resulting in more insight or finding
+03/01/26, 11:53 - dhruv Clg: any other suggestions or how we should approach this?
+03/01/26, 12:02 - SHIROYA PARTH: ye split wala badhiya hai 2 2 ke group kaa
+03/01/26, 12:05 - dhruv Clg: ha toh thik hai
+03/01/26, 12:06 - dhruv Clg: 4 papers hai
+03/01/26, 12:06 - dhruv Clg: 2 din hai monday ko present karna hai sir ko
+03/01/26, 12:07 - dhruv Clg: @⁨SHIROYA PARTH⁩ @⁨Neel Clg⁩ tum dono ek group rakhno?
+
+@⁨Manav Clg⁩ you want to join me for this?
+03/01/26, 12:08 - SHIROYA PARTH: Done
+03/01/26, 12:12 - Manav Clg: Yeah, sure 🙌
+03/01/26, 12:12 - dhruv Clg: guys use this llm model, super underrated and usefull
+
+notebooklm.google.com
+03/01/26, 12:16 - dhruv Clg: To rationally divide these four papers for two groups of students or researchers, the most logical split is based on their primary methodology for preserving privacy: **Mathematical/Data Transformation** (Group 1) versus **System Architecture and Behavioral Analytics** (Group 2).
+
+### Group 1: Data-Level Protection and Obfuscation
+This group focuses on technical methods to transform or encrypt raw data at the point of collection so that it is inherently private before it is ever processed for high-level insights.
+
+*   **Paper 1: Privacy-Preserving Crowd-Monitoring Using Bloom Filters and Homomorphic Encryption (Stanciu et al., 2021).**
+    *   **Focus:** This paper uses **WiFi probe requests** from mobile devices to monitor crowds. It employs **Bloom filters** (probabilistic data structures) and **homomorphic encryption** to allow statistical counting (like footfall and flow) without ever revealing the actual identities (MAC addresses) of the pedestrians.
+*   **Paper 4: Privacy-preserving visual analysis: training video obfuscation models without sensitive labels (De Coninck et al., 2024).**
+    *   **Focus:** This research presents a neural "obfuscator" that transforms video frames on a camera. It uses **adversarial training** to strip away sensitive pedestrian attributes (like gender or age) while retaining only the information necessary for a cloud-based model to perform **pedestrian detection**.
+
+**Rational Rationale:** Both papers are heavily focused on the **mathematical and algorithmic transformation of data**. One uses cryptography and data structures (WiFi/Bloom filters), while the other uses neural network filters (Video/Adversarial training). Group 1 should be comprised of people interested in **low-level data security, encryption, and edge-device processing**.
+
+***
+
+### Group 2: System-Level Design and Visual Analytics
+This group focuses on the broader design of surveillance systems and how to interpret complex crowd behaviors (like violence or motion patterns) without infringing on individual privacy through holistic modeling or secure networking.
+
+*   **Paper 2: Privacy Preserving Crowd Monitoring: Counting People without People Models or Tracking (Chan et al., 2008).**
+    *   **Focus:** This paper proposes a vision system that avoids identifying or tracking individuals entirely. Instead, it segments a crowd by motion and extracts **holistic features** (like texture and area) to estimate crowd size using **Gaussian Process regression**.
+*   **Paper 3: PublicVision: A Secure Smart Surveillance System for Crowd Behavior Recognition (Qaraqe et al., 2023).**
+    *   **Focus:** This paper details an **end-to-end system architecture** (PublicVision) that uses **deep learning (Swin Transformer)** to identify crowd sizes and violence levels. It secures its visual data through a **Dynamic Multipoint Virtual Private Network (DMVPN)** and **IPSec** during transmission to a central hub.
+
+**Rational Rationale:** Both papers deal with **visual scene interpretation** and the **structural integration of surveillance technology**. One focuses on avoiding individual tracking through "holistic" vision models, while the other focuses on a secure infrastructure for high-level behavioral recognition (e.g., detecting riots or peaceful gatherings). Group 2 should be comprised of people interested in **computer vision, system architecture, and public safety policy**.
+03/01/26, 12:17 - dhruv Clg: select papers to study form 2 groups
+03/01/26, 12:32 - SHIROYA PARTH: Group 1 ham kar dete hai 2 tum kardo
+03/01/26, 12:32 - Manav Clg: 🫠🫠
+03/01/26, 12:32 - SHIROYA PARTH: Haa to 1 tum kardo 2 ham kar dete hai
+03/01/26, 12:33 - dhruv Clg: @⁨Manav Clg⁩ ??
+03/01/26, 12:33 - Manav Clg: Chalega hum 2nd wala kar dete hai 👍
+03/01/26, 12:34 - dhruv Clg: @⁨SHIROYA PARTH⁩
+03/01/26, 12:34 - SHIROYA PARTH: POLL:
+.
+OPTION: Group 1 (2 votes)
+OPTION: Group 2 (2 votes)
+
+03/01/26, 12:36 - Neel Clg: @⁨Manav Clg⁩ best of 3😄
+03/01/26, 12:39 - dhruv Clg: *grp 1:* @⁨Manav Clg⁩ and me
+ *grp 2:* @⁨Neel Clg⁩ @⁨SHIROYA PARTH⁩
+03/01/26, 12:39 - Manav Clg: Done 🙌
+03/01/26, 12:40 - dhruv Clg: 
+05/01/26, 08:10 - dhruv Clg: aarahe nah college?
+05/01/26, 08:17 - Manav Clg: Haan
+26/01/26, 21:19 - Manav Clg: Research papers
+26/01/26, 21:58 - SHIROYA PARTH: <Media omitted>
+27/01/26, 21:19 - Manav Clg: <Media omitted>
+27/01/26, 21:21 - Manav Clg: In this paper, sample of literature review is given....
+
+This is how we have to prepare our literature review, the limitations of all papers and finally we have to identify our problem statement...
+28/01/26, 10:36 - Manav Clg: https://ieeexplore.ieee.org/abstract/document/10844889
+28/01/26, 10:37 - Manav Clg: 2025 research paper for our topic, but its not accessible ...
+28/01/26, 10:53 - Manav Clg: https://www.sciencedirect.com/science/article/abs/pii/S157411921730648X
+28/01/26, 10:53 - Manav Clg: this one too.....
+28/01/26, 10:54 - Manav Clg: https://ieeexplore.ieee.org/abstract/document/9691257
+28/01/26, 10:55 - Manav Clg: https://ieeexplore.ieee.org/abstract/document/9144582
+28/01/26, 11:41 - Manav Clg: https://ieeexplore.ieee.org/document/9691257/
+28/01/26, 16:15 - SHIROYA PARTH: <Media omitted>
+28/01/26, 16:17 - SHIROYA PARTH: <Media omitted>
+28/01/26, 16:21 - SHIROYA PARTH: <Media omitted>
+28/01/26, 16:26 - SHIROYA PARTH: <Media omitted>
+28/01/26, 16:31 - SHIROYA PARTH: <Media omitted>
+28/01/26, 16:32 - SHIROYA PARTH: <Media omitted>
+28/01/26, 16:34 - SHIROYA PARTH: Right now we have these 6 papers and whoever gets topic related paper should send it and these 6 papers or 5 premium papers should be totally roughly 15 from the contents of all of them we have to write all the points for individual paper
+28/01/26, 20:57 - SHIROYA PARTH: Dc
+28/01/26, 20:59 - dhruv Clg: bhai make list of 10 papers excluding 5 paid ones 
+and divide it in 2 group of 5s
+28/01/26, 20:59 - dhruv Clg: I'll join in a bit
+28/01/26, 21:00 - SHIROYA PARTH: <Media omitted>
+28/01/26, 21:00 - SHIROYA PARTH: He hasn't sent them yet so we have only 6 papers
+28/01/26, 21:00 - dhruv Clg: 11 hii karna hai for tomorrow
+28/01/26, 21:00 - dhruv Clg: ??
+28/01/26, 21:01 - dhruv Clg: 6+this paid 5
+28/01/26, 21:02 - SHIROYA PARTH: And from that we have extracted all details of paper 1 2 3 at evening so for now the only thing is left to go through it in and remaining 4 5 6
+28/01/26, 22:19 - SHIROYA PARTH: You are an academic research assistant.
+Analyze the uploaded research paper carefully and
+extract information strictly from the paper.
+
+Prepare a structured summary covering:
+
+1. Abstract-style summary of the paper
+2. Introduction and background of the problem
+3. Problem statement addressed
+4. Literature review (summary of related work)
+5. Research gap identified
+6. Proposed methodology:
+   - Models / algorithms used
+   - System architecture
+   - Privacy-preserving techniques
+7. Dataset and experimental setup
+8. Results and discussion
+9. Limitations of the proposed approach
+10. Conclusion and future research directions
+
+Present the output in clear bullet points
+using simple academic language suitable for
+a final-year project or research paper.
+Do not include information outside the paper.
+28/01/26, 22:19 - Manav Clg: *DRIVE LINK TO ACCESS ALL THE RESEARCH PAPERS DIRECTLY...!!!*
+
+https://drive.google.com/drive/folders/1W6ZGXsutASR9n_sYbQz-LCKeDVUvoUC1?usp=sharing
+28/01/26, 22:29 - dhruv Clg: You are an academic research assistant.
+Analyze the uploaded research paper carefully
+28/01/26, 22:29 - dhruv Clg: Prepare a structured summary covering:
+
+1. Abstract-style summary of the paper
+2. Introduction and background of the problem
+3. Problem statement addressed
+4. Literature review (summary of related work)
+5. Research gap identified
+6. Proposed methodology:
+   - Models / algorithms used
+   - System architecture
+   - Privacy-preserving techniques
+7. Dataset and experimental setup
+8. Results and discussion
+9. Limitations of the proposed approach
+10. Conclusion and future research directions
+
+Present the output in clear bullet points
+easy middle school level language with college conceptual understanding
+28/01/26, 23:09 - dhruv Clg: This message was deleted
+28/01/26, 23:09 - dhruv Clg: This message was deleted
+28/01/26, 23:14 - dhruv Clg: <Media omitted>
+28/01/26, 23:15 - dhruv Clg: <Media omitted>
+28/01/26, 23:16 - dhruv Clg: <Media omitted>
+09/02/26, 08:20 - SHIROYA PARTH: <Media omitted>
+09/02/26, 08:29 - SHIROYA PARTH: 12 13 14 feb
+09/02/26, 16:44 - dhruv Clg: !!
+09/02/26, 16:52 - SHIROYA PARTH: <Media omitted>
+09/02/26, 17:27 - SHIROYA PARTH: Parth: 5
+Neel: 1
+Manav: 6
+Dhruv: 4
+09/02/26, 17:29 - SHIROYA PARTH: 2 dhruv nd manav 3rd neel nd parth ..
+09/02/26, 17:41 - dhruv Clg: Objective
+Method
+Result
+Limitation
+09/02/26, 17:44 - dhruv Clg: Future Research opp.
+09/02/26, 18:04 - SHIROYA PARTH: <Media omitted>
+09/02/26, 19:36 - Manav Clg: Guyss mera wala paper to apne topic se match hi nahi ho raha hai
+09/02/26, 19:54 - SHIROYA PARTH: Me bhi vahi kehne walaa thaaa ki aaj padhne bethe tab pataa chal rhaa hai ki ye kuch alag hi scene chal rhe hai 💀
+09/02/26, 20:22 - dhruv Clg: mane tumko yeh hii pucha phele ki yeh 6 paper fix hai ki nahi
+09/02/26, 20:22 - dhruv Clg: koi nahi koi aur paper le lo 
+apna related
+09/02/26, 20:24 - SHIROYA PARTH: mera wala match kr rha hai mobile related but very simple hai conclusion vhi hai ki hamko server e bhejke jo sab krtre hai usse acha hai ki lightweight encryption model banaad simple ye hai mere paper me to
+09/02/26, 20:25 - SHIROYA PARTH: aur to bhai find karne padenge jo achhe wale hai vo sab premium maang rhe hai
+09/02/26, 20:30 - dhruv Clg: chalega ab isko rakhna last moment par nahi mil raha toh jane de 
+baki manav ka karna padega
+09/02/26, 20:32 - SHIROYA PARTH: fhir bhi ek do mil jaaye to achha hai na 30 mins find karo mile to theek
+09/02/26, 21:02 - Manav Clg: <Media omitted>
+10/02/26, 15:32 - Manav Clg: <Media omitted>
+10/02/26, 15:55 - Manav Clg: <Media omitted>
+10/02/26, 16:32 - SHIROYA PARTH: Dc pr kitne baje ?
+10/02/26, 16:36 - Manav Clg: 4.40
+10/02/26, 16:38 - dhruv Clg: lunch kar raha aya 15-20 min mai
+10/02/26, 16:39 - Manav Clg: Okay koi nai to aao aaram se 5 tak 👍
+10/02/26, 16:54 - dhruv Clg: I'm free
+10/02/26, 16:58 - Manav Clg: Okay chalo aajo dc
+10/02/26, 17:02 - SHIROYA PARTH: <Media omitted>
+10/02/26, 17:12 - Neel Clg: <Media omitted>
+10/02/26, 17:31 - SHIROYA PARTH: Current crowd surveillance systems compromise individual privacy by capturing and storing identifiable visual data. This leads to privacy risks, unauthorized tracking, and misuse of personal information. There is a strong need for an intelligent surveillance system that can monitor crowd activities while preserving the anonymity and privacy of individuals.
+10/02/26, 18:34 - Manav Clg: <Media omitted>
+10/02/26, 18:36 - Manav Clg: <Media omitted>
+10/02/26, 18:40 - Manav Clg: <Media omitted>
+10/02/26, 19:54 - dhruv Clg: ready hoo toh bolna I'm free
+10/02/26, 20:02 - SHIROYA PARTH: me 8.30 ko ata hu
+10/02/26, 20:15 - Neel Clg: Me bhi 8:35 ko aaunga
+10/02/26, 20:38 - dhruv Clg: https://docs.google.com/document/d/14yk3YHiSwqGvdd5uMElvUOznmSo-rNNxYncmzB5O4BQ/edit?usp=sharing
+10/02/26, 20:38 - dhruv Clg: check this
+10/02/26, 20:44 - dhruv Clg: <Media omitted>
+10/02/26, 20:56 - dhruv Clg: Multi-Modal Data Fusion - Integrating audio (distress screams, glass breaking), thermal (low-light/concealed weapon detection)
+10/02/26, 21:07 - dhruv Clg: find me 5-6 research paper on below topic, research paper don't have to be on exact same topic but should be helpful in literature review for my research work
+
+topic: Crowd Behavior in monitoring Surveillance System
+
+
+
+
+} with Multi-Modal Data Fusion - Integrating audio (distress screams, glass breaking), thermal (low-light/concealed weapon detection) <This message was edited>
+10/02/26, 21:23 - dhruv Clg: This message was deleted
+10/02/26, 21:23 - Manav Clg: <Media omitted>
+10/02/26, 21:24 - dhruv Clg: <Media omitted>
+10/02/26, 21:28 - SHIROYA PARTH: Summarize this paper in these headings:
+1. Problem Statement
+2. Proposed Solution
+3. System Architecture
+4. Algorithms Used
+5. Results
+6. Limitations
+7. Future Scope
+10/02/26, 21:30 - dhruv Clg: objective 
+method
+result
+limitation
+10/02/26, 21:31 - Neel Clg: .
+10/02/26, 21:33 - dhruv Clg: <Media omitted>
+10/02/26, 21:44 - dhruv Clg: from source find,
+objective
+method
+result
+limitation
+
+
+make it pointerwise and short, simple and easy to understand language still keeping all the technical stuff
+10/02/26, 21:47 - Neel Clg: Based on the survey provided in the sources, here is a summary of the research on deep learning-based video anomaly detection:
+
+**Objective**
+*   **Automated Detection:** To provide a comprehensive review of deep learning techniques that can automatically detect abnormal events in video surveillance.
+*   **Public Security:** To help build intelligent systems that ensure public safety by identifying dangerous behaviors (like fighting or crime) without constant human monitoring.
+*   **Research Roadmap:** To categorize current methods, discuss benchmark databases, and identify future research directions to solve existing challenges in the field.
+
+**Method**
+*   **Categorisation of Models:** Deep learning approaches are grouped into four main technical categories:
+    *   **Reconstruction-based:** These use **autoencoders** to learn normal patterns; an anomaly is detected if the model fails to accurately "reconstruct" a frame, resulting in a high error score.
+    *   **Multiclass Classification:** These treat anomaly detection as a labeling problem, using **Gaussian classifiers** or **one-versus-rest** models to distinguish between normal and abnormal classes.
+    *   **Future Frame Prediction:** These use **Generative Adversarial Networks (GANs)** or **U-Net** architectures to predict the next video frame; if the actual frame differs significantly from the prediction, it is flagged as an anomaly.
+    *   **Scoring Methods:** These use **regression** techniques to assign a specific anomaly score to video segments, often utilizing **Multiple Instance Learning** or **spatiotemporal features**.
+*   **Preprocessing Pipeline:** The methods include **segmentation** (background/foreground extraction) and **feature engineering** to extract local (HOG, SIFT), global, or semantic (human pose) information.
+
+**Result**
+*   **Superior Feature Extraction:** Deep learning models outperform traditional machine learning because they automatically extract **deep features** through several hidden layers, making them more scalable to different scenarios.
+*   **Spatiotemporal Accuracy:** Using advanced architectures like **Convolutional LSTM (Conv-LSTM)** and **3D Convolutional Neural Networks** allows for better tracking of both the appearance and the motion of objects over time.
+*   **Benchmark Validation:** The survey shows that modern models like **CMAN** or **ML-MemAE-SC** have achieved very high accuracy (over 90%) on standard datasets like **UCSD Ped2** and the **Avenue** database.
+
+**Limitation**
+*   **Environmental Noise:** System performance is significantly reduced by **low illumination**, sensor noise, occlusion (objects blocking each other), and cluttered backgrounds.
+*   **Context Dependency:** Anomalies are often scene-dependent; an action that is normal in one location might be considered abnormal in another, requiring vast amounts of training data.
+*   **High Computational Cost:** Extracting features like **optical flow** is computer-intensive, making it difficult to run these complex models in real-time on standard hardware.
+*   **Data Scarcity:** There is a lack of massive, accurately labeled datasets that cover every possible real-world abnormal event, leading to **false alarms**.
+10/02/26, 21:49 - SHIROYA PARTH: <Media omitted>
+10/02/26, 21:52 - Manav Clg: <Media omitted>
+10/02/26, 21:56 - SHIROYA PARTH: <Media omitted>
+10/02/26, 22:15 - dhruv Clg: mai aya bhai 5 min break leke
+10/02/26, 22:16 - dhruv Clg: tum log ppt ka karo
+10/02/26, 22:28 - dhruv Clg: <Media omitted>
+10/02/26, 22:28 - dhruv Clg: <Media omitted>
+10/02/26, 22:28 - dhruv Clg: <Media omitted>
+10/02/26, 22:28 - dhruv Clg: <Media omitted>
+10/02/26, 22:28 - dhruv Clg: <Media omitted>
+10/02/26, 22:40 - dhruv Clg: <Media omitted>
+10/02/26, 22:44 - dhruv Clg: Current automated surveillance systems have achieved detection accuracies up to 99.89% using deep learning models. However, these systems are primarily visual-only, making them highly vulnerable to low-light conditions, occlusion, and camera jitter. Additionally, RGB-based sensors suffer from contextual ambiguity, struggling to distinguish "quiet" anomalies or detect concealed weapons.
+10/02/26, 22:44 - dhruv Clg: RGB-based sensors = traditional camera system
+10/02/26, 22:47 - SHIROYA PARTH: Large public places such as railway stations, malls, stadiums, festivals, and religious gatherings often experience high crowd density. Monitoring such crowds manually using CCTV cameras is difficult, slow, and error-prone. As a result, abnormal crowd behaviors like panic running, fights, riots, stampedes, and sudden congestion are often detected too late, leading to accidents, injuries, and loss of life.
+
+Existing surveillance systems mainly record videos but do not automatically analyze crowd behavior in real time. Hence, there is a strong need for an intelligent system that can automatically detect abnormal crowd behavior early and generate instant alerts.
+
+Therefore, the objective of this project is to develop a real-time abnormal crowd behaviour detection system using deep learning and computer vision techniques to improve public safety and prevent crowd-related disasters.
+10/02/26, 22:48 - SHIROYA PARTH: Manual monitoring of CCTV footage is inefficient, error-prone, and unable to respond in real time. There is a critical need for an automated intelligent system that can accurately detect abnormal crowd behavior in real time to enhance public safety and prevent disasters.
+10/02/26, 22:49 - SHIROYA PARTH: to balance individual privacy with security requirements, the proposed system introduces a conditional de-anonymization framework. Facial identities remain anonymized during regular monitoring. In the event of a high-risk abnormal activity such as violence or homicide, the system securely stores encrypted raw video footage. Identity revelation is strictly restricted to authorized law enforcement agencies using multi-factor authentication and encryption-based access control, ensuring both privacy preservation and lawful investigation.
+10/02/26, 22:50 - SHIROYA PARTH: To design a deep learning-based abnormal crowd behaviour detection system that ensures real-time anomaly detection from video streams while preserving privacy through facial anonymization and enabling secure, event-driven identity revelation for authorized investigations.
+10/02/26, 22:54 - SHIROYA PARTH: Manual crowd monitoring is inefficient, leading to delayed detection of abnormal behaviors such as panic, violence, and stampedes, increasing safety risks in public places.
+This project uses deep learning–based video analysis to detect abnormal crowd behavior in real time, enabling early alerts and improving public safety.
+10/02/26, 22:56 - dhruv Clg: <Media omitted>
+10/02/26, 22:57 - dhruv Clg: dekho bhai yeh
+10/02/26, 23:00 - SHIROYA PARTH: <Media omitted>
+10/02/26, 23:00 - SHIROYA PARTH: <Media omitted>
+10/02/26, 23:13 - dhruv Clg: pack up kare?
+10/02/26, 23:13 - dhruv Clg: I'm done for the day
+10/02/26, 23:14 - dhruv Clg: phela mai padh luga 2022 wala literature review
+10/02/26, 23:14 - dhruv Clg: @⁨Manav Clg⁩ @⁨Neel Clg⁩ @⁨SHIROYA PARTH⁩
+10/02/26, 23:18 - dhruv Clg: <Media omitted>
+10/02/26, 23:18 - SHIROYA PARTH: Bhai lekin usne behavior detect karne ka bola tha or hamare problem statement me behavior kahi detect hi nai ho rha
+11/02/26, 12:19 - dhruv Clg: .
+11/02/26, 14:24 - Manav Clg: <Media omitted>
+11/02/26, 14:24 - Manav Clg: 🫠🫠
+11/02/26, 14:41 - Manav Clg: *Project Title :-* 
+"Behavioral Monitoring and Anomaly Detection in Crowd Surveillance System"
+
+ *Project Description :-*
+ The Behavioral Monitoring and Anomaly Detection in Crowd Surveillance System is an AI-based surveillance solution that automatically monitors crowd activities using CCTV video feeds. The system uses computer vision and deep learning techniques to detect people, analyze movement patterns, and identify abnormal behaviors such as fights, panic running, unusual gatherings, or sudden crowd density changes. When an anomaly is detected, the system generates real-time alerts to help authorities take immediate action. This project improves public safety, reduces manual monitoring effort, and enables faster emergency response in crowded areas like malls, stations, and stadiums.
+
+*Technologies used :-* 
+
+*Front-End Technologies :-* HTML, CSS, JavaScript, React.js.
+*Back-End Technologies :-* Python, OpenCV, YOLO, Machine Learning, pandas, numpy.
+11/02/26, 14:42 - Manav Clg: guyss Topic sahi lag raha hai na ???
+11/02/26, 14:43 - Manav Clg: change karna ho tumko jo accha lag raha ho iske alawa to bata dena...!!
+11/02/26, 15:06 - dhruv Clg: description thoda short kar de 
+baki sab ready hai
+11/02/26, 15:13 - Manav Clg: Okk
+11/02/26, 15:17 - Manav Clg: *Project Title :-* 
+"Behavioral Monitoring and Anomaly Detection in Crowd Surveillance System"
+
+ *Project Description :-*
+This project is an AI-based surveillance system that monitors crowd behavior using CCTV footage. It detects abnormal activities such as fights, panic movement, or unusual gatherings using computer vision and deep learning. When an anomaly is detected, the system sends real-time alerts to authorities to improve public safety.
+
+*Technologies used :-* 
+
+*Front-End Technologies :-* HTML, CSS, JavaScript, React.js.
+*Back-End Technologies :-* Python, OpenCV, YOLO, Machine Learning, pandas, numpy.
+11/02/26, 15:17 - Manav Clg: now, is it Okay ???
+11/02/26, 15:18 - dhruv Clg: AI based nahi bhai
+11/02/26, 15:18 - dhruv Clg: baki ready
+11/02/26, 15:18 - SHIROYA PARTH: Bhai description pura achhe se karna padegaa vo samjanaa bhi padegaaa
+11/02/26, 15:20 - Manav Clg: This project is a crowd surveillance system that monitors crowd behavior using CCTV footage. It uses machine learning and deep learning techniques to detect abnormal activities such as fights, panic movement, or unusual gatherings. When an anomaly is detected, the system generates real-time alerts to improve public safety and enable faster response.
+11/02/26, 15:23 - SHIROYA PARTH: Bhai me 15 min me ghar pahuch rha hu aap vo akash sir wale grp me forward kardo jo final kiya ho
+11/02/26, 15:24 - Manav Clg: ye last wala description sahi lag raha hai
+11/02/26, 15:24 - Manav Clg: to yahi send kar dete hai ???
+11/02/26, 15:24 - Manav Clg: okay ???
+11/02/26, 15:25 - Manav Clg: *Project Title :-* 
+"Behavioral Monitoring and Anomaly Detection in Crowd Surveillance System"
+
+ *Project Description :-*
+This project is a crowd surveillance system that monitors crowd behavior using CCTV footage. It uses machine learning and deep learning techniques to detect abnormal activities such as fights, panic movement, or unusual gatherings. When an anomaly is detected, the system generates real-time alerts to improve public safety and enable faster response.
+
+*Technologies used :-* 
+
+*Front-End Technologies :-* HTML, CSS, JavaScript, React.js.
+*Back-End Technologies :-* Python, OpenCV, YOLO, Machine Learning, pandas, numpy.
+11/02/26, 15:28 - SHIROYA PARTH: Done
+11/02/26, 15:32 - Manav Clg: to ye wala wo sir wale group me bhej deta hu !!!
+11/02/26, 15:38 - Manav Clg: ready ??
+11/02/26, 15:39 - dhruv Clg: hao
+11/02/26, 17:03 - dhruv Clg: hello 14 ko hai apna 
+ek din report and ek din ppt
+11/02/26, 17:03 - dhruv Clg: ajj kiya karna hai?
+11/02/26, 17:04 - dhruv Clg: yeh fir divide karna hai in 2 group 
+ppt and report
+11/02/26, 17:08 - Manav Clg: Jese bolo vese chal jayega
+11/02/26, 17:09 - Manav Clg: Dc pe aate hai discuss karte hai aaj !
+11/02/26, 17:09 - dhruv Clg: mai bolta hu 2 group mai divide karte hai
+jt will be more productive
+11/02/26, 17:09 - dhruv Clg: and will get 2 days each to refine
+11/02/26, 17:10 - Manav Clg: Haan to esa kar lete hai 🙌
+11/02/26, 17:11 - dhruv Clg: parth log ppt continue karo 
+we will do the report
+11/02/26, 17:26 - SHIROYA PARTH: Haaa but pehleee ek content lookout to banaa de ham
+11/02/26, 17:27 - SHIROYA PARTH: Bhai report mese hi ppt banti hai 🙂
+11/02/26, 17:28 - dhruv Clg: haa toh @⁨Manav Clg⁩ kal subha tak bana dete hai report ka content?
+fir tum log chalu karna ppt
+11/02/26, 17:28 - dhruv Clg: and hum log formatting
+11/02/26, 17:29 - SHIROYA PARTH: Aaj dc pe aake ham bhi help karte hai or aage thoda samajte bhi hai or banaate hai
+11/02/26, 17:30 - dhruv Clg: aao fir abhii, raat ko late tak nahi hoo payega mara
+11/02/26, 17:30 - dhruv Clg: I'm free
+11/02/26, 17:34 - Manav Clg: Shaam ko aate hai khake
+11/02/26, 17:59 - SHIROYA PARTH: 6.45 ko aya me
+11/02/26, 18:47 - SHIROYA PARTH: Kitne baje st krna hai ??
+11/02/26, 18:47 - dhruv Clg: aao
+11/02/26, 18:51 - dhruv Clg:  Title Slide
+ 	Project title, student names, guide
+ Problem Statement
+	What is the problem?
+ 	Why it is important?
+ Motivation
+ 	Real-world need
+ 	Industry or social relevance
+ Literature Review Summary
+ 	3–5 key papers
+ 	Table or diagram preferred
+ Research Gap
+ 	What is missing in existing work?
+ 	Why your work is needed?
+ Objectives
+ 	Clear, measurable objectives
+
+write me research report for college
+
+Project Title :- 
+"Behavioral Monitoring and Anomaly Detection in Crowd Surveillance System"
+
+ Project Description :-
+This project is a crowd surveillance system that monitors crowd behavior using CCTV footage. It uses machine learning and deep learning techniques to detect abnormal activities such as fights, panic movement, or unusual gatherings. When an anomaly is detected, the system generates real-time alerts to improve public safety and enable faster response.
+11/02/26, 19:23 - Manav Clg: https://chatgpt.com/share/698c89b1-1a28-800b-af16-65d31d04bfb4
+11/02/26, 20:49 - SHIROYA PARTH: I'm free bata dena sab kab aa rhe ho
+11/02/26, 20:51 - dhruv Clg: same 
+and mai kiya bolta hu, kal college nahi jate and sab ready karte hai then 13 ko college jate hai sir ko bateke 14 ko presentation de degay and kuch changes hoga toh apneko 1 din milega to make changes
+11/02/26, 20:54 - SHIROYA PARTH: Bhai kal report dikhaane to jana padegaa naa ham 3 dikhaa denge but kal jana to padegaa kal sab final ho to fhir seminar ke topic pe bhi to karnaa hai naa uske liye bhi ek din chahiyee bhai ...
+11/02/26, 20:54 - Manav Clg: Aajao dc
+11/02/26, 20:54 - dhruv Clg: haa aao dc
+11/02/26, 22:51 - Neel Clg: https://chatgpt.com/share/698cba80-374c-8001-b676-f7bd4872eec3
+11/02/26, 22:55 - dhruv Clg: <Media omitted>
+11/02/26, 22:56 - dhruv Clg: board, page numbers, certificate, content index
+11/02/26, 23:08 - Neel Clg: https://docs.google.com/document/d/1EyhJmo7Bw5d7mFQnmB2XllQJjV3iG-dNmdcGA39G2Qs/edit?usp=sharing
+12/02/26, 11:13 - Neel Clg: <Media omitted>
+12/02/26, 11:13 - Neel Clg: <Media omitted>
+12/02/26, 11:15 - Neel Clg: <Media omitted>
+12/02/26, 11:15 - Neel Clg: <Media omitted>
+12/02/26, 11:15 - Neel Clg: <Media omitted>
+12/02/26, 11:15 - Neel Clg: <Media omitted>
+12/02/26, 11:15 - Neel Clg: <Media omitted>
+12/02/26, 11:15 - Neel Clg: <Media omitted>
+12/02/26, 11:15 - Neel Clg: <Media omitted>
+12/02/26, 11:15 - Neel Clg: <Media omitted>
+12/02/26, 11:15 - Neel Clg: <Media omitted>
+12/02/26, 11:15 - Neel Clg: <Media omitted>
+12/02/26, 11:15 - Neel Clg: dekh lo bhai aur ku6 chahiye to batao
+12/02/26, 11:34 - SHIROYA PARTH: bhai split learning kyu use karna chahie orkonsi field me karnaa chahiye vo bhi batanaa padegaa naaa
+12/02/26, 11:36 - SHIROYA PARTH: ye waali perfect hai
+12/02/26, 11:38 - Neel Clg: Or kuchh add Krna h?
+12/02/26, 11:41 - Neel Clg: This message was deleted
+12/02/26, 11:42 - SHIROYA PARTH: ae sir ne puchyaa pachi kau 1.30 ae
+12/02/26, 11:43 - Neel Clg: Ha ke to hu aetlu add kri dae
+12/02/26, 12:01 - SHIROYA PARTH: <Media omitted>
+12/02/26, 12:01 - SHIROYA PARTH: <Media omitted>
+12/02/26, 12:01 - SHIROYA PARTH: <Media omitted>
+12/02/26, 12:02 - SHIROYA PARTH: gamma ai me tokens ho to ppt ka sample bhejo ek ppt ko split kiya hai taki only upto 10 pages na bane or ham end me 3 alag alag ppt se fhir content merge kar paaye
+12/02/26, 12:31 - Manav Clg: <Media omitted>
+12/02/26, 12:31 - Manav Clg: <Media omitted>
+12/02/26, 13:36 - dhruv Clg: kiya bola sir nae?
+12/02/26, 13:37 - SHIROYA PARTH: Same docx me bhej
+12/02/26, 13:37 - dhruv Clg: wait
+12/02/26, 13:37 - SHIROYA PARTH: Report
+12/02/26, 13:39 - dhruv Clg: <Media omitted>
+12/02/26, 14:03 - SHIROYA PARTH: bhai koi cirtificate ka front pages sab banaake bhejo
+12/02/26, 14:03 - SHIROYA PARTH: aaj print karvaa hai or sign karvaani hai sab done hai
+12/02/26, 14:04 - SHIROYA PARTH: muje bss front pages chahiye me and manav report ko latex me formatting kar rhe hai tab tkk muje certificate or front pages bhejo
+12/02/26, 14:04 - dhruv Clg: haa bhejta hu mai banake
+12/02/26, 14:04 - SHIROYA PARTH: aaj 3.30 tkk sab done
+12/02/26, 14:04 - dhruv Clg: sahi hai
+12/02/26, 14:05 - SHIROYA PARTH: information sab khudki daaldo to front pages me helpful rahe
+12/02/26, 14:05 - SHIROYA PARTH: SHIROYA PARTH PRAHLADBHAI 23BEIT30187
+12/02/26, 14:07 - SHIROYA PARTH: <Media omitted>
+12/02/26, 14:07 - SHIROYA PARTH: Sample front pages chahiye to
+12/02/26, 14:07 - dhruv Clg: haa isme se nikal raha
+12/02/26, 14:07 - dhruv Clg: baki log bhii bhejo
+12/02/26, 14:07 - Neel Clg: PRAJAPATI NEEL PANKAJKUMAR 
+23BEIT30173
+12/02/26, 14:08 - SHIROYA PARTH: MANAV CHAUHAN 23BEIT30023
+12/02/26, 14:18 - Neel Clg: 
+12/02/26, 14:18 - Neel Clg: Aese ?
+12/02/26, 14:20 - dhruv Clg: This message was deleted
+12/02/26, 14:20 - dhruv Clg: @⁨Neel Clg⁩ bolta mai nahi banata
+12/02/26, 14:20 - SHIROYA PARTH: LOGO THODA LEFT ME JYADA HAI
+12/02/26, 14:20 - dhruv Clg: koi baat nahi joh thik lagay woh karva de print
+12/02/26, 14:20 - dhruv Clg: dono mai?
+12/02/26, 14:21 - SHIROYA PARTH: DHRUV WALA DONE BAROBAR HAI
+12/02/26, 14:21 - Neel Clg: Ye kr mere vale me spelling mistake h
+12/02/26, 14:21 - Neel Clg: Pr february 2026 dusre page pe chala gya
+12/02/26, 14:21 - Neel Clg: Pehle page pe hona chahiye na?
+12/02/26, 14:22 - SHIROYA PARTH: HAA or kuch chaiye hoga to 3 baje msg karunga bss 30 mins active rehna ek baar print ho jaaye fhir preparation karni hai
+12/02/26, 14:22 - dhruv Clg: This message was deleted
+12/02/26, 14:23 - SHIROYA PARTH: only it department not ce it
+12/02/26, 14:23 - dhruv Clg: dono ayga nah bhai
+12/02/26, 14:24 - dhruv Clg: IT rakhna hai toh bhii chalega
+12/02/26, 14:24 - SHIROYA PARTH: bhai chalega nahi sirf it hi rakhna hai
+12/02/26, 14:24 - dhruv Clg: This message was deleted
+12/02/26, 14:25 - Neel Clg: Or 2nd page pe research first line me lele
+12/02/26, 14:25 - SHIROYA PARTH: bhai  shaanti se ese error mt kro 3 baje tkk kaa time hai easyyy
+12/02/26, 14:26 - dhruv Clg: size small karna padega 
+odd lagay ga
+12/02/26, 14:26 - SHIROYA PARTH: dono dc pe jaake kardo apne hisaab se hai time abhi 30 mins
+12/02/26, 14:26 - Neel Clg: Ha krde 2 size Chhota aese odd lg rha h 3 line me wo sb likha hua
+12/02/26, 14:27 - dhruv Clg: kar diya, aur kuch?
+12/02/26, 14:27 - Neel Clg: @⁨dhruv Clg⁩ Dc aaja
+12/02/26, 14:27 - dhruv Clg: aya
+12/02/26, 14:29 - SHIROYA PARTH: bhai see ppt ke flow me changes karnaa hga usne kahaa sab explain karne baad research gap ke baad problem statement karnaa hai
+12/02/26, 14:30 - dhruv Clg: <Media omitted>
+12/02/26, 14:32 - SHIROYA PARTH: split leanring pdf proper hai bss ab usme sir ne bola preparation kardo agar qna kare to answer de paao
+12/02/26, 14:32 - SHIROYA PARTH: or kahaa hai ki saare paper ke objectives or methods sab log achhe se prepare karlo vo definetly puchenge or hame detail me explain karnaa hai ki kese kya method word kar rhi hai
+12/02/26, 14:33 - Neel Clg: Parth ppt mokl to edit krva
+12/02/26, 14:33 - SHIROYA PARTH: inshort sab done sab padhna shuru karo paper ka detail me bss
+12/02/26, 14:33 - dhruv Clg: bhej toh final version
+12/02/26, 14:34 - SHIROYA PARTH: arre actually 6 7 ppts hai usme se sabko merge karke content slides leni hai or literature review me table format likhna hai method or objective thoda inc. karna hai ppt me
+12/02/26, 14:35 - SHIROYA PARTH: mene sir ko sab dikhaayi bole ki bss in sab mese ab achhe se apne hisaab se content ko add remove kardo information sahi hai or 6 7 isliye banani padi kyuki gamma ai upto 10 slides hi provide kartaa hai so sir ne kahaa 15 20 pages rakhna isliye subah vo split karke bheja thaa so
+12/02/26, 14:36 - SHIROYA PARTH: so bss vhi bachaa hai ab
+12/02/26, 14:36 - dhruv Clg: haa toh bhej sari ppt mai karta hu merge and format
+12/02/26, 14:37 - SHIROYA PARTH: haa wait
+12/02/26, 14:38 - SHIROYA PARTH: <Media omitted>
+12/02/26, 14:38 - SHIROYA PARTH: <Media omitted>
+12/02/26, 14:38 - SHIROYA PARTH: problem statement jo hai vo research gap ke baad aana chahiye bss
+12/02/26, 14:39 - SHIROYA PARTH: <Media omitted>
+12/02/26, 14:40 - SHIROYA PARTH: mene mmerge kardi hai vo bhej rha hu
+12/02/26, 14:40 - dhruv Clg: ok
+12/02/26, 14:41 - SHIROYA PARTH: <Media omitted>
+12/02/26, 14:41 - SHIROYA PARTH: <Media omitted>
+12/02/26, 14:41 - SHIROYA PARTH: <Media omitted>
+12/02/26, 14:41 - SHIROYA PARTH: <Media omitted>
+12/02/26, 14:41 - dhruv Clg: yeh final hai?
+12/02/26, 14:42 - SHIROYA PARTH: ha
+12/02/26, 14:43 - SHIROYA PARTH: ye jitna hai final ab isme se hi remove karna hai add kuch nai karna hai bss method me add karnaa taaki dekhke explain kar sake
+12/02/26, 14:46 - SHIROYA PARTH: bhai gar acknowledgemnt or abstract banaake kaa bole to bhej dena index ke saath hi add on karke
+12/02/26, 15:01 - SHIROYA PARTH: Certificate 4 jan ke 4 alag or fhir abstract or acknowledgement chahiye bss vo banaake bhejo
+12/02/26, 15:01 - SHIROYA PARTH: Or haa abstract or acknowledgement ki alag se pdf banana
+12/02/26, 15:03 - dhruv Clg: This message was deleted
+12/02/26, 15:04 - dhruv Clg: <Media omitted>
+12/02/26, 15:04 - dhruv Clg: bhej raha wait
+12/02/26, 15:04 - SHIROYA PARTH: pehle ackno fhir abstract ye order
+12/02/26, 15:13 - dhruv Clg: This message was deleted
+12/02/26, 15:15 - SHIROYA PARTH: Isme page bo add hoga roman me i or ii ??
+12/02/26, 15:20 - Manav Clg: <Media omitted>
+12/02/26, 15:24 - dhruv Clg: neel try kar raha
+word mai toh nahi hoo raha
+12/02/26, 15:24 - Neel Clg: This message was deleted
+12/02/26, 15:27 - dhruv Clg: This message was deleted
+12/02/26, 15:27 - dhruv Clg: This message was deleted
+12/02/26, 15:28 - Manav Clg: Acknowledgement ma mentor to change karo bhai
+12/02/26, 15:29 - Manav Clg: Megha shah lakhelu che !!
+12/02/26, 15:30 - SHIROYA PARTH: Bhai jaldi change karo
+12/02/26, 15:30 - Neel Clg: ha ho rha h
+12/02/26, 15:31 - dhruv Clg: This message was deleted
+12/02/26, 15:32 - Manav Clg: Ama apno topic bold ma lakhelu che to chalse ne
+12/02/26, 15:32 - SHIROYA PARTH: Bhai isme sab thoda right side jyada chalaa gayaa hai
+12/02/26, 15:32 - SHIROYA PARTH: Haaa done
+12/02/26, 15:32 - Manav Clg: Left and right spacing 1.2 kardo page ki
+12/02/26, 15:32 - dhruv Clg: sprial ayega nah
+12/02/26, 15:32 - dhruv Clg: uska account mai liya hai
+12/02/26, 15:33 - SHIROYA PARTH: <Media omitted>
+12/02/26, 15:33 - dhruv Clg: manav tu yeh change kar
+12/02/26, 15:34 - Manav Clg: Wo change nahi hoga bhai aab uske latex ka code likh chuke hai
+12/02/26, 15:34 - Manav Clg: And usme side spacing 1.2 di hui hai
+12/02/26, 15:36 - Neel Clg: Nhi ho rha bigad ja rha h baki ke page ka
+12/02/26, 15:37 - SHIROYA PARTH: Certificate ki pages change nai ho rahe kyaaa
+12/02/26, 15:37 - SHIROYA PARTH: Isme nahi hoga kyaa ??
+12/02/26, 15:38 - dhruv Clg: <Media omitted>
+12/02/26, 15:39 - dhruv Clg: dekhlo joh thik lagay woh
+12/02/26, 15:41 - SHIROYA PARTH: Bhai abstract me justify karke do
+12/02/26, 15:42 - SHIROYA PARTH: <Media omitted>
+12/02/26, 15:42 - Manav Clg: Guyss time bilkul bhi nahi hai
+12/02/26, 15:42 - Manav Clg: Aakash 4 baje chala jayega
+12/02/26, 15:42 - Manav Clg: 18 min hi hai
+12/02/26, 15:46 - dhruv Clg: This message was deleted
+12/02/26, 15:47 - SHIROYA PARTH: It department ke baad space 
+Then logo ke baad space then 
+Certificate ke baad space or name ke paragraph ke baad space ese
+12/02/26, 15:47 - dhruv Clg: <Media omitted>
+12/02/26, 15:47 - dhruv Clg: <Media omitted>
+12/02/26, 15:48 - Neel Clg: Doc file bheje?
+12/02/26, 15:54 - dhruv Clg: <Media omitted>
+12/02/26, 16:08 - SHIROYA PARTH: Done sab ho gaya sign bhi ab taiyaari rahi haii bss
+12/02/26, 16:15 - Manav Clg: Bas 2 din jamke taiyaari karni hai present karne ki 💪
+12/02/26, 16:15 - dhruv Clg: sahi hai
+12/02/26, 16:16 - SHIROYA PARTH: Uchhav patel bhai heavy hai yaarrr feedback dekha aaj ek ek cheez sab karke jaana hogaa...
+12/02/26, 16:17 - dhruv Clg: konsa feedback?
+12/02/26, 16:18 - SHIROYA PARTH: Means ki bahut heavy inquiry leta hai presentation me
+12/02/26, 16:18 - dhruv Clg: hmm
+12/02/26, 16:19 - SHIROYA PARTH: Ek ek cheez full detail ..... me to kehta hu apan 1 se 2 pm ka slot hai naa sabse last hi jaayege yaato sabse 1st 😂 <This message was edited>
+12/02/26, 16:19 - Manav Clg: Basically apni side se kuch bhi cheez chootni nahi chaiye...
+12/02/26, 16:19 - dhruv Clg: apna last hii hai
+number wise bhii and allotment table mai hii
+12/02/26, 16:20 - dhruv Clg: woh phele 3 group ka lega presention usko level shamjh jayega
+12/02/26, 16:20 - dhruv Clg: hope so
+12/02/26, 16:20 - Manav Clg: Aaj humne dekha hi lab me
+12/02/26, 16:20 - dhruv Clg: kiya?
+12/02/26, 16:20 - Manav Clg: Aakash sir presentation lee rahe the CE walo ki
+12/02/26, 16:20 - dhruv Clg: ohh
+12/02/26, 16:21 - Manav Clg: Wo to Aakash tha apna occhavv hoga
+12/02/26, 16:21 - Manav Clg: 😬
+12/02/26, 16:21 - Manav Clg: Apna topic bhi heavy hai panel bhi heavy hai 🙃
+12/02/26, 16:21 - dhruv Clg: dekh legay, all we can do is prepare thik se 
+baki toh sir kae mood upar hai
+12/02/26, 16:22 - Manav Clg: Aur apan bhi definetly heavy hi padenge panal ke samne 💪🙌
+12/02/26, 16:22 - Manav Clg: Yesss
+12/02/26, 16:26 - SHIROYA PARTH: <Media omitted>
+12/02/26, 16:27 - SHIROYA PARTH: <Media omitted>
+12/02/26, 16:27 - Manav Clg: Systemm phaad denge 😆🕺
+12/02/26, 17:53 - Manav Clg: bhai ek baar saare research papers ki pdf send kardona koi jo humne literature review me daale hai
+12/02/26, 17:54 - dhruv Clg: mai ghar jaa kar bhej ta hu, and tum log bhii final report and ppts bhej do for self study
+12/02/26, 17:56 - Manav Clg: muje reference add karne ke liye chaiye apne report me !!
+12/02/26, 17:58 - SHIROYA PARTH: Bhai report me sign ho gayi hai but bibliography baaki hai add on karni uske liye manav ko papers bhej do
+12/02/26, 17:58 - SHIROYA PARTH: Me marriage me aaya hu milta hu 8.30 ko dc pe
+12/02/26, 18:04 - Manav Clg: bhai chalega
+12/02/26, 18:04 - Manav Clg: 15 paper mil gaye reference me add karne ke liye
+12/02/26, 18:05 - Manav Clg: <Media omitted>
+12/02/26, 18:05 - Manav Clg: ye last page ready ho gaya reference ka ...
+12/02/26, 18:05 - Manav Clg: ek baar cross check karke confirm kardo then me print karwa deta hu
+12/02/26, 18:54 - dhruv Clg: <Media omitted>
+12/02/26, 18:54 - dhruv Clg: <Media omitted>
+12/02/26, 18:54 - dhruv Clg: <Media omitted>
+12/02/26, 18:54 - dhruv Clg: <Media omitted>
+12/02/26, 18:54 - dhruv Clg: <Media omitted>
+12/02/26, 18:57 - Neel Clg: Sbko sb padhne h ?
+12/02/26, 18:57 - dhruv Clg: yeh nahi final report and ppts
+12/02/26, 21:17 - SHIROYA PARTH: Guys koi dc pe nai hai .. st nai kiyaa kyaa ???
+12/02/26, 21:35 - Manav Clg: aajao !!
+12/02/26, 21:38 - dhruv Clg: DC ana jasa kuch kaam hai? padhna hii hai nah
+12/02/26, 21:46 - SHIROYA PARTH: Haa to prepare karlo sab or kyaaa each and everything vo kuch bhi puchega even ye bhi ki ye paper me ye methodology use ki to kya milaa ye paper me or ye kaam kese karti hai each and everything
+12/02/26, 21:48 - dhruv Clg: haa kal subha dc rakho kuch puchna hoga yeh maybe discuss 
+late morning
+12/02/26, 23:24 - Manav Clg: <Media omitted>
+12/02/26, 23:24 - Manav Clg: ese flow ka koi diagram ya chart dal sakte hai apan report me
+13/02/26, 13:14 - SHIROYA PARTH: bhai kab karna hai ???
+13/02/26, 13:16 - dhruv Clg: tum bolo luch baad?
+13/02/26, 13:16 - dhruv Clg: abhii toh bas litrature review mai hii add kar sakte hai
+13/02/26, 13:17 - dhruv Clg: and print karva diya toh kuch logic nahi banta ab add karne ka
+13/02/26, 13:19 - SHIROYA PARTH: ppt correct karni hai or prepare bhi karna hai aaj
+13/02/26, 13:19 - SHIROYA PARTH: im free after 2pm
+13/02/26, 13:20 - SHIROYA PARTH: to aajao dekh lete hai sab kuch achhe se
+13/02/26, 13:20 - dhruv Clg: ppt tune banaya tha nah
+13/02/26, 13:20 - dhruv Clg: haa
+13/02/26, 13:22 - SHIROYA PARTH: Ha merge vala hai sab usme se delete karna hai content vo dekhke kar dete hai
+13/02/26, 13:44 - dhruv Clg: mai free 
+sab free hoo tab bolna for DC
+13/02/26, 13:59 - SHIROYA PARTH: Ajao
+13/02/26, 14:02 - dhruv Clg: can you hear me?
+13/02/26, 14:03 - SHIROYA PARTH: Nopee
+13/02/26, 14:03 - dhruv Clg: tumara avaj aaraha
+13/02/26, 14:03 - dhruv Clg: mujhe
+13/02/26, 14:04 - dhruv Clg: dono try kiya headphone and laptop
+13/02/26, 14:05 - dhruv Clg: mai aya restart karke
+13/02/26, 14:08 - dhruv Clg: wtf tumara avaj nahi aaraha ab
+13/02/26, 14:08 - SHIROYA PARTH: Vice versa
+13/02/26, 14:09 - dhruv Clg: ab aaraha? I can hear you
+13/02/26, 14:09 - dhruv Clg: mkc chood I'll type
+13/02/26, 14:10 - dhruv Clg: sab try kiya 
+dc ko pata nahi kiya hoo jata hai randomly
+13/02/26, 14:11 - Manav Clg: Bluetooth se connected hai kya??
+13/02/26, 14:12 - dhruv Clg: kar raha reinstall
+and ppt mai konsa section ko expand karna hai? woh bhii parallel mai karta hu
+13/02/26, 14:12 - SHIROYA PARTH: Expand nai sirf content delete karne hai bss vo live pe aake karna padegaa
+13/02/26, 14:12 - dhruv Clg: mara bluetooth wale headphones hai and wired wale iem mai mic nahi hai
+13/02/26, 14:13 - SHIROYA PARTH: 2 id nai hai kyaa ??
+13/02/26, 14:13 - dhruv Clg: nah and id se kiya hoga anyways
+13/02/26, 14:14 - SHIROYA PARTH: Arre ek mobile me or pc me
+13/02/26, 14:14 - dhruv Clg: same account hai
+13/02/26, 14:14 - SHIROYA PARTH: Faaahhh !!!
+13/02/26, 14:21 - dhruv Clg: yeh?
+13/02/26, 14:22 - dhruv Clg pinned a message
+13/02/26, 14:34 - SHIROYA PARTH: .
+13/02/26, 14:35 - SHIROYA PARTH: .
+13/02/26, 14:38 - Neel Clg: <Media omitted>
+13/02/26, 14:38 - You pinned a message
+13/02/26, 14:44 - Manav Clg: <Media omitted>
+13/02/26, 14:45 - Manav Clg pinned a message
+13/02/26, 15:22 - dhruv Clg: <Media omitted>
+13/02/26, 15:24 - dhruv Clg pinned a message
+13/02/26, 15:26 - dhruv Clg pinned a message
+13/02/26, 15:59 - dhruv Clg: F
+13/02/26, 16:53 - dhruv Clg: !
+13/02/26, 16:57 - Neel Clg: <Media omitted>
+13/02/26, 17:00 - dhruv Clg: https://chatgpt.com/gg/v/698f0b43428c8199b19286f0aacea571?token=aKRRMmTgfrQV3AXUlbuF6g
+13/02/26, 17:24 - SHIROYA PARTH: <Media omitted>
+13/02/26, 17:24 - SHIROYA PARTH: Bhai ye achanak ese kesa ho gaya ??
+13/02/26, 17:25 - dhruv Clg: kiya hai yeh?
+13/02/26, 17:25 - SHIROYA PARTH: Bhai project ki ppt banaa rhaa tha final touch me close karke open kiya to ye sab text eda ho gayaa
+13/02/26, 17:25 - dhruv Clg: !!
+13/02/26, 17:26 - dhruv Clg: restart karke dekh maybe
+13/02/26, 17:26 - SHIROYA PARTH: Vo bhi kiyaa
+13/02/26, 17:26 - dhruv Clg: sari slide mai hoo raah?
+13/02/26, 17:26 - SHIROYA PARTH: Haaa
+13/02/26, 17:26 - dhruv Clg: tf
+13/02/26, 17:26 - dhruv Clg: bhej toh mujhe
+13/02/26, 17:32 - SHIROYA PARTH: <Media omitted>
+13/02/26, 17:34 - SHIROYA PARTH: isme theek hai but ye pehle waali hai
+13/02/26, 17:34 - SHIROYA PARTH: or isme eidt kiya hua hai sab
+13/02/26, 17:35 - dhruv Clg: font reinstall kar Barlow Bold
+13/02/26, 17:35 - dhruv Clg: yeh change kar de
+13/02/26, 17:35 - dhruv Clg: Barlow Bold
+13/02/26, 17:36 - SHIROYA PARTH: Ye karke dekhaa
+13/02/26, 17:37 - dhruv Clg: ?
+13/02/26, 17:39 - SHIROYA PARTH: Isme to sabme individually karna pad rhe hai
+13/02/26, 17:42 - SHIROYA PARTH: vo to kardunga chal na koi na nai der lagegi 30 min me bhejta hu
+13/02/26, 17:43 - dhruv Clg: kar kuch hoga way to change all fonts ek sath, google karna yeh yt mai dekh
+13/02/26, 17:44 - SHIROYA PARTH: Yupp ho jaayega bhej rha 30 min me
+13/02/26, 17:51 - SHIROYA PARTH: bhai error hi rhaa hi hai
+13/02/26, 17:51 - SHIROYA PARTH: koi merge kardo naa me edit kar deta hu
+13/02/26, 17:51 - SHIROYA PARTH: this
+13/02/26, 17:51 - SHIROYA PARTH: and this
+13/02/26, 17:54 - dhruv Clg: mai toh step karne nikalna hu
+30-40 min mai avuga
+13/02/26, 17:56 - SHIROYA PARTH: @⁨Manav Clg⁩  @⁨Neel Clg⁩ one of the two please send it quikyy <This message was edited>
+13/02/26, 17:58 - Neel Clg: Mereme merge nhi hoga
+13/02/26, 17:59 - dhruv Clg: @⁨SHIROYA PARTH⁩ ek baar woh google slides try karto
+13/02/26, 17:59 - dhruv Clg: online wala
+13/02/26, 18:00 - SHIROYA PARTH: Areee online koi bhi website se kardeeee
+13/02/26, 18:00 - dhruv Clg: <Media omitted>
+13/02/26, 18:00 - dhruv Clg: yeh wala try kar
+13/02/26, 18:09 - SHIROYA PARTH: layout bigad jaa rha hai bhai isme
+13/02/26, 18:09 - Neel Clg: Ha text photo mix ho rha h isme
+13/02/26, 18:10 - SHIROYA PARTH: vhi
+13/02/26, 18:11 - SHIROYA PARTH: me keh rhaa hu online koi bhi website se sirf merge karke bhej bss merme text bigad jaa rhe hai download pe
+13/02/26, 18:21 - dhruv Clg: mai nikal raha 5 min ghar jake bhej raha
+13/02/26, 18:32 - dhruv Clg: kese merge karna hai
+free hai toh DC aa
+13/02/26, 18:32 - dhruv Clg: meaning 2 ppts simply merge kardu?
+13/02/26, 18:33 - SHIROYA PARTH: Ha
+13/02/26, 18:41 - dhruv Clg: <Media omitted>
+13/02/26, 19:02 - Manav Clg: guyss apna audio integration wala already exist karta hai !!!🥲
+13/02/26, 19:07 - Manav Clg: we are doing just time pass in the name of research !!!👽
+13/02/26, 19:09 - dhruv Clg: tum toh audio wala bhii nahi karne wale
+13/02/26, 19:10 - dhruv Clg: yeh 4 month nikal nah hai
+13/02/26, 19:10 - dhruv Clg: and try karna hai khudse implement kar paye in the way ML sikhe
+13/02/26, 19:11 - Manav Clg: bilkul 🙌
+13/02/26, 19:14 - SHIROYA PARTH: Bhai 4 month nikaalo bss isse baaki ham fhir sir ko bolte hai monday ki sir ye sem tkk ka hi rakho aage projects build karne hai
+13/02/26, 19:16 - SHIROYA PARTH: Me to kehta hu ki apan parso se hi kuch topic find karke banana st karte hai thoda thoda daily 1 hr ...
+13/02/26, 19:20 - Manav Clg: zaroor 🙌
+13/02/26, 20:30 - You pinned a message
+13/02/26, 20:40 - Manav Clg: Dc..
+13/02/26, 20:45 - dhruv Clg: mai aya thodi der mai, ajj dinner thoda late bana hai
+13/02/26, 20:45 - Manav Clg: Okay np
+13/02/26, 20:56 - SHIROYA PARTH: Aya 5 min
+13/02/26, 21:25 - SHIROYA PARTH: <Media omitted>
+14/02/26, 09:56 - dhruv Clg: aarahe nah 11 baje ko?
+14/02/26, 09:59 - SHIROYA PARTH: haa haa bhai
+14/02/26, 11:20 - dhruv Clg: https://chatgpt.com/share/698ff689-776c-800c-bc8f-5ff6f2daac38
+14/02/26, 11:21 - SHIROYA PARTH: https://chatgpt.com/share/69900d38-07b0-8000-82e6-7974876ac2af
+14/02/26, 14:18 - Manav Clg: Report file kiske pass hai ??
+14/02/26, 14:30 - SHIROYA PARTH: Pataa naii
+14/02/26, 14:30 - SHIROYA PARTH: Mere pass nai hai
+14/02/26, 14:30 - Neel Clg: Mere pass bhi nhi h
+14/02/26, 14:31 - SHIROYA PARTH: Dhruv ke pass hogi naito manav vo lab pe jaake dekhle ek baarr
+14/02/26, 14:31 - dhruv Clg: last mai tareko sign karne diya tha
+14/02/26, 14:31 - dhruv Clg: nahi hai mane toh bag hii nahi khola
+14/02/26, 14:31 - dhruv Clg: laptop leke nikala tha last mai tara
+14/02/26, 14:31 - dhruv Clg: @⁨Manav Clg⁩ jaa lab mai hogi
+14/02/26, 14:36 - SHIROYA PARTH: Bhai vo sign sheet me sign ki thii report me naiii
+14/02/26, 14:52 - dhruv Clg: sing sheet report kae upar tha, usne remark likha tab
+14/02/26, 14:53 - dhruv Clg: woh call kiya manav ko jaa raha college
+15/02/26, 13:06 - SHIROYA PARTH: mila report ??
+15/02/26, 13:32 - Manav Clg: Haan
+15/02/26, 13:36 - SHIROYA PARTH: Uske comments ka photo bhejna na grp me
+15/02/26, 13:45 - Manav Clg: <Media omitted>
+16/02/26, 09:29 - dhruv Clg: hello guys kiya karna hai project ka? 
+yeh abhii mid exam par focus karna hai?
+16/02/26, 09:30 - SHIROYA PARTH: Bhai abhi mid ka kar letee hai kal akash se puch lenge clg jaake ki kyaa scene hai uski lab me jaake
+16/02/26, 09:30 - dhruv Clg: kal hai uska lab
+16/02/26, 09:31 - dhruv Clg: thik hai exam ko focus mai lete hai then
+16/02/26, 09:31 - SHIROYA PARTH: Haa
+16/02/26, 09:31 - SHIROYA PARTH: Yupp monday se hi hai most probably so
+16/02/26, 09:32 - dhruv Clg: hmm thik hai 
+kuch syllabus ka info mile toh bhejna
+16/02/26, 09:37 - SHIROYA PARTH: Sabme 4 chapter karde
+17/02/26, 18:18 - dhruv Clg: @⁨Manav Clg⁩ bhai tumko bheja hai kiya mid exam date yeh syllabus
+17/02/26, 18:18 - dhruv Clg: ?
+17/02/26, 19:20 - Manav Clg: Nopes
+17/02/26, 19:20 - Manav Clg: 23 se start honge esa sunne me mila hai
+17/02/26, 19:40 - dhruv Clg: hmm
+18/02/26, 09:39 - dhruv Clg: @⁨Manav Clg⁩ bhejna bhai IS ka assignment
+18/02/26, 10:13 - Manav Clg: <Media omitted>
+18/02/26, 10:45 - dhruv Clg: saree chapters ka nahi diya tumko?
+18/02/26, 10:57 - Manav Clg: Nahi
+18/02/26, 11:02 - Manav Clg: <Media omitted>
+18/02/26, 11:02 - Manav Clg: Final time table
+18/02/26, 11:23 - SHIROYA PARTH: Bhai mid ka nai aaya kya ??
+18/02/26, 11:35 - dhruv Clg: 16th date se aagaya thai
+yeh chodu log nae abhii tak nahi bheja officially
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:48 - dhruv Clg: <Media omitted>
+18/02/26, 11:52 - dhruv Clg: <Media omitted>
+18/02/26, 11:55 - Manav Clg: 27 ko term ending hai aur 28 se exam
+18/02/26, 12:00 - SHIROYA PARTH: bhai isme se sabse hard subject konsa hai ??
+18/02/26, 12:01 - dhruv Clg: AI ML baki toh kuch laga nahi mujhe 
+as per exam paper kae question se
+18/02/26, 12:04 - Manav Clg: ML hi karna padega bas
+18/02/26, 12:04 - Manav Clg: Baaki sab easy hai
+18/02/26, 12:08 - dhruv Clg: upar sare pyqs hai 
+except DC ka koi bhii nahi mila and 2025 ka koi bhii subject mai nahi mila
+18/02/26, 15:01 - SHIROYA PARTH: bhai ye cryptic arithmetic problem konse chapter me hai ?? iska to syllabus me dikh hi nahi rha
+18/02/26, 18:21 - dhruv Clg: no idea
+19/02/26, 09:15 - dhruv Clg: guys any update??
+19/02/26, 09:15 - dhruv Clg: bhai tare pass 2025 kae pyq hoo toh bheja 
+and any pyq of DC 
+
+tujhe baki pyq chahiye toh let me know
+19/02/26, 09:26 - dhruv Clg: <Media omitted>
+19/02/26, 10:09 - SHIROYA PARTH: Ye shyad ksv ki website se mil jaayega but 70 marks wale hi milenge
+19/02/26, 10:13 - dhruv Clg: dekha bhai kuch nahi mila 
+tum log thoda tumara connection use karo nah
+19/02/26, 10:13 - dhruv Clg: mane message kiya 3-4 logo ko but unke pass bhii nahi hai
+19/02/26, 10:14 - SHIROYA PARTH: Ruk me bhejta mile to
+19/02/26, 10:15 - SHIROYA PARTH: Bhai konsa subject kese prepare karna hai any idea ??
+19/02/26, 10:15 - SHIROYA PARTH: Ecom me itne hi question mese aayega ???
+19/02/26, 10:16 - dhruv Clg: 23 and 24 kae 4 papers mai se itna hai
+19/02/26, 10:16 - dhruv Clg: baki toh yeh log kuch provide nahi kar rahe assignment yeh question bank types
+19/02/26, 10:17 - SHIROYA PARTH: <Media omitted>
+19/02/26, 10:18 - SHIROYA PARTH: <Media omitted>
+19/02/26, 10:19 - SHIROYA PARTH: <Media omitted>
+19/02/26, 10:20 - SHIROYA PARTH: <Media omitted>
+19/02/26, 10:21 - SHIROYA PARTH: ye 4 enough hai agar 2023 wale bhi prepare karne ho to ksv ki website pe saare sub ke saare paper hai 2023 se 2026 tkk kee for all sub
+19/02/26, 10:21 - dhruv Clg: bhejna bhai link
+mujhe nahi mil raha
+19/02/26, 10:22 - SHIROYA PARTH: https://ksv.ac.in/index.php/exampapers
+19/02/26, 10:22 - dhruv Clg: yeh toh inka website its like puzzle to browse
+19/02/26, 10:23 - SHIROYA PARTH: Bhai ek dam chutiya website hai sem select karne ka hi option nai aataa 1 se 8 sem me scroll karke paper find karne padte hai merme to
+19/02/26, 10:24 - SHIROYA PARTH: edge me open krna usme inka better sab work karegaa
+19/02/26, 10:25 - dhruv Clg: ctrl f karke its working
+19/02/26, 10:25 - SHIROYA PARTH: Yupp mene edge me khol diya ek paper ke baad to ho gayaa tha theek..
+20/02/26, 11:06 - Manav Clg: https://drive.google.com/drive/folders/193N_UoUAwXoG2vEEKcli4XAtNlViUyYn
+20/02/26, 11:08 - dhruv Clg: bhai mid exam hone wali yeh direct finals? next month mai
+20/02/26, 11:10 - Manav Clg: Kuch nahi pata bhai
+20/02/26, 11:10 - Manav Clg: Mid na ho to behtar hai
+20/02/26, 11:13 - dhruv Clg: hao 100 marks ka ek paper
+20/02/26, 11:13 - dhruv Clg: wase bhii yeh log 30 marks mai almost pura syllabus rakhte hai
+20/02/26, 11:24 - Manav Clg: Wahi 😂
+01/03/26, 11:18 - dhruv Clg: This message was deleted
+03/03/26, 13:49 - dhruv Clg: <Media omitted>
+06/03/26, 10:00 - SHIROYA PARTH: 12 13 14 guyss 80% implementation 👽
+06/03/26, 12:47 - dhruv Clg: hoo jayega
+06/03/26, 22:23 - dhruv Clg: hello bhai log subha DC?
+kuch karna toh padega iska
+06/03/26, 22:25 - SHIROYA PARTH: Haaa aa jaate hai or st kr dete hai bhai
+06/03/26, 22:26 - SHIROYA PARTH: 14th tkk full effort daal dete hai fhir baadme thoda dekhaa jaayegaa
+06/03/26, 22:44 - dhruv Clg: chota mota implementation kar degay topic related 
+khatam semester
+06/03/26, 23:18 - SHIROYA PARTH: Haa bhai next semester se fhir achhe real coding wale projects st karte hai fhir
+07/03/26, 12:24 - SHIROYA PARTH: ?
+07/03/26, 12:48 - dhruv Clg: kisika message hii nahi aya 
+and mujhe cough and cold hua hai toh bed mai hii pada hua tha isliye.....
+08/03/26, 09:31 - dhruv Clg: ## Realistic Ideas for Your Topic (1 Week Timeline)
+
+Here's the honest breakdown — your goal is a **working demo + solid report**, not a research paper.
+
+---
+
+### 🟢 Most Realistic (Build in 2–3 days, report the rest)
+
+**1. Violence / Fight Detection using Pre-trained Model**
+- Use a pre-trained action recognition model (like MobileNet + LSTM or a fine-tuned YOLOv8-pose)
+- Run it on existing fight detection datasets (e.g., RWF-2000, UCF-Crime)
+- Show it detecting "normal vs aggressive" motion on video clips
+- **What you actually build:** A Python script that takes a video and flags violent timestamps
+
+**2. Crowd Density Estimation**
+- Use a pre-trained model (CSRNet or simple YOLOv8 person detection)
+- Count heads in a frame, draw a heatmap overlay
+- Flag "high density zones" as anomalies
+- **What you actually build:** A real-time webcam or video demo that shows crowd count + color-coded density map
+
+**3. Loitering / Stationary Person Detection**
+- Track people using YOLO + DeepSORT (both open source)
+- If a person stays in the same zone for X seconds → flag as anomaly
+- **What you actually build:** A video demo where a bounding box turns red when someone lingers too long
+
+---
+
+### 🟡 Moderate Effort (Doable but needs focus)
+
+**4. Optical Flow-based Anomaly Detection**
+- Use Lucas-Kanade or Farneback optical flow (built into OpenCV)
+- "Normal" crowd flows in one direction — sudden reversal or chaotic motion = anomaly
+- No ML training needed, pure computer vision
+- Good theoretical depth for your report
+
+**5. Pose-based Suspicious Behavior (Fall / Aggression)**
+- Use MediaPipe Pose (runs locally, free, fast)
+- Detect falls (person goes from standing to horizontal) or raised arms
+- **What you actually build:** Webcam demo detecting falls or "hands up" posture in real-time
+
+---
+
+### 🔴 Avoid These (Scope creep traps)
+
+- Training your own model from scratch — not in 1 week
+- Real CCTV integration — legal/access issues
+- Multi-camera tracking — too complex
+- Anything requiring custom dataset collection
+
+---
+
+### My Honest Recommendation
+
+**Go with #3 (Loitering) or #2 (Crowd Density)** — they're:
+- Visually impressive for demos
+- Well-documented online
+- Directly on-topic
+- Achievable with OpenCV + YOLO in ~2–3 days, leaving time for the report
+
+**Stack:** Python + OpenCV + YOLOv8 (Ultralytics) + DeepSORT. All free, all well-documented.
+
+---
+
+Want me to sketch out the architecture diagram or week-wise task breakdown for any of these?
+08/03/26, 09:33 - SHIROYA PARTH: Bhai crowd density wala to vo log kar rhe hai na
+08/03/26, 09:34 - dhruv Clg: I am toh just sharing the chatbot ka output
+08/03/26, 09:34 - SHIROYA PARTH: Apan ye stationary person detection vala kar sakte hai yolo wala
+08/03/26, 09:34 - SHIROYA PARTH: Got it
+08/03/26, 09:34 - dhruv Clg: #1?  kasa laga?
+08/03/26, 09:35 - SHIROYA PARTH: Uska working kese hoga ??
+08/03/26, 09:35 - dhruv Clg: woh india ka point  layega 
+ppl toh stand in places karke
+08/03/26, 09:36 - SHIROYA PARTH: At the end to fhir india is not for beginners ese to sir fhir yahaa kuch bhi possivle nai hai ...
+08/03/26, 09:37 - dhruv Clg: choodna khtam karte hai yeh ""reserch project""
+08/03/26, 09:37 - dhruv Clg: letme ask AI
+08/03/26, 09:37 - SHIROYA PARTH: Vhi bhai coding me field me yaar ye code hi nai karvaate ham kyaa hi grow karenge😂
+08/03/26, 09:38 - dhruv Clg: ## Violence / Fight Detection — Full Breakdown
+
+---
+
+### What You're Actually Building
+
+A Python application that takes a **video file or webcam feed** as input, analyzes motion/poses frame by frame, and **flags timestamps or frames where violence/fighting is detected** — with a visual overlay.
+
+---
+
+### How It Works (The Pipeline)
+
+```
+Video Input → Person Detection (YOLO) → Pose Estimation → Motion Analysis → Anomaly Flag → Output
+```
+
+**Step by step:**
+
+1. **YOLO detects people** in each frame (bounding boxes)
+2. **Pose keypoints extracted** per person (MediaPipe or YOLOv8-pose)
+3. **Features computed** — limb velocity, inter-person distance, keypoint acceleration
+4. **Classifier decides** — normal vs violent (using pre-trained model or rule-based thresholds)
+5. **Output** — bounding box turns red, timestamp logged, alert shown
+
+---
+
+### Two Approaches (Pick One)
+
+#### Approach A — Rule-Based (Easier, 1–2 days)
+No ML training at all. Pure logic on top of pose data.
+
+- If two people's bounding boxes **overlap significantly** → potential contact
+- If **limb keypoints move faster** than a threshold (high acceleration) → aggressive motion
+- If **torso angle changes rapidly** → fall or shove
+- Combine these rules with a confidence score
+
+✅ Fully explainable, good for report, no dataset needed
+
+---
+
+#### Approach B — Pre-trained Model (More Impressive Demo)
+Use an existing trained model, don't train yourself.
+
+- **Dataset:** RWF-2000 or Hockey Fight Dataset (both free, downloadable)
+- **Model:** Use a pre-trained **SlowFast** or **MobileNet + LSTM** from GitHub
+- Fine-tune for just 5–10 epochs on a small subset (Google Colab, free GPU)
+- You're not training from scratch — just adapting existing weights
+
+✅ More academically credible, better accuracy
+
+---
+
+### Tech Stack
+
+| Component | Tool | Why |
+|---|---|---|
+| Person Detection | YOLOv8 (Ultralytics) | Fast, accurate, 3 lines of code |
+| Pose Estimation | MediaPipe or YOLOv8-pose | Free, runs locally |
+| Tracking | DeepSORT | Assigns consistent IDs across frames |
+| Core Logic | Python + OpenCV | Video processing |
+| (Optional) Classification | PyTorch pretrained model | For Approach B |
+
+---
+
+### What Your Demo Looks Like
+
+- Video plays in a window
+- Green boxes around people = normal
+- **Red boxes + "ALERT: Violent Behavior Detected"** text overlay when triggered
+- A log panel showing timestamps of flagged events
+- Optional: save flagged clips as separate video files
+
+---
+
+### Day-by-Day Plan (3 days build)
+
+| Day | Task |
+|---|---|
+| Day 1 | Set up YOLO person detection + DeepSORT tracking on a test video. Get bounding boxes working. |
+| Day 2 | Add MediaPipe pose + implement rule-based detection logic (velocity, overlap, acceleration) |
+| Day 3 | Polish UI overlay, test on fight dataset clips, record demo video |
+
+Days 4–7 are then your **report writing** with proper literature review, methodology, results section.
+
+---
+
+### Where to Get Test Videos
+
+- **RWF-2000 dataset** — real world fight/non-fight clips, freely available
+- **UCF-Crime dataset** — surveillance-style anomaly videos
+- Or simply download fight clips from YouTube for demo purposes
+
+---
+
+### Honest Advice
+
+Go with **Approach A first** — get it working in 2 days. If it looks good, done. Only move to Approach B if you have time and want better accuracy numbers for your report.
+
+Want me to write the actual starter code for the detection pipeline?
+08/03/26, 09:40 - SHIROYA PARTH: Monday jaake sidha milte hai ki sir model me aapko sirf abnormal behavior chahiye na ki steady so green and abnormal move so red.. iska implementation sounds easy if vo kahe to ..
+08/03/26, 09:41 - dhruv Clg: bhai trust me kuch bhii visually implement karte hai
+we would be ahead of curve, they won't be excepting this from research project
+08/03/26, 09:42 - dhruv Clg: akash se nahi puchna bhai 
+woh kuch aur pakada dega 
+
+instead hum leke jate hai our idea and what we think is doable
+08/03/26, 09:43 - dhruv Clg: plus abhii sab ka final submission ayega toh its gona be hectic
+08/03/26, 09:44 - SHIROYA PARTH: such a scenario here in ldrp that if you show coding in an IT field project, they will think that you are an IIT kid because they themselves do not know coding ye vhi hai ki commerce wale bachho ke saamne sirf vs code open karke betho to bhi vo hamara mu me le le ki saab aap kyaa coding kar rhe ho 😂 <This message was edited>
+08/03/26, 09:46 - dhruv Clg: L hii hai bhai
+08/03/26, 09:46 - SHIROYA PARTH: But final sign to usse hi karvani hai na bhai usko convince karke ye sem me khatam karte hai ki sir ab to 11 march ho gaye 16 april ko to project ka viva hai ab 28 se exam submission sab hectic ho jayega so sign karo or khtm karo baaki presentation me to dekh lenge
+08/03/26, 09:46 - dhruv Clg: ??
+08/03/26, 09:47 - dhruv Clg: haa usse hii karna hai
+but hum leke jate hai Idea kii what we want to build and then uska suggestion legay
+
+direct usko nahi puchna
+08/03/26, 09:47 - SHIROYA PARTH: Bhai is baar sir puche na ki dance karenge to bolna ki aap kabhi public places pr dance karte ho ese railwaystation ke saamne ???
+08/03/26, 09:48 - SHIROYA PARTH: Haa direct nai puchnaa agar uske paas hoga kuch to vo de dega hamko baki koi easy banane ko bol degaa
+08/03/26, 09:48 - dhruv Clg: chodu hai, aise thodi you evaluate anything 
+dumb fuck scenarios kae sath
+08/03/26, 09:48 - dhruv Clg: haa
+08/03/26, 09:49 - SHIROYA PARTH: Vhi to i mean ye to vhi baat ho gayi na ki idea koi bhi ho panel ka kaam hai usko failed karvana !!!
+08/03/26, 09:49 - dhruv Clg: hows this A wala option seems pretty simple
+08/03/26, 09:50 - SHIROYA PARTH: Vhi bhai simple and badhiya lag rha hai
+08/03/26, 09:51 - dhruv Clg: karte hai then ispe thoda kaam then khatam karte hai yeh semester ko
+08/03/26, 09:55 - SHIROYA PARTH: Ho jayega 1 week me easilyy broo 4 log hai na effort daalke kar denge
+08/03/26, 09:56 - SHIROYA PARTH: Project wale to copy paste github se uthake done kar dete hai inke 8th sem vaale resume builder banaa rhe hai matlab alag hi level ke bande hai 😂
+08/03/26, 09:58 - SHIROYA PARTH: Ai ka project ho gaya kya guys ??
+08/03/26, 10:00 - dhruv Clg: haa fuzzy logic with 5-10 rules karke python mai bana diya hai
+08/03/26, 10:01 - SHIROYA PARTH: @⁨Manav Clg⁩ @⁨Neel Clg⁩ tum log bhi khatam kardo Ai ka taaki next week fhir pura ham project pe nikaal paaye.. or submission to parallel hota rahega
+08/03/26, 16:58 - Manav Clg: What ai ?
+08/03/26, 16:59 - Manav Clg: Project ??
+08/03/26, 17:00 - SHIROYA PARTH: Tamara class me alag se hoga to idk baki hamara J and k me tha so isliye i think tume bhi hoga
+08/03/26, 17:01 - Manav Clg: Nahi hai humko ai ka project !!
+09/03/26, 11:50 - SHIROYA PARTH: 2 din me done karna hai akashsir ne bola or report bhi banake dikhana hai asap
+09/03/26, 11:55 - dhruv Clg: teachable toh woh wala hai
+seminar mai use kiya tha nah "no code ai" wala kuch
+09/03/26, 11:55 - dhruv Clg: train kar rahe thay by photo woh wala
+09/03/26, 11:56 - dhruv Clg: haa then fir I'm also not available, meaning internet stable nahi hoga in village
+09/03/26, 11:59 - SHIROYA PARTH: i think yhi hai
+09/03/26, 12:01 - SHIROYA PARTH: usne kahaaa hai ki teachment se train karke or reatjs/flask/django/flutter vagera ka use karke banado jaldi
+09/03/26, 12:03 - dhruv Clg: hmm
+09/03/26, 12:05 - SHIROYA PARTH: usne bola agar yolo ingreate hota hai to kar dena baaki chalegaa abhi tk utna karna hai hamko sirf abhi abnormal ka vo dikhana hai
+09/03/26, 12:08 - SHIROYA PARTH: ye project ko 4 alag alag me distribute kar lete hai
+09/03/26, 12:43 - SHIROYA PARTH: bhai apna topic kyaa hai research kaaa name badal ke usko rakhdo grp name
+09/03/26, 12:46 - SHIROYA PARTH: Behavioral Monitoring and Anomaly Detection in Crowd Surveillance System
+09/03/26, 12:51 - SHIROYA PARTH: https://github.com/priyanka011011/Crowd-Anomaly-Detection
+09/03/26, 12:52 - SHIROYA PARTH: https://github.com/sambyte99/Crowd_Anomaly_Detection?utm_source=chatgpt.com
+09/03/26, 13:34 - dhruv Clg: ban gaya project
+09/03/26, 13:34 - dhruv Clg: let me know when you guys are free for demo
+09/03/26, 13:39 - dhruv Clg: 
+09/03/26, 15:33 - SHIROYA PARTH: After 6 me free hu pura done kar dete hai
+09/03/26, 19:31 - dhruv Clg: <Media omitted>
+09/03/26, 19:31 - dhruv Clg: added MediaPipe with visuals
+09/03/26, 19:41 - dhruv Clg: <Media omitted>
+09/03/26, 20:00 - SHIROYA PARTH: Bhai me bhi ek try karu vo github wala ?
+09/03/26, 20:00 - SHIROYA PARTH: https://github.com/lewjiayi/Crowd-Analysis
+09/03/26, 20:09 - dhruv Clg: The honest summary:
+For a week, from a tier-3 college — this is a complete, working, well-structured system. The gap keeping it from a 4 is the rules being stateless (per-frame snapshots with no temporal reasoning) and the evaluation sample size being too small to defend any accuracy claims seriously.
+Present the limitations confidently. Examiners respect self-awareness more than overclaiming.
+09/03/26, 20:10 - dhruv Clg: ## 1–2 Day Improvement Plan
+
+Prioritized by impact-to-effort ratio. Do these in order.
+
+---
+
+### Day 1 — Fix the Core Weaknesses (High Impact, Low Code)
+
+**1. Temporal Alert Smoothing** — biggest bang for your time
+
+Instead of alerting on a single frame, require the condition to hold across a rolling window:
+
+```python
+# In tracker or pose_analyzer — per person
+alert_history[person_id].append(1 if triggered else 0)  # deque(maxlen=5)
+alert = sum(alert_history[person_id]) >= 3  # 3 of last 5 frames
+```
+This alone will visibly cut false positives. Single-frame glitches stop triggering saves.
+
+---
+
+**2. Velocity Rolling Average** — 10 minutes to implement
+
+```python
+# Already have 10-frame history in DeepSORT — use it
+velocities = [dist(history[i], history[i-1]) for i in range(1, len(history))]
+avg_velocity = sum(velocities) / len(velocities)
+flag if avg_velocity > 25
+```
+Replaces the brittle 2-frame calculation. More stable, same threshold.
+
+---
+
+**3. Sustained Arm Raise** — make Rule 3 actually meaningful
+
+```python
+arm_raise_history[person_id].append(1 if arms_raised else 0)  # deque(maxlen=8)
+flag if sum(arm_raise_history[person_id]) >= 5  # raised for 5 of last 8 frames
+```
+Eliminates the single-wave false positive completely.
+
+---
+
+### Day 2 — Evaluation + Presentation Layer
+
+**4. Run a proper evaluation and get real numbers**
+
+This is arguably more valuable than any code change for a submission.
+
+```python
+# Quick eval script — run on your 20 clips, record results
+results = {
+    "true_positive": 0,   # violent clip, alert fired
+    "false_negative": 0,  # violent clip, no alert
+    "false_positive": 0,  # non-violent clip, alert fired  
+    "true_negative": 0    # non-violent clip, no alert
+}
+# Then compute:
+detection_rate = TP / (TP + FN)
+false_positive_rate = FP / (FP + TN)
+```
+Even on 20 clips, having actual numbers is infinitely more defensible than "it seems to work."
+
+---
+
+**5. Console output / logging** — takes 30 minutes, looks professional
+
+```python
+print(f"[Frame {frame_id}] Person {pid} — Rules fired: {reasons} — Alert: {alert}")
+```
+During a demo or viva, being able to point at logs and say "here's exactly why it flagged this person" demonstrates explainability, which is literally in your brief.
+
+---
+
+### Don't Touch
+
+- The pipeline architecture — it's fine
+- The file structure — it's clean
+- DeepSORT config — leave it
+- IoU threshold — you'd need to re-calibrate everything
+
+---
+
+**Honest priority if you only have one day:** Do #1 (temporal smoothing) and #4 (evaluation numbers). Those two changes directly address the two biggest criticisms any examiner will make.
+09/03/26, 20:10 - dhruv Clg: karke dekh, I'm going for walk 
+late night or kal karte hai baki ka
+09/03/26, 21:42 - Manav Clg: Bhai ye file open nahi ho rahi hai.. ye format me open nahi hota mere device me !! 🥲
+09/03/26, 21:47 - SHIROYA PARTH: Laptop me karega ho jayega
+09/03/26, 21:53 - Manav Clg: Abhi filhal laptop ka access nahi hai
+09/03/26, 22:10 - SHIROYA PARTH: Bhai return kab ho rha hai ?
+09/03/26, 22:10 - SHIROYA PARTH: Thursday presentation hai
+09/03/26, 22:10 - SHIROYA PARTH: !!
+09/03/26, 22:30 - Manav Clg: Wednesday
+10/03/26, 06:35 - SHIROYA PARTH: Jitne baje dc ana ho bataa dena morning ya noon me
+10/03/26, 08:22 - dhruv Clg: 8:30?
+10/03/26, 08:22 - dhruv Clg: 11 baje se I'm heading out toh....
+10/03/26, 11:17 - SHIROYA PARTH: Noon me aajao free ho to
+10/03/26, 11:24 - SHIROYA PARTH: Saturday bhai yaarrr fhir vahiii vo emotion waalo ke saath ye 2 baje presentation aayegi
+10/03/26, 11:42 - dhruv Clg: 5 group in 1hr
+10/03/26, 11:43 - dhruv Clg: samko ghar avuga mai
+10/03/26, 11:43 - dhruv Clg: 6 baje rakho kal jase
+10/03/26, 11:50 - SHIROYA PARTH: Done
+10/03/26, 11:51 - SHIROYA PARTH: Fhirse dekhe binaa jaane degaa ab ye fhaaltu questions karke hamko
+10/03/26, 17:53 - SHIROYA PARTH: Me free hu dc ana ho to msg kr dena
+10/03/26, 17:58 - dhruv Clg: aao
+10/03/26, 18:10 - SHIROYA PARTH: <Media omitted>
+10/03/26, 18:32 - SHIROYA PARTH: <Media omitted>
+10/03/26, 18:32 - SHIROYA PARTH: <Media omitted>
+10/03/26, 18:33 - SHIROYA PARTH: <Media omitted>
+10/03/26, 18:39 - SHIROYA PARTH: https://github.com/lewjiayi/Crowd-Analysis
+10/03/26, 18:47 - SHIROYA PARTH: https://youtu.be/09TfIiNRuhA?si=gI4EEh-5mEu3eoQ0
+10/03/26, 19:08 - dhruv Clg: https://www.kaggle.com/datasets/jonathannield/cctv-action-recognition-dataset
+10/03/26, 19:15 - SHIROYA PARTH: <Media omitted>
+10/03/26, 19:15 - SHIROYA PARTH: <Media omitted>
+10/03/26, 19:36 - dhruv Clg: VIOLENCE_CLIPS    = ["V_1.mp4", "V_2.mp4"]
+NONVIOLENCE_CLIPS = ["NV_1.mp4", "NV_2.mp4"]
+10/03/26, 22:27 - SHIROYA PARTH: Bhai video me public jyada honi chahiye naa ?? Tabhi to abnormal crowd behavior hamko karna hai naa
+10/03/26, 23:16 - Neel Clg: https://drive.google.com/drive/folders/1cuq10apPmd-B0ecSSpQQAJXE3VkpzV2S?usp=sharing
+10/03/26, 23:16 - Neel Clg: https://drive.google.com/drive/folders/1NyUWIsieMM2CRPFAy2cHfgXFo3FTQehC?usp=sharing
+11/03/26, 08:59 - dhruv Clg: bhai kasa bheja hai tumne?
+11/03/26, 08:59 - dhruv Clg: naming thikse nahi hua and
+11/03/26, 08:59 - dhruv Clg: 25 25 bhii nahi hai
+11/03/26, 09:48 - Neel Clg: Bhai dataset shi nhi mil rhe
+11/03/26, 09:48 - Neel Clg: Crowd h hi nhi
+11/03/26, 09:48 - Neel Clg: Wo aadhe mene Dale h or aadhe parth n
+11/03/26, 09:59 - dhruv Clg: aree naming thik karo its not in sequence 
+and 25 25 bhii nahi hai its only 16 in one case
+11/03/26, 10:00 - Neel Clg: .avi support krta h na ?
+11/03/26, 10:00 - Neel Clg: Ki .MP4 hi chahiye
+11/03/26, 10:00 - dhruv Clg: dekha nahi mane but it should work
+11/03/26, 10:00 - dhruv Clg: let me check
+11/03/26, 10:01 - SHIROYA PARTH: Bhai neel usko rename karde meri vali ko tere hi sequence me..
+11/03/26, 10:02 - SHIROYA PARTH: Meri wali abnormal videos long hai usme 3 4 alag alag angle hai isliye kam numbers me ho gayi me split karke bhejta hu un sab ko
+11/03/26, 10:06 - dhruv Clg: haa kar raha
+11/03/26, 10:07 - dhruv Clg: and also gun firing on single person clips mat use karo
+chaos hoga toh it'll work
+11/03/26, 10:07 - SHIROYA PARTH: Fhir koi dikkat nai hai ab videos find kar dete hai usme bhai sirf single person ya max 2 person hi milte hai hamko kitne person chahiye clip me ?
+11/03/26, 10:08 - dhruv Clg: 2 person in violance with chaos
+11/03/26, 10:08 - dhruv Clg: single person mai its not detecting
+11/03/26, 10:09 - dhruv Clg: even when its running
+11/03/26, 10:11 - SHIROYA PARTH: Bhai clips or dhundte hai esi bade mushkil se mil rhi hai jisme public hai usme chaos nai hai or chaos hai usme bahut saari public hai jo system se hi nai hoga stamped clips me
+11/03/26, 10:11 - SHIROYA PARTH: Usme kesa response de rha hai ye ???
+11/03/26, 10:12 - dhruv Clg: detect nahi kar raha bas
+single person running mai
+11/03/26, 10:12 - dhruv Clg: itna huge dataset mai bhii nahi mil raha?
+11/03/26, 10:13 - dhruv Clg: wait mai ek bheju? 
+but usme cctv ka nahi hai its all mixed
+11/03/26, 10:19 - SHIROYA PARTH: clips bhai jesi chahiye vesi nai mil rhi hai fhir bhi chal ham bhejte hai
+11/03/26, 10:19 - SHIROYA PARTH: N_1 or NV_1 ? YE BAROBAR HAI SEQUENCE YA ISME KUCH ALAG KARNA HAI
+11/03/26, 10:19 - SHIROYA PARTH: bhej bhai link
+11/03/26, 10:20 - dhruv Clg: nahi its perfect
+11/03/26, 10:20 - SHIROYA PARTH: or ye rcb delhi vale me abnormal detect kar rahaa hai ??
+11/03/26, 10:20 - dhruv Clg: aree 50 video mai 10-20 kardo add 
+low quality and all
+11/03/26, 10:21 - dhruv Clg: and in non violence it shouldn't be that different 
+normal scenarios yeh activity le lo
+11/03/26, 10:21 - dhruv Clg: konsa number ka clip any idea?
+11/03/26, 10:22 - SHIROYA PARTH: 50 ke baad jo hai naa violence usme hai sab
+11/03/26, 10:22 - SHIROYA PARTH: ha to non violence me stock footage use na kare na just normal senario leke jaane de na ??
+11/03/26, 10:23 - dhruv Clg: hao hao 
+normal activities
+11/03/26, 10:23 - dhruv Clg: https://www.kaggle.com/datasets/mohamedmustafa/real-life-violence-situations-dataset/data
+11/03/26, 10:24 - SHIROYA PARTH: more abnormal crowd focused video lene hai naa bhai ?
+11/03/26, 10:25 - dhruv Clg: meaning?
+11/03/26, 10:25 - dhruv Clg: 50 normal 50 abnormal
+11/03/26, 10:25 - dhruv Clg: yeh fir nahi mil raha videos toh make it 30 30
+11/03/26, 10:26 - dhruv Clg: its working
+11/03/26, 10:27 - SHIROYA PARTH: ham or 20 20 find kar lete hai or baaki ke kal bhejethe vo usme done ho jaayega na ?
+11/03/26, 10:28 - dhruv Clg: 25 25 kardo
+11/03/26, 10:28 - SHIROYA PARTH: or vo usme hame abnormal crowd ka detect karnaa hai na rather than abnormal activity ?
+11/03/26, 10:28 - dhruv Clg: mujhe problem nahi hai but fir report mai kasa you'll write the findings?
+11/03/26, 10:29 - dhruv Clg: anything will work
+11/03/26, 10:29 - dhruv Clg: for demo will take good 4-6 clips only
+11/03/26, 10:30 - SHIROYA PARTH: samja nai me
+11/03/26, 10:32 - dhruv Clg: aree if you provide me half clips today and half tomorrow 
+how will I run the evaluation? with half dataset and hence you won't be able to write the findings in report
+11/03/26, 10:32 - dhruv Clg: to run all this I would need like 1-2 hours
+11/03/26, 10:33 - SHIROYA PARTH: saari abhi hi bhej dete hai bhai no worries in 1 hour with namings
+11/03/26, 10:34 - SHIROYA PARTH: isme mene kahaa hai ki aaj ke 20 20 or kal jo bheje the na yesterday wale vo keh rhaa tha tommorow to bhai batana hai to sab aaj hi kar denge
+11/03/26, 10:35 - dhruv Clg: ohh aise
+11/03/26, 10:35 - Manav Clg: https://www.kaggle.com/datasets/sayantanroy10121999/anomalous-action-detection-dataset
+11/03/26, 10:36 - dhruv Clg: tum rename karo gay tab hii pata chal jayega if enough hai kii nahi
+11/03/26, 10:38 - SHIROYA PARTH: ye achha dataset lag rha hai isme se find karta hu
+11/03/26, 10:44 - Manav Clg: https://www.kaggle.com/datasets/nikanvasei/shanghaitech-campus-dataset
+11/03/26, 10:44 - Manav Clg: Iss dataset me video nahi hai but videos ki frames di hui hai !!
+11/03/26, 12:12 - SHIROYA PARTH: https://drive.google.com/drive/folders/1Fnmt1KLXq5Yu_XTOgn-pzJf2Camks3JF?usp=sharing
+11/03/26, 12:17 - dhruv Clg: @⁨Neel Clg⁩ normal mai kitna time lagay ga aur??
+11/03/26, 12:20 - SHIROYA PARTH: @⁨Manav Clg⁩ @⁨Neel Clg⁩ tum dono normal clips cctv waali find karo cozz ye milnaa thoda complicated hai so parallel work se jaldi ho jaayega
+11/03/26, 12:20 - SHIROYA PARTH: 30 35 bhejdo usme se 25 select ho jayega
+11/03/26, 12:24 - Neel Clg: wait frames to video bana rha hu
+11/03/26, 12:24 - Neel Clg: thoda time lagega
+11/03/26, 12:29 - dhruv Clg: aree normal mai itna efforts kiu daal raha
+11/03/26, 12:29 - dhruv Clg: it would be easy to find normal then abnormal
+11/03/26, 12:30 - dhruv Clg: !!
+11/03/26, 12:30 - dhruv Clg: tujhe thik lagay wase fir
+11/03/26, 12:41 - Neel Clg: Nhi mil rhe
+11/03/26, 12:52 - Neel Clg: 46 h total upload ho rhe h bhejta hun link
+11/03/26, 12:54 - SHIROYA PARTH: Videos ki clips ka specific part chahiye to bolna us hisaab se cut karke bhej denge me manav or neel ...
+11/03/26, 12:55 - Manav Clg: Isme se kitne mile ?
+11/03/26, 12:55 - SHIROYA PARTH: Ek bhi nai liyaa mene to sara youtube pr se uthaya hai abnormal crowd tragedy and incident
+11/03/26, 12:57 - Neel Clg: https://drive.google.com/drive/folders/1cuq10apPmd-B0ecSSpQQAJXE3VkpzV2S?usp=sharing
+11/03/26, 13:13 - dhruv Clg: <Media omitted>
+11/03/26, 13:14 - dhruv Clg: 10 10 kar kae run kar raha
+phele it was only detecting 8 but after changing some values it this now
+11/03/26, 13:15 - dhruv Clg: mostly because video quality is too low and v8 is not able to detect ppl
+hence whole pipeline dead for thoes ppl
+11/03/26, 13:17 - SHIROYA PARTH: Jitne mp4 wale uski quality achhi hogi
+11/03/26, 13:21 - dhruv Clg: haa also model is not using gpu, fixing that
+11/03/26, 13:22 - dhruv Clg: will take same time sorry 
+reinstalling and all
+11/03/26, 13:29 - SHIROYA PARTH: Np aaj sab kuch fix kar dete hai report vagera bhi done kar dete hai kal usko sab sikhaa denge edit karke print karke kal  sab khtm kr denge
+11/03/26, 13:30 - SHIROYA PARTH: Koi help vagera related ho to batana bhai ham figure out kr denge ..
+11/03/26, 13:49 - dhruv Clg: haa haa sure
+11/03/26, 14:31 - dhruv Clg: <Media omitted>
+11/03/26, 14:35 - SHIROYA PARTH: Sorryy 19 NV thi or 11 and 17 very low quality or 15 bahut advance ho gayaa kyuki too much crowd.... utna advance nai hai hamara model abhi ..
+11/03/26, 14:36 - dhruv Clg: hmm dekh I'm finishing final run 
+will keep 2-3 clips and other all not detected one's have to be changed
+11/03/26, 14:37 - dhruv Clg: 22/25 clips thats 88% accuracy 
+or 23/25 its 92%
+11/03/26, 14:40 - SHIROYA PARTH: Okayyy so itna done hai ki or accuracy inc karni hai ?? Upto 90% to sounds good and enough agar still karni ho to clips bhejta hu or
+11/03/26, 14:41 - dhruv Clg: let me finish the final run then I'll let you know
+11/03/26, 14:41 - SHIROYA PARTH: Okayyy
+11/03/26, 14:57 - dhruv Clg: <Media omitted>
+11/03/26, 14:57 - dhruv Clg: <Media omitted>
+11/03/26, 14:58 - dhruv Clg: 23 hoo rahi
+11/03/26, 14:59 - dhruv Clg: chalega no need of more clips
+11/03/26, 15:04 - Manav Clg: Kitne clips mile hai abhi tak !!!
+11/03/26, 15:04 - dhruv Clg: abnormal is done
+11/03/26, 15:05 - dhruv Clg: now testing normal clips
+11/03/26, 15:08 - SHIROYA PARTH: Okayyy so 33 mese 23 detect kar rha hai so apan 25 lenge for safe spot right ??  And told him ki 25 mese 23 aa rhi hai
+11/03/26, 15:09 - SHIROYA PARTH: Drive pe upload ki hui hai bhai link
+11/03/26, 15:19 - dhruv Clg: nah I've deleted clips that weren't detecting and only kept 2 
+so inshot 23/25 are correct
+11/03/26, 15:50 - dhruv Clg: https://drive.google.com/drive/folders/1dKeh9ggLCJ-HP-u6i_ao5FRF0E74ZSGA?usp=sharing
+11/03/26, 15:50 - dhruv Clg: this is the final dataset 50 clips
+11/03/26, 15:51 - dhruv Clg: select any 2 from V and 2 from NV and merge it as 1 .mp4 file and send me for demo
+11/03/26, 15:51 - dhruv Clg: so total 4 clips in demo
+11/03/26, 16:00 - Manav Clg: bhai aise datasets chal jayenge ??
+11/03/26, 16:01 - Manav Clg: jo bina cctv wale hai vo sab ??
+11/03/26, 17:01 - dhruv Clg: haa normal vs abnormal hii batana hai so
+11/03/26, 17:37 - SHIROYA PARTH: Means total ab hamko 2 2 clips select karni hai dono me ?? <This message was edited>
+11/03/26, 17:41 - dhruv Clg: ha
+11/03/26, 18:04 - SHIROYA PARTH: So konsi vaali ki ?? Sabki alag choice ya same
+11/03/26, 18:14 - SHIROYA PARTH: Bhai report banana st karna hai ?? To dc pe discuss kar lete hai kya content daalna hai sab free ho to bataao fhir so discuss ho jaayega 10 15 min
+11/03/26, 18:24 - Manav Clg: aajao
+11/03/26, 18:29 - dhruv Clg: aao
+11/03/26, 18:52 - SHIROYA PARTH: <Media omitted>
+11/03/26, 18:52 - SHIROYA PARTH: <Media omitted>
+11/03/26, 18:52 - SHIROYA PARTH: <Media omitted>
+11/03/26, 19:20 - SHIROYA PARTH: <Media omitted>
+11/03/26, 19:27 - SHIROYA PARTH: <Media omitted>
+11/03/26, 19:53 - SHIROYA PARTH: <Media omitted>
+11/03/26, 19:53 - You pinned a message
+11/03/26, 19:59 - dhruv Clg: <Media omitted>
+11/03/26, 20:01 - SHIROYA PARTH: <Media omitted>
+11/03/26, 20:05 - dhruv Clg: <Media omitted>
+11/03/26, 20:13 - Manav Clg: 9.00 dc aate ...!!!
+11/03/26, 22:29 - dhruv Clg: <Media omitted>
+11/03/26, 22:29 - dhruv Clg: evaluation
+11/03/26, 22:37 - Manav Clg: <Media omitted>
+11/03/26, 22:42 - dhruv Clg: <Media omitted>
+11/03/26, 22:51 - dhruv Clg: <Media omitted>
+11/03/26, 22:53 - dhruv Clg: <Media omitted>
+11/03/26, 22:53 - dhruv Clg: <Media omitted>
+11/03/26, 22:53 - dhruv Clg: This message was deleted
+11/03/26, 22:57 - dhruv Clg: <Media omitted>
+11/03/26, 23:23 - SHIROYA PARTH: <Media omitted>
+11/03/26, 23:24 - SHIROYA PARTH: Heyy @⁨dhruv Clg⁩ bhai vo video ke output me violent walaa me hai na vo show nai kar rhaa theek se ye walaa try karke dekh ek bar kyukiii usme problem ye ho rahi hai ki vo usko 3 baar maa rrahi hai tb jaake last me abnormal dikhaa rha hai instead of first so ek baar isme run karke output video bhejde
+11/03/26, 23:29 - SHIROYA PARTH: Kal subah kar denge bhai isko solve
+11/03/26, 23:51 - dhruv Clg: okay
+11/03/26, 23:53 - dhruv Clg: and kal subha 9 baje nah? koi changes nahi hai nah?
+12/03/26, 07:20 - SHIROYA PARTH: Ha ha bhai 9 am
+12/03/26, 07:21 - SHIROYA PARTH: Usko report or ye dono bataa denge asap
+12/03/26, 12:26 - Manav Clg: <Media omitted>
+12/03/26, 12:35 - SHIROYA PARTH: @⁨dhruv Clg⁩ bhai apna presentation kal hai 3 to 4 so 12 baje aajana clg
+12/03/26, 12:53 - dhruv Clg: okay done hai
+12/03/26, 13:43 - SHIROYA PARTH: Bhai clips used in evaluation me kitna likhnekaa
+12/03/26, 13:43 - SHIROYA PARTH: 50 
+25 ot 25
+
+Ya fhir vo 4 me 
+2 and 2
+12/03/26, 18:47 - Manav Clg: <Media omitted>
+12/03/26, 18:47 - Manav Clg: bhai ek baar final report dekhlo
+12/03/26, 18:48 - Manav Clg: kuch corrections ho to bata do then i'll take out its print !!!!
+12/03/26, 19:40 - SHIROYA PARTH: diagram vo thoda badaa rakhna tha normal a4 me dikega bhi nai
+12/03/26, 19:42 - SHIROYA PARTH: or references or dataset me ek ek line page ke end tkk chali gayi hai bss itna hi hai baaki sab theek hai
+12/03/26, 21:19 - Manav Clg: dc..
+12/03/26, 21:58 - Manav Clg: <Media omitted>
+12/03/26, 21:58 - Manav Clg: <Media omitted>
+12/03/26, 21:58 - Manav Clg: <Media omitted>
+12/03/26, 22:45 - SHIROYA PARTH: This is to inform you that the internal presentations-2 for Project-I and Seminar has been scheduled and attached the same as previous chaining mail.
+12/03/26, 22:46 - SHIROYA PARTH: The Following things must be presented by the group during the presentation.
+
+1. Hard copy of Project Report (Spiral Bound)
+2. PowerPoint Presentations
+3. Implementation of project(80-90%)
+4. Students are required to get documents verified and signed by the Internal Guide.
+12/03/26, 22:51 - Manav Clg: <Media omitted>
+12/03/26, 22:53 - SHIROYA PARTH: <Media omitted>
+12/03/26, 22:53 - SHIROYA PARTH: <Media omitted>
+12/03/26, 22:53 - SHIROYA PARTH: <Media omitted>
+12/03/26, 22:54 - SHIROYA PARTH: <Media omitted>
+12/03/26, 22:54 - SHIROYA PARTH: kal seminar ka bhi karna hai bhai fhirse usme likha hua hai so prepare karna padega
+12/03/26, 22:55 - SHIROYA PARTH: pptx ko merge kardena oe thoda usme name vagera apne hisab se dekh lena @⁨Neel Clg⁩
+12/03/26, 23:05 - Manav Clg: <Media omitted>
+12/03/26, 23:32 - Neel Clg: This message was deleted
+12/03/26, 23:36 - Neel Clg: https://1drv.ms/p/c/5bab3f80c5608266/IQA7YvCUxaOdQZSkcNw9yasXAX8y08kn1MaU2mfYRucuwp0?e=tb1Ivo
+12/03/26, 23:38 - Neel Clg: This message was deleted
+12/03/26, 23:38 - You pinned a message
+12/03/26, 23:38 - Neel Clg: <Media omitted>
+12/03/26, 23:40 - You pinned a message
+12/03/26, 23:41 - Neel Clg: <Media omitted>
+12/03/26, 23:43 - SHIROYA PARTH: bhai isme se agar jo bhi slides cut karni ho apne hisaab se cut kar sakte ho content dekhke
+13/03/26, 07:45 - dhruv Clg: kiu reschedule kiya? evaluator wohi hai kii change huye?
+13/03/26, 08:01 - SHIROYA PARTH: Vo dono hi hai jo pehle the
+13/03/26, 08:52 - SHIROYA PARTH: Kitne baje aana hai noon me ???
+13/03/26, 09:07 - dhruv Clg: 12 ko lunch karke
+13/03/26, 09:07 - dhruv Clg: fir 5 baje ghar ana hai so....
+13/03/26, 09:15 - SHIROYA PARTH: Done
+13/03/26, 10:51 - SHIROYA PARTH: 5 batch hai bhai 3 se 4 pm me sabko sirf ye 10 min hi dengee bss dekh ke jaane denge 😂
+13/03/26, 11:01 - dhruv Clg: chill hai sab
+13/03/26, 11:02 - dhruv Clg: aarahe nah 12 baje sab?
+13/03/26, 11:02 - dhruv Clg: @⁨all⁩
+13/03/26, 11:04 - dhruv Clg: bhai 3hr phele aake kiya karegay?
+13/03/26, 11:04 - SHIROYA PARTH: To kitne baje aana hai fhir??
+13/03/26, 11:07 - dhruv Clg: tum bolo
+13/03/26, 11:08 - dhruv Clg: and this time proper ppt nahi prepare kare rahe 
+will keep it simple and short
+13/03/26, 11:09 - SHIROYA PARTH: Upar wale me se jitna content remove karna chaho kar sakte hai .
+13/03/26, 11:09 - SHIROYA PARTH: Aate hai bhai lunch break time pe aake thoda dekh lenge webcam ka or baki to kya hi karna hai .
+13/03/26, 11:12 - dhruv Clg: toh 1:20? @⁨Manav Clg⁩ tara kab khatam hoga lunch?
+13/03/26, 11:12 - dhruv Clg: upar se hamara toh last mai hai
+13/03/26, 11:12 - SHIROYA PARTH: 12.50 ya 1.20 kuch bhi chalega bhai 10 min lagte hai ane me..
+13/03/26, 11:12 - dhruv Clg: bhai mujhe toh pure 50 min lagte hai
+13/03/26, 11:13 - dhruv Clg: toh phele decide karo, toh mujhe shamjhe idhar se nikalne mai
+13/03/26, 11:13 - SHIROYA PARTH: Aake thoda revise karenge or seminar ka bhi prepare karna padega na uska bhi ye lenge to ..
+13/03/26, 11:13 - dhruv Clg: usme naya kuch karna hai?
+last time wala content hii repeat karna hai nah
+13/03/26, 11:14 - SHIROYA PARTH: Break ke time pe kabhi bhi aaja between 12.50 se 1.20 ke bichme after break apan prepare karenge thoda dekh lenge bs
+13/03/26, 11:14 - SHIROYA PARTH: Repeat
+13/03/26, 11:17 - Manav Clg: Ho jayega 1.30
+13/03/26, 12:21 - Manav Clg: <Media omitted>
+13/03/26, 13:47 - Neel Clg: <Media omitted>
+13/03/26, 13:53 - Neel Clg: https://1drv.ms/p/c/5bab3f80c5608266/IQBXRiDdwZMZRqy-hYtBy41qAbfnbirEYkXmzhFzeL_lZ7s?e=oOihHU
+13/03/26, 14:06 - dhruv Clg: **PERSON 1 (~30 sec)**
+
+- Security operators can't monitor every feed simultaneously
+- Our system automates this — detects violence, raises alerts, saves clips
+- Hand over to Person 2 for the technical breakdown
+
+---
+
+**PERSON 2 (~4 min)**
+
+**Pipeline — 4 stages:**
+- Frame → YOLOv8 detects people (confidence > 50% only)
+- DeepSORT assigns each person a persistent ID across frames
+- Behavioural analysis runs 3 rules per person per frame
+- Alert logic + output
+
+**Rule 1 — Velocity:**
+- Measures movement speed over last 5 frames
+- Normal walking = 5–12 px/frame
+- Aggressive motion = 20+ px/frame → Rule 1 fires
+
+**Rule 2 — Bounding Box Overlap:**
+- Calculates IoU between every pair of people
+- Over 20% shared area = physical contact → Rule 2 fires
+
+**Rule 3 — Arm Elevation:**
+- MediaPipe Pose gives 33 body landmarks
+- Wrist above shoulder height = punching/grabbing posture → Rule 3 fires
+
+**Alert Fusion:**
+- Minimum 2 of 3 rules must fire simultaneously
+- Walking fast = Rule 1 only → no alert
+- Standing too close = Rule 2 only → no alert
+- Combined signals only = alert
+
+**Temporal Smoothing:**
+- Person must be flagged for 5 consecutive frames before alert fires
+- Eliminates single-frame glitches from motion blur or noise
+
+**Output:**
+- Red bounding box + skeleton overlay + alert banner on screen
+- Clip auto-saved with 2 seconds of pre-incident footage
+
+---
+
+**PERSON 3 (~3 min)**
+
+**Dataset:**
+- Real-Life Violence Situations Dataset — Kaggle
+- 2,000 real-world clips, tested on 10 (5 violent, 5 non-violent)
+
+**Results:**
+- 3/5 violent clips detected → 60% detection rate
+- 0/5 non-violent clips falsely flagged → 0% false positive rate
+- Overall accuracy: 80%
+- Speed: 3.7–10.5 FPS on CPU
+
+**Why 2 clips were missed:**
+- Slow grappling fights — low velocity + minimal bounding box overlap
+- Didn't meet the rule thresholds
+
+**Limitations:**
+- Thresholds manually calibrated — may need adjusting per camera
+- Overhead CCTV angles reduce pose estimation accuracy
+- No GPU = can't run true real-time yet
+
+**Conclusion:**
+- Rule-based, fully explainable — every alert traceable to a measurable signal
+- No model training required, deployable immediately
+- Zero false positives = critical for operator trust
+- Modular — any component swappable independently
+- Strong foundation for a production-grade system
+
+**Q&A Backup:**
+- *Why rule-based?* → No training, fully explainable, zero false positives
+- *Why 2 misses?* → Slow fights didn't hit velocity/overlap thresholds
+- *Can it go live?* → Yes, GPU + CUDA would push it to 30+ FPS
+14/03/26, 14:00 - SHIROYA PARTH: bhai elective subject kya decide kiya ?
+14/03/26, 14:00 - Neel Clg: Kisme?
+14/03/26, 14:01 - SHIROYA PARTH: 7th sem
+14/03/26, 14:02 - Neel Clg: Nhi kiya decide usme to
+14/03/26, 18:53 - dhruv Clg: nahi dekha abhii
+14/03/26, 18:57 - dhruv Clg: and hello guys
+how do you change enrollment in pdfs?
+14/03/26, 18:57 - dhruv Clg: doc mai toh its getting f uped
+14/03/26, 19:01 - Neel Clg: Convert pdf to doc then change enr no
+14/03/26, 19:02 - dhruv Clg: word mai kaiya?
+14/03/26, 19:03 - Neel Clg: Haa
+14/03/26, 19:07 - dhruv Clg: okay thanks
+15/03/26, 15:03 - dhruv Clg: kal kitne baje ana hai for submission??
+15/03/26, 15:03 - SHIROYA PARTH: pata nai bhai mam to lab me hi karne wali hai so
+15/03/26, 15:04 - dhruv Clg: last mai hai uska toh
+15/03/26, 15:05 - dhruv Clg: 12:30 ko aate hai 
+and sab subject ka try karte hai check karvane ka 
+and AI ka toh last mai lab hai hii
+15/03/26, 15:06 - dhruv Clg: ?
+15/03/26, 15:06 - Neel Clg: Haan
+15/03/26, 15:09 - dhruv Clg: @⁨SHIROYA PARTH⁩ neel toh in hai 
+tara take?
+15/03/26, 15:10 - SHIROYA PARTH: Matlab ?
+15/03/26, 15:10 - dhruv Clg: kiya karna hai kal?
+kitne baje jana hai college
+15/03/26, 15:11 - SHIROYA PARTH: Bhai mera dc or is check ho gaya hai so direct lab me jaaye to bhi koi dikkat nai hai but 12.30 around barobar hai print vagera nikalke sabme karva denge check
+15/03/26, 15:11 - dhruv Clg: haa
+15/03/26, 15:12 - SHIROYA PARTH: Or bhi git github use karte hai ? To apna wala project sabme run ho paaye 4 ke laptop me
+15/03/26, 15:12 - dhruv Clg: ML and Ecom ka try karegay if kar dega toh
+15/03/26, 15:12 - dhruv Clg: haa woh mai kalol aake upload karta hu
+idhar upload speed bhoto slow hai
+15/03/26, 15:12 - SHIROYA PARTH: Ecom ka let see baaki akash apna kar dega ham bolenge ki sir kal hamko bahar jana and all to kya pata apna hi project mentor hai kar bhi de
+15/03/26, 15:13 - dhruv Clg: 12 baje Ecom ka hii hai
+15/03/26, 15:13 - dhruv Clg: but pata nahi sab attend karegay yeh nahi
+15/03/26, 15:14 - SHIROYA PARTH: Haa to lec me karva denge done hai fhir vo us din vipul sir aaye nai the naito tb hi karane wale the apan friday ko hi
+15/03/26, 15:14 - dhruv Clg: toh fir 12 baje rakho
+15/03/26, 15:14 - dhruv Clg: index mila? yeh fir hum hii bana dete hai
+15/03/26, 15:14 - SHIROYA PARTH: Ml ka mila shyaad wait
+15/03/26, 15:15 - SHIROYA PARTH: <Media omitted>
+15/03/26, 15:15 - SHIROYA PARTH: Ye i walo ka hai baki pata nsi bhai fhir
+15/03/26, 15:16 - dhruv Clg: okay mane bhii abhii 2-3 ko message kiya hai 
+if milega toh I'll send
+15/03/26, 15:17 - SHIROYA PARTH: Done sabki print kal leke hi aate hai or vipul sir se kehte hai ki vo final sheet bhi dede sign ke liyee to sabse karvaa de
+15/03/26, 15:18 - dhruv Clg: <Media omitted>
+15/03/26, 20:15 - SHIROYA PARTH: bhai ml ke project ka kal sir se puchke karte hai @⁨Neel Clg⁩ @⁨dhruv Clg⁩ ki pp banana hai ya grp me
+15/03/26, 20:23 - dhruv Clg: pp?
+15/03/26, 20:26 - SHIROYA PARTH: individual
+15/03/26, 20:29 - dhruv Clg: dekhte hai sir kiya bolte hai
+16/03/26, 08:57 - dhruv Clg: Ecom ka toh nahi mil raha
+16/03/26, 08:57 - dhruv Clg: khud hii bana dete hai 
+coz fir 12 baje college ayegay toh time nahi milega toh make and print it out
+16/03/26, 09:21 - Manav Clg: ecom ka mere pass index hai
+16/03/26, 09:21 - Manav Clg: me dhundke bhejta huu
+16/03/26, 10:01 - dhruv Clg: @⁨Manav Clg⁩ mila kiya bhai?
+16/03/26, 10:06 - Manav Clg: nahi bhai nahi mil raha 🙃🙃
+16/03/26, 10:06 - Manav Clg: mere pass tha
+16/03/26, 10:07 - Manav Clg: but kaha tha pata nahi 🥲
+16/03/26, 10:07 - dhruv Clg: tare classmate se magna unke pass hoo toh bheje, please
+16/03/26, 10:07 - Manav Clg: wahi kar raha hu kabse
+16/03/26, 10:08 - Manav Clg: <Media omitted>
+16/03/26, 10:08 - Manav Clg: mil gaya bhai
+16/03/26, 10:10 - dhruv Clg: thanks bhai
+16/03/26, 10:10 - SHIROYA PARTH: Yhi hai bhai
+16/03/26, 10:10 - SHIROYA PARTH: Ai wali mam nai mil rhi kisiko clg me
+16/03/26, 10:10 - Neel Clg: @⁨dhruv Clg⁩ tera dc or is me check ho gya?
+16/03/26, 10:13 - SHIROYA PARTH: Ye shyadd aaj absent rehne wali thi
+16/03/26, 10:13 - SHIROYA PARTH: Bhai kitne baje clg jana hai ?
+16/03/26, 10:14 - Neel Clg: Are address nikalo bhai iska
+16/03/26, 10:14 - dhruv Clg: IS baki hai
+16/03/26, 10:14 - dhruv Clg: aree
+16/03/26, 10:16 - SHIROYA PARTH: Ye bol rhi thi monday 10% hi aaungi mene pucha dhawan se to bol rha dikh hi nai rhi kahi pe
+16/03/26, 10:16 - Neel Clg: To kitne bje jana h?
+16/03/26, 10:17 - SHIROYA PARTH: Mera to abhi hi good morning hua hai so abhi thoda ye ml ka or ecom ka edit karlu fhir chalte hai .  Shanti se
+16/03/26, 10:18 - SHIROYA PARTH: Dhruvv ai wale nai aaye esa ho to kal aajana tu sab check karvane
+16/03/26, 10:18 - Neel Clg: Time bolo khake jana h ki pehle?
+16/03/26, 10:20 - dhruv Clg: aree thik hai dekhta hu, abhii toh sab print karvane bahar aya hu
+16/03/26, 10:24 - SHIROYA PARTH: Batao bhai aaj to sirf file rakhne jana hai .. ml or ecom ki
+16/03/26, 10:30 - dhruv Clg: tum log jane wale college 12 ko?
+and if tumko maam dekhti hai then mujhe message kar dena mai 40min mai toh poch jauga, almost lab start hogi uske phele
+16/03/26, 10:36 - SHIROYA PARTH: Bhai mam aa gaye clg me
+16/03/26, 10:37 - dhruv Clg: perfect
+16/03/26, 10:50 - dhruv Clg: kab aarahe tum log college?
+16/03/26, 10:50 - dhruv Clg: ab toh ecom ka lecture attend karna nahi hai toh...
+16/03/26, 10:50 - SHIROYA PARTH: 12 baje
+16/03/26, 11:05 - SHIROYA PARTH: @⁨Manav Clg⁩ bhai sign sheet kaa photo bhej taaki ham print karvaa de
+16/03/26, 11:07 - Manav Clg: <Media omitted>
+16/03/26, 11:08 - Manav Clg: 12 baje sab ghar se print karwa ke aaoge ??
+16/03/26, 11:10 - dhruv Clg: haa
+16/03/26, 11:10 - dhruv Clg: mai toh karvke aaraha
+16/03/26, 11:10 - dhruv Clg: bas certificates lene hai
+16/03/26, 11:11 - SHIROYA PARTH: Nai bhai aake karvaani hai
+16/03/26, 11:11 - SHIROYA PARTH: Bhai free ho to tuje bheju print ka ?? To karvaa dega
+16/03/26, 11:12 - dhruv Clg: @⁨all⁩ 
+bhai koi bhii jaa raha hoo college mai print karvane toh 
+mare 5 certificate le logay  mare 
+mai tumko online kar duga paise
+16/03/26, 11:13 - Neel Clg: @⁨Manav Clg⁩ print nikalva le or certificate lele 15
+16/03/26, 11:14 - SHIROYA PARTH: @⁨all⁩ Ha bhai same total tere mere neel ke 15 certificate hai
+16/03/26, 11:18 - Manav Clg: Me isiliye pucha kyuki yaha pe bohot line hai
+16/03/26, 11:19 - Manav Clg: To agar koi ghar se karwa raha ho to ...
+16/03/26, 11:20 - dhruv Clg: half an hour phele bolta
+abhii toh ghar aagaya mai toh
+16/03/26, 11:29 - SHIROYA PARTH: @⁨all⁩ bhai 12.30 ke around akashsir se milne jaate hai or project ka comment or discuss kar lete hai
+16/03/26, 11:30 - Manav Clg: hao
+16/03/26, 17:47 - SHIROYA PARTH: Me free hu msg kar dena dc k liye
+16/03/26, 17:53 - dhruv Clg: bhai mai soch raha woh IPL wala hii dekha du sir ko
+simple regression dalke
+16/03/26, 17:54 - dhruv Clg: mara fir woh work waste nahi jayega
+16/03/26, 17:54 - dhruv Clg: college wale mai use kar leta hu
+16/03/26, 17:55 - SHIROYA PARTH: To apan vo dikhaa de kyaa ?? Kal uska kesa scene hai ??
+16/03/26, 17:55 - SHIROYA PARTH: Ya ham alag se banaade  me or neel ??
+16/03/26, 17:56 - SHIROYA PARTH: Ek din me to banega bhi nai vese to
+16/03/26, 17:56 - dhruv Clg: tumko thik lagay woh karo, manav ka whatsapp wala bhii sahi hai to show 
+or tum dono ko different karna hai toh bhii
+16/03/26, 17:59 - SHIROYA PARTH: Ir tera wala kese hai ??
+16/03/26, 18:01 - dhruv Clg: abhii toh bas framework type ready hai
+ML ka layer add nahi kiya mane, simple rakhuga mai regression dalke it will predict score in powerplay bas
+16/03/26, 18:02 - dhruv Clg: yeh socha hai, dekhte hai 
+warna nahi hua toh @⁨Manav Clg⁩ ka hai hii 
+yeh fir tumare sath aajauga 😝
+16/03/26, 19:29 - Manav Clg: <Media omitted>
+16/03/26, 21:54 - Manav Clg: Research paper publishing basics
+
+https://chatgpt.com/share/69b82eaf-76fc-800b-90c0-02e26e61d293
