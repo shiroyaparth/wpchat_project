@@ -15,3 +15,22 @@ def preprocess(data):
     df['message_date'] = pd.to_datetime(df['message_date'], format='%d/%m/%y, %H:%M - ')
 
     df.rename(columns={'message_date': 'date'}, inplace=True)
+
+    users = []
+    messages = []
+
+    for message in df['user_message']:
+        entry = re.split('([\w\W]+?):\s', message)
+
+        if entry[1:]:  # user name
+            users.append(entry[1])
+            messages.append(" ".join(entry[2:]))
+
+        else:
+            users.append('group_notification')
+            messages.append(entry[0])
+
+    df['user'] = users
+    df['message'] = messages
+
+    df.drop(columns=['user_message'], inplace=True)
