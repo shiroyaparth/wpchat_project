@@ -1,81 +1,129 @@
-# 🚀 WhatsApp Chat Analyzer
+# WhatsApp Chat Analyzer
 
-A powerful and interactive web application that analyzes your WhatsApp chat data and provides meaningful insights using data visualization and statistics.
+A Streamlit-based web application that analyzes exported WhatsApp chat data and generates meaningful insights through statistical analysis, natural language processing (NLP), and interactive visualizations.
 
-Built with ❤️ using **Python** and **Streamlit**.
+The application enables users to explore communication patterns, user activity, message trends, word frequency, emoji usage, and chat statistics using a simple web interface.
 
 ---
 
-## 📌 Features
+## Features
 
-✨ **Chat Insights**
+### Chat Statistics
 
-* Total number of messages
-* Total words used
-* Media shared
+* Total messages
+* Total words
+* Media messages shared
 * Links shared
 
-👥 **User Analysis**
+### User Analysis
 
-* Most active users
+* Most active participants
 * Individual user statistics
+* User-wise message distribution
 
-📊 **Visualization**
+### Activity Analysis
 
-* Activity timeline (daily & monthly)
-* Most busy days and months
-* Heatmap of chat activity
+* Daily activity timeline
+* Monthly activity timeline
+* Most active days
+* Most active months
+* Weekly activity analysis
+* Hourly activity heatmap
 
-🔤 **Text Analysis**
+### Text Analysis
 
 * Most common words
-* Stop word filtering
-* WordCloud generation
+* Stop-word filtering
+* Word cloud generation
 
-😂 **Emoji Analysis**
+### Emoji Analysis
 
-* Most used emojis
-* Emoji frequency distribution
-
----
-
-## 🛠️ Tech Stack
-
-* **Python** 🐍
-* **Streamlit** 🌐
-* **Pandas** 📊
-* **Matplotlib / Seaborn** 📈
-* **WordCloud** ☁️
+* Most frequently used emojis
+* Emoji usage distribution
 
 ---
 
-## 📂 Project Structure
+## Technical Implementation
 
+The application follows the workflow below:
+
+```text
+WhatsApp Chat Export (.txt)
+            │
+            ▼
+Message Parsing
+            │
+            ▼
+Data Preprocessing
+            │
+            ▼
+Feature Extraction
+            │
+            ▼
+Statistical Analysis
+            │
+            ▼
+Data Visualization
+            │
+            ▼
+Interactive Streamlit Dashboard
 ```
-calculator_project/
-├── main.py        # Main Streamlit app
-├── add.py         # Helper functions / logic
-└── README.md      # Project documentation
-```
 
 ---
 
-## ⚙️ Installation & Setup
+## Tech Stack
 
-### 1️⃣ Clone the repository
+| Category             | Technology            |
+| -------------------- | --------------------- |
+| Programming Language | Python                |
+| Framework            | Streamlit             |
+| Data Processing      | Pandas                |
+| Data Visualization   | Matplotlib, Seaborn   |
+| Text Processing      | Regular Expressions   |
+| NLP                  | WordCloud             |
+| Utilities            | Emoji, URL Extraction |
+
+---
+
+## Project Structure
+
+```text
+whatsapp-chat-analyzer/
+│
+├── app.py                  # Main Streamlit application
+├── helper.py               # Analysis functions
+├── preprocessor.py         # Chat preprocessing
+├── stop_hinglish.txt       # Stop words
+├── requirements.txt
+├── README.md
+│
+├── assets/
+│   └── screenshots/
+│
+└── sample_chat.txt
+```
+
+> Update the project structure if your filenames are different.
+
+---
+
+## Installation
+
+### Clone the repository
 
 ```bash
 git clone https://github.com/your-username/whatsapp-chat-analyzer.git
+
 cd whatsapp-chat-analyzer
 ```
 
-### 2️⃣ Install dependencies
+### Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3️⃣ Run the app
+### Run the application
 
 ```bash
 streamlit run app.py
@@ -83,42 +131,66 @@ streamlit run app.py
 
 ---
 
-## 📥 How to Use
+## Usage
 
-1. Export your WhatsApp chat (without media)
-2. Upload the `.txt` file in the app
-3. Explore insights instantly 🚀
+1. Export a WhatsApp chat **without media**.
+2. Launch the application.
+3. Upload the exported `.txt` file.
+4. Select either:
 
----
-
-## 📸 Screenshots (Optional)
-
-*Add screenshots of your app here for better presentation*
-
----
-
-## 💡 Future Improvements
-
-* Sentiment analysis 😃😐😢
-* Chat prediction using ML 🤖
-* Better UI/UX enhancements 🎨
+   * Overall Analysis
+   * Individual User Analysis
+5. Explore the generated statistics and visualizations.
 
 ---
 
-## 🤝 Contributing
+## Screenshots
 
-Contributions are welcome!
-Feel free to fork this repo and submit a pull request.
+Add screenshots of the application here.
+
+Example:
+
+```text
+Home Dashboard
+
+Overall Analysis
+
+User Analysis
+
+Word Cloud
+
+Activity Heatmap
+
+Emoji Analysis
+```
 
 ---
 
-## 📜 License
+## Concepts Demonstrated
 
-This project is open-source and available under the MIT License.
+This project demonstrates practical implementation of:
+
+* Data Cleaning
+* Text Preprocessing
+* Regular Expressions
+* Exploratory Data Analysis (EDA)
+* Data Visualization
+* Natural Language Processing (NLP)
+* Interactive Dashboard Development
+* Streamlit Application Development
 
 ---
 
-## 🙌 Acknowledgements
+## Limitations
 
-* Streamlit community
-* Open-source Python libraries
+* Supports exported WhatsApp chat files only.
+* Media content is not analyzed.
+* Analysis depends on the standard WhatsApp export format.
+* Deleted messages and recalled media cannot be recovered.
+
+---
+
+## License
+
+This project is licensed under the MIT License.
+
