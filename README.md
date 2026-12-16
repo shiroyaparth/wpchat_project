@@ -199,6 +199,6 @@ This project is licensed under the MIT License.
 This project is built with teamwork and collaboration.
 
 Contributors:
-- parth
-- manav
+- PARTH
+- MANAV
 
