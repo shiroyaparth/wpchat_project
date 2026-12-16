@@ -194,3 +194,11 @@ This project demonstrates practical implementation of:
 
 This project is licensed under the MIT License.
 
+## Our Collaboration
+
+This project is built with teamwork and collaboration.
+
+Contributors:
+- parth
+- manav
+
